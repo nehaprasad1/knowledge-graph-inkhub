@@ -1,0 +1,37 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables / secrets - never push these
+.env
+.env.*
+*.pem
+*.key
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code / PyCharm / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Task.py generated outputs (uncomment if you don't want to commit them)
+# missing_tags_collection.txt
+# missing_tags_collection_id_title.csv
+# missing_tags_collection_cases.xlsx
+
+# Temp / backup files
+*.tmp
+*.bak
+*~

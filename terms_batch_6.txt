@@ -1,0 +1,80 @@
+celebrity | 4 tattoos | e.g. Beacon of Hope, It's Giving Mood, Reputation, Taylor's Version | often with: arm, forearm, full body, all designs, all collections
+detailed collection | 4 tattoos | e.g. Dual Faces, Feather to Freedom, Rider’s Mantra, Worn By The Blessed | often with: forearm, full body, all, arm, small
+dragon tattoo | 4 tattoos | e.g. Dragon’s Domain Pack, Enso Shogun, Phantom Dragon, Reign Supreme | often with: fantasy art, full body, all, dark aesthetic, fantasy
+gen z tattoos | 4 tattoos | e.g. Broken Heart, Lone Wolf, Love Hate, Steel Venom | often with: forearm tattoo, men, arm, shoulder, forearm
+genz | 4 tattoos | e.g. Built Different, Kaleshi Aurat, Steel Venom, You Decide | often with: attitude, clean design, minimal, semi permanent tattoo, unisex
+inner peace | 4 tattoos | e.g. Flow State, Natural Way, Shambhu, Soul Pack | often with: spiritual, symbol, unisex, full body, all designs
+knife | 4 tattoos | e.g. Blade of Shadows, Love Hurts, Royal Sword, Tattoo Roulette Pack | often with: arm, artistic, bicep, chest, forearm
+large 10 inch | 4 tattoos | e.g. Band of Night, Champion’s Code Armband, Cosmic Shiva, Echo Strip | often with: armband, full arm, recently added, full body, armband tattoo
+lotus | 4 tattoos | e.g. Cosmic Petal, Ganpati Mandala, Mystic Lotus, Siddhartha’s Serenity | often with: flower, anime, recently added, shoulder, symbol
+love symbol | 4 tattoos | e.g. Arachnid Love, Burning Desire, Forever Connected, Radha Krishna | often with: small, full body, couple, dark vibe, heart tattoo
+minimal text tattoo | 4 tattoos | e.g. Dare You, Don't Stop, One Chance, Sin of Supremacy | often with: small, minimal, small 3 inch, text, text tattoo
+modern art | 4 tattoos | e.g. Glow in Control, Legacy Lines Pack, Mood Molecule, Neon Spiral | often with: full body, all, minimal tattoo, symmetry design, glow in the dark
+modern style | 4 tattoos | e.g. Error 404, Nerve Burn, Tribal Edge Pack, Under Construction | often with: full body, all, modern, semi permanent tattoo, statement tattoo
+music | 4 tattoos | e.g. Broadcast, Flaming Guitar, Floral Beat, Mini Tune | often with: arm, forearm, shoulder, bicep, forearm 1
+mystical | 4 tattoos | e.g. Dark Trinity, Eye of Providence, Kundalini Rising, One Chance | often with: mystical symbol, symbol, recents, women, men
+mythological | 4 tattoos | e.g. Hari Har, Icarus Falls, Kurukshetra & Beyond, This Is Sparta | often with: recents, chest, forearm, back, newly added
+name | 4 tattoos | e.g. Child Name Custom Tattoo, Name Custom Tattoo, Parent’s Name Custom Tattoo, Signature Custom Tattoo | often with: black tattoos, custom, custom order, custom tattoo, customify
+nature tattoo | 4 tattoos | e.g. Bloom & Beyond Pack, Ethereal Drift, Midnight Butterfly, Wilderness Within | often with: nature, full body, all, butterfly tattoo, celestial
+night | 4 tattoos | e.g. Band of Night, Crimson Glow, Karmic Glow, This Night Never Ends | often with: arm, black tattoos, forearm, glow, glow in dark
+occult tattoo | 4 tattoos | e.g. Dark Trinity, Eye of Providence, Mark of Cursed Rage, One Chance | often with: mystical symbol, dark aesthetic, dark tattoo, mystical, occult
+portrait | 4 tattoos | e.g. Child Face Custom Tattoo, Face Portrait Custom Tattoo, Line Art Face Custom Tattoo, Pet Custom Tattoo | often with: artistic, black tattoos, custom, custom order, custom tattoo
+resilience | 4 tattoos | e.g. Becoming, Hanging By A Thread, Processibus Confido, Stay Steady | often with: arm, forearm, unisex, trending this week, aesthetic
+rune tattoo | 4 tattoos | e.g. Mark of Cursed Rage, Night Rune, Norse Shield, Primal Will Pack | often with: full body, all, medium, symbolic tattoo, edgy tattoo
+sharp line art | 4 tattoos | e.g. Controlled Chaos Pack, Hanging By A Thread, Mark of Cursed Rage, Shuriken | often with: bold design, dark aesthetic, edgy aesthetic, edgy tattoo, statement tattoo
+sharp lines | 4 tattoos | e.g. Controlled Chaos Pack, Core Dominion, Glow in Control, Shuriken | often with: bold design, edgy aesthetic, geometric tattoo, symbol, symbolic tattoo
+simple tattoo | 4 tattoos | e.g. Beyond Your Past, Contour Snake, This Night Never Ends, Today Tomorrow Forever | often with: minimal, symbol, unisex, full body, all
+small 1.5 inch | 4 tattoos | e.g. Finger Charm (Pack of 2), Flames of Aspiration, Naturepack (Pack of 2), The Conqueror of Death | often with: arm, bicep, chest, collar bone, forearm
+strength tattoo | 4 tattoos | e.g. Diamond in the Dark, Lone Wolf, Phantom Wolf, This Is Sparta | often with: power symbol, statement tattoo, full body, all, small 2 inch
+superhero | 4 tattoos | e.g. Caped Crusader, DC Icons Pack, Gotham Knight, Hope in Dark | often with: pop culture, full body, all, symbol, trending this week
+this week | 4 tattoos | e.g. Berserk Symbol of Sacrifice, Queen Bee, Roots Run Deep, Two Blessings | often with: arm, full body, all, bicep, chest
+tribal tattoo | 4 tattoos | e.g. Bad Idea, Glow in Control, Primal Will Pack, Tribal Edge Pack | often with: full body, all, statement tattoo, edgy aesthetic, symmetry design
+wedding | 4 tattoos | e.g. Couple Custom Tattoo, Couple Initials Custom Tattoo, Together Forever, Wedding Custom Tattoo | often with: black tattoos, couple, line art, love, minimalistic
+wrist tattoo | 4 tattoos | e.g. Broken Heart, Circular Om, Lone Wolf, Love Hate | often with: black tattoos, forearm tattoo, minimal tattoo, red tattoos, small
+aggressive | 3 tattoos | e.g. King Cobra, Oni Mask, This Is Sparta | often with: bold, men, statement tattoo, 3inch, detailed
+angles | 3 tattoos | e.g. Guardian Cross, It's Giving Mood, Winged Gemini | often with: arm, forearm, full body, angel, chest
+army | 3 tattoos | e.g. Tattoo Roulette Pack, This Is Sparta, Who dares wins | often with: arm, back, bicep, chest, collar bone
+baby | 3 tattoos | e.g. Baby Custom Tattoo, Child Face Custom Tattoo, Child Name Custom Tattoo | often with: black tattoos, child, custom, custom order, custom tattoo
+buy 1 get 2 free | 3 tattoos | e.g. Spiritual Chakras, Steel Flow Armband, Weird & Wonderful Pack | often with: full body, all, arm, large, line art
+calm energy | 3 tattoos | e.g. After Hours, Bloom & Beyond Pack, Inner Harmony | often with: full body, all, aesthetic, butterfly tattoo, small
+child | 3 tattoos | e.g. Baby Custom Tattoo, Child Face Custom Tattoo, Child Name Custom Tattoo | often with: baby, black tattoos, custom, custom order, custom tattoo
+consistency | 3 tattoos | e.g. Consistent, Don't Stop, Stay Steady | often with: small, discipline, mindset, minimal, motivational
+daily reminder | 3 tattoos | e.g. Breathe light, Do What You Love, Keep Going Neon Pack | often with: full body, all, breathe tattoo, mental wellness, positive energy
+destiny | 3 tattoos | e.g. Against the Odds, Bloodbound Rune, Kurukshetra & Beyond | often with: arm, forearm, symbol, full body, trending this week
+detailed design | 3 tattoos | e.g. Eye of Providence, Kundalini Rising, Kurukshetra & Beyond | often with: detailed, divine energy, spiritual, spiritual tattoo, statement piece
+direction | 3 tattoos | e.g. Beyond Your Past, Path to Horizon, Pathfinder Pack | often with: full body, all, growth, meaningful, minimal
+doctor | 3 tattoos | e.g. Market Maverick, Memento Mori, Profession Custom Tattoo | often with: arm, custom order, symbol, trending this week, chest
+eagle | 3 tattoos | e.g. Bicep Eagle, Eagle On the Chest, Three Eagles | often with: arm, back, bicep, bird, chest
+eagle tattoos | 3 tattoos | e.g. Bicep Eagle, Eagle On the Chest, Three Eagles | often with: arm, back, bicep, bird, chest
+emotional chaos | 3 tattoos | e.g. Burning Hearts Pack, Controlled Chaos Pack, Emotionally Stable (Probably) | often with: attitude, glow, neon, statement tattoo, unisex
+emotional ink | 3 tattoos | e.g. Burning Desire, Burning Hearts Pack, Controlled Chaos Pack | often with: dark vibe, heart tattoo, dark, full body, all
+fashion | 3 tattoos | e.g. Cherry in Dark, Deal Me In, Don’t Start | often with: aesthetic, arm, artistic, black tattoos, collar bone
+fearless | 3 tattoos | e.g. Bark Scorpion, King Cobra, Lone Wolf | often with: animal tattoo, full body, all, bold design, dark aesthetic
+funny tattoo | 3 tattoos | e.g. Barely OK, Dark Humor Pack, Emotionally Stable (Probably) | often with: dark humor, dark, trending this week, relatable, small
+gaming | 3 tattoos | e.g. Game On, Lost Connection, Respawn Pending | often with: 2inch, gen z, small, small 2 inch, symbol
+gen z style | 3 tattoos | e.g. Burning Desire, Steel Venom, Toxic Kiss | often with: gen z, bold aesthetic, small 2 inch, dark, small
+half mandala | 3 tattoos | e.g. I am Leo, Mandala 2, Sacred Bloom Chest | often with: arm, back, chest, forearm, full body
+heartbreak | 3 tattoos | e.g. Cherry in Dark, Love Hate, Love Hurts | often with: arm, black tattoos, forearm, small, full body
+indian culture | 3 tattoos | e.g. Duty is Divine, Hari Har, Kurukshetra & Beyond | often with: spiritual, recents, full body, newly added, devotional
+lightning | 3 tattoos | e.g. Core Forces, DC Icons Pack, Neon Shock | often with: energy, glow, neon, power, full body
+lip | 3 tattoos | e.g. Crave, Forbidden Bite, Sexy Lips | often with: small, small 2 inch, couple, women, full body
+love pain | 3 tattoos | e.g. Broken Heart, Burning Hearts Pack, Controlled Chaos Pack | often with: full body, 3inch, attitude, bold design, bold symbol
+love tattoos | 3 tattoos | e.g. Arachnid Love, Burning Hearts Pack, Love Hate | often with: bold design, couple, dark aesthetic, dark vibe, heart
+mandala bracelet | 3 tattoos | e.g. Daisy Essence, Legacy Lines Pack, Solar Mandala | often with: mandala, symbol, arm, chest, feminine
+mantra | 3 tattoos | e.g. Mantra Custom Tattoo, Shambhu, Trikaal | often with: religious, sanskrit, spiritual, full body, all
+meditation tattoo | 3 tattoos | e.g. Circular Om, Kundalini Rising, Mahadev in Dhyan | often with: divine energy, spiritual tattoo, mindfulness, spiritual aesthetic, men
+mental health | 3 tattoos | e.g. Keep Going Neon Pack, Mood Molecule, Rest Day | often with: unisex, full body, all, calm, glow
+mental strength | 3 tattoos | e.g. Atomic Balance, Becoming, Moment Control Pack | often with: glow, unisex, full body, all, trending this week
+mental wellness | 3 tattoos | e.g. Breathe light, Keep Going Neon Pack, Mood Molecule | often with: full body, all, breathe tattoo, daily reminder, positive energy
+minimalist | 3 tattoos | e.g. Atomic Balance, Seen Enough, Stay Steady | often with: aesthetic, arm, forearm, small, small 2 inch
+mystical tattoo | 3 tattoos | e.g. Eye of Providence, Kundalini Rising, Night Rune | often with: dark aesthetic, detailed, detailed design, divine energy, mystical
+mythical creature | 3 tattoos | e.g. Dragon’s Domain Pack, Phantom Dragon, Venom & Wings | often with: dark aesthetic, statement tattoo, dark, full body, all
+one word tattoo | 3 tattoos | e.g. 1+1 = 11, Life: Fully Charged, Smile at Dark | often with: minimal, one word, quote, small, small 2 inch
+owl | 3 tattoos | e.g. Ethereal Owl, Night's Wisdom, Owl Mandala | often with: animal, arm, medium, nature, wild
+party | 3 tattoos | e.g. Crimson Glow, Deal Me In, Don’t Start | often with: aesthetic, arm, black tattoos, bold, edgy
+passion tattoo | 3 tattoos | e.g. Burning Desire, Burning Hearts Pack, Dangerously Desired Pack | often with: dark vibe, dark, full body, all, burning desire
+patience | 3 tattoos | e.g. Stay Steady, The Patient One, Time Will Tell | often with: full body, all, arm, forearm, small
+peace | 3 tattoos | e.g. Circular Om, Kanji Values Pack, Weightless | often with: full body, all, black tattoos, mindfulness, small
+playful | 3 tattoos | e.g. Cherry in Dark, Paw Walk, Weird & Wonderful Pack | often with: cute, full body, all, trending this week, aesthetic
+power emblem | 3 tattoos | e.g. Mark of Cursed Rage, Nordic Will, This Is Sparta | often with: aggressive design, edgy tattoo, medium 4 inch, warrior energy, abstract
+promoted catalog | 3 tattoos | e.g. Discipline, Medusa, Third Eye Awakening | often with: arm, chest, custom order, shoulder, bicep
