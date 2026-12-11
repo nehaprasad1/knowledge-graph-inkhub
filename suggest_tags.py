@@ -299,7 +299,11 @@ def main():
             final_colls[c] = s
 
         top_tags = sorted(final_tags.items(), key=lambda kv: (-kv[1], kv[0]))[:TOP_N]
-        top_colls = sorted(final_colls.items(), key=lambda kv: (-kv[1], kv[0]))[:TOP_N]
+        # suggested collections: >= 0.60, but if that leaves the product with
+        # nothing, fall back to >= 0.50 so every product shows something
+        strong = {c: s for c, s in final_colls.items() if s >= 0.60}
+        pool = strong if strong else {c: s for c, s in final_colls.items() if s >= 0.50}
+        top_colls = sorted(pool.items(), key=lambda kv: (-kv[1], kv[0]))[:TOP_N]
         sug_tags = " | ".join(f"{kb_terms.get(t, t)} ({s:.2f})" for t, s in top_tags)
         sug_colls = " | ".join(f"{coll_display.get(c, c)} ({s:.2f})" for c, s in top_colls)
 

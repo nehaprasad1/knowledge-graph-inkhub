@@ -280,6 +280,10 @@ def main():
         if tscores.get(main_theme, 0) == 0:
             main_theme = ""
         all_th = sorted([t for t, s in tscores.items() if s >= 0.25], key=lambda t: tscores[t], reverse=True)
+        # every product keeps at least its best theme, otherwise tattoos
+        # with diverse tags end up with no all_themes (no collections upstream)
+        if main_theme and main_theme not in all_th:
+            all_th = sorted(all_th + [main_theme], key=lambda t: tscores[t], reverse=True)
         styles = sorted({t for t in vecs[i] if term_info.get(t, {}).get("group") == "style"})
         n_labels = len([l for l in str(df.iloc[i].get("labels", "")).split("|") if l.strip()])
         n_content = len(content_sets[i])
