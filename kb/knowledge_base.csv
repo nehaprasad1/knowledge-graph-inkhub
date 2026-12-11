@@ -20,7 +20,7 @@ women tattoos,subject,spiritual,,,,321,new,
 hand,placement,,,,,319,approved,
 chest and shoulder,placement,,,,,310,approved,
 newly added,junk,,,,,300,ignore,
-recents,subject,,,,,300,new,
+recents,junk,,,,,300,ignore,
 back,placement,,,,,298,approved,
 forearm 1,placement,,,,,281,approved,
 medium,size,,,,,267,approved,
@@ -31,6 +31,8 @@ rib cage,placement,,,,ribcage,242,approved,merged: ribcage
 spiritual,theme,spiritual,,,,225,new,
 ankle,placement,,,,ankles,224,approved,merged: ankles; synonym-equals-term removed
 small 2 inch,size,,,,small 2inch,205,approved,merged: small 2inch
+inner,subject,,,,,184,new,from descriptions
+reminder,subject,,,,,176,new,from descriptions
 minimalistic,style,,,,,175,new,
 line art,style,,,,lineart,174,new,merged: lineart; synonym-equals-term removed
 gen z,subject,,,,genz,170,new,merged: genz
@@ -48,8 +50,11 @@ new tatts,junk,,,,,118,ignore,
 couple,audience,,,,,112,approved,
 couple tattoo,subject,love,,,,112,new,
 wrist,placement,,wrists,,,110,approved,
+divine,mood,spiritual,,,,109,new,from descriptions
+sacred,mood,spiritual,,,,109,new,from descriptions
 feminine,subject,,,,,104,new,
 h1 200,subject,,,,,104,new,
+timeless,subject,,,,,104,new,from descriptions
 unisex,audience,,,,,103,approved,
 large,size,,,,,102,approved,
 tattoo,subject,animal,,,,101,new,
@@ -60,6 +65,7 @@ artistic,style,,,,,94,new,
 h2 200,subject,,,,,93,new,
 quotes,subject,words,,,quote,93,new,merged: quote; synonym-equals-term removed
 clipart,subject,,,,clip art,92,new,merged: clip art
+light,subject,celestial,,,,86,new,from descriptions
 small 3 inch,size,,,,,85,approved,
 medium 3 inch,size,,,,,84,approved,
 wild,mood,animal,,,,83,new,
@@ -71,7 +77,10 @@ packs,junk,,,,pack,77,ignore,merged: pack; synonym-equals-term removed
 statement tattoo,subject,,,,,76,new,
 celestial,theme,celestial,,,,74,new,
 celestial tattoos,subject,celestial,,,,74,new,
+quiet,subject,,,,,74,new,from descriptions
+courage,subject,,,,,72,new,from descriptions
 navel,placement,,,,,71,approved,
+embrace,subject,,,,,70,new,from descriptions
 valentine related,subject,love,,,,70,new,
 custom tattoo,subject,spiritual,,,custom tattoos,66,new,merged: custom tattoos; synonym-equals-term removed
 love,theme,love,,,,66,new,
@@ -79,25 +88,32 @@ forehand,placement,,,,,64,approved,
 mahadev,subject,spiritual,,mahadev|महादेव|shiv|शिव,,64,new,
 symbolic tattoo,subject,,,,,64,new,
 adventure,subject,,,,,63,new,
+clarity,subject,,,,,62,new,from descriptions
 semi permanent tattoo,subject,,,,,62,new,
 abstract,style,,,,,61,new,
-bundles,subject,,,,,61,new,
+bundles,junk,,,,,61,ignore,
 tighs,subject,,,,tigh,61,new,merged: tigh; synonym-equals-term removed
 beauty bone,subject,,,,,59,new,
+grace,subject,,,,,59,new,from descriptions
 seo,subject,,,,,59,new,
 hip hop,subject,,,,,58,new,
+eternal,subject,,,,,57,new,from descriptions
+chaos,subject,,,,,55,new,from descriptions
 glow in the dark,subject,dark,,,,55,new,
 custom order,subject,spiritual,,,,54,new,
 mahadev 1,subject,spiritual,,,,54,new,
 travel,theme,travel,,,,54,new,
+tribute,subject,,,,,53,new,from descriptions
 black friday,subject,,,,,52,new,
 flower,theme,flower,,,flowers,52,new,merged: flowers; synonym-equals-term removed
 aesthetic,mood,words,,,,51,new,
 skateboard,subject,,,,,50,new,
+fierce,mood,,,,,49,new,from descriptions
 warrior,subject,fantasy,,,,48,new,
-final pack,subject,,,,,46,new,
+final pack,junk,,,,,46,ignore,
 strength,subject,,,,,46,new,
 vacation,subject,animal,,,,46,new,
+script,style,words,,,,45,new,from descriptions
 small 2.5 inch,size,,,,,45,approved,
 symbolic,subject,,,,,43,new,
 full arm,placement,,,,fullarm,42,approved,merged: fullarm
@@ -109,6 +125,7 @@ modern,subject,,,,,39,new,
 2.5inch,size,,,,2.5 inch,38,approved,merged: 2.5 inch
 character,subject,,,,,38,new,
 dark aesthetic,subject,dark,,,,38,new,
+delicate,mood,animal,,,,38,new,from descriptions
 bird,subject,animal,,,birds,37,new,merged: birds; synonym-equals-term removed
 dance tattoo,subject,,,,,37,new,
 power,subject,,,,,36,new,
@@ -117,12 +134,14 @@ customizable,subject,spiritual,,,,35,new,
 geometric,style,,,,,35,new,
 heart,subject,love,,,,35,new,
 custom tailored collection,subject,spiritual,,,,34,new,
-influencer's collection,subject,pop culture,,,influencers collection,34,new,merged: influencers collection
+influencer's collection,junk,,,,influencers collection,34,ignore,merged: influencers collection
 large 6 inch,size,,,,,34,approved,
+vibe,subject,dark,vibes,,,34,new,from descriptions
 custom,subject,spiritual,,,,33,new,
 dream,subject,,,,,33,new,
 romance,subject,love,,,,33,new,
 best,subject,love,,,,32,new,
+geometry,subject,spiritual,,,,32,new,from descriptions
 red tattoos,subject,,,,,32,new,
 typography,style,words,,,,32,new,
 family,audience,,,,,31,approved,
@@ -144,6 +163,7 @@ japanese,style,,,,,28,new,
 meaningful,subject,,,,,28,new,
 mini,size,,,,,28,approved,
 bold design,subject,,,,,27,new,
+emotion,subject,dark,,,emotions,27,new,from descriptions; merged: emotions
 minimal design,subject,,,,,26,new,
 5inch,size,,,,,25,approved,
 armband,subject,,,,,25,new,
@@ -166,7 +186,7 @@ pattern,style,,,,,23,new,
 snake,subject,animal,,,,23,new,
 typography tattoo,subject,words,,,,23,new,
 butterfly,subject,animal,butterflies,,,22,new,
-christmas collection,subject,,,,,22,new,
+christmas collection,junk,,,,,22,ignore,
 eye,subject,spiritual,,,eyes,22,new,merged: eyes; synonym-equals-term removed
 gen z tattoo,subject,,,,gen z tattoos,22,new,merged: gen z tattoos; synonym-equals-term removed
 language,subject,,,,languages,22,new,merged: languages; synonym-equals-term removed
@@ -174,7 +194,7 @@ medium 5 inch,size,,,,,22,approved,
 cricket,subject,pop culture,,,,21,new,
 floral,subject,nature,,,,21,new,synonym-equals-term removed
 identity,subject,,,,,21,new,
-ipl collection,subject,pop culture,,,,21,new,
+ipl collection,junk,,,,,21,ignore,
 large 5inch,size,,,,large 5 inch,21,approved,merged: large 5 inch
 meditation,subject,spiritual,,,,21,new,
 sword,subject,dark,,,,21,new,
@@ -182,6 +202,7 @@ tribal,style,,,,,21,new,
 3.5 inch,size,,,,,20,approved,
 faith,subject,spiritual,,,,20,new,
 indian,subject,,,,,20,new,
+message,subject,,,,,20,new,from descriptions
 om,subject,spiritual,,om|ॐ,,20,new,unsure
 om 1,subject,spiritual,,,,20,new,
 wings,subject,animal,wing,,,20,new,
@@ -202,20 +223,22 @@ fantasy,theme,fantasy,,,,18,new,
 high ink vibes,junk,,,,,18,ignore,
 high vibes ink,junk,,,,,18,ignore,
 krishna,subject,spiritual,,krishna|कृष्णा|kanha|कान्हा,,18,new,
+mood,subject,,,,,18,new,from descriptions
 bdsm,subject,,,,,17,new,
 funny,mood,,,,,17,new,
 ipl,subject,pop culture,,,,17,new,
 ipl 2025,subject,pop culture,,,,17,new,
-ipl tattoo 2025,subject,pop culture,,,,17,new,
+ipl tattoo 2025,junk,,,,,17,ignore,
 sanskrit,subject,spiritual,,sanskrit|संस्कृत,,17,new,
 zodic,subject,,,,,17,new,
 aquatic,subject,,,,,16,new,
 balance,subject,,,,,16,new,
+beginnings,subject,,,,,16,new,from descriptions
 emotional,mood,dark,,,,16,new,
 finger,placement,,,,fingers,16,approved,merged: fingers; synonym-equals-term removed
 green tattoos,subject,,,,,16,new,
 hanuman,subject,spiritual,,hanuman|हनुमान|bajrangbali|बजरंगबली,,16,new,
-influencer,subject,pop culture,,,,16,new,
+influencer,junk,,,,,16,ignore,
 moon,subject,celestial,,chand|चाँद,,16,new,
 motivational,mood,,,,,16,new,
 7inch,size,,,,,15,approved,
@@ -223,6 +246,7 @@ anchor,subject,,,,anchors,15,new,merged: anchors; synonym-equals-term removed
 animal tattoo,subject,animal,,,,15,new,
 edgy aesthetic,subject,words,,,,15,new,
 forest,subject,nature,,,,15,new,
+intense,subject,,,,,15,new,from descriptions
 mindset,subject,,,,,15,new,
 pop culture,theme,pop culture,,,,15,new,
 strength symbol,subject,,,,,15,new,
@@ -236,6 +260,7 @@ rebellious,mood,,,,,14,new,
 arts,subject,love,,,,13,new,
 best selling tattoos in india,junk,,,,,13,ignore,
 edgy tattoo,subject,dark,,,,13,new,
+emblem,subject,,,,,13,new,from descriptions
 energy,subject,spiritual,,,,13,new,
 geometric tattoo,subject,spiritual,,,,13,new,
 mystery,subject,,,,,13,new,
@@ -247,6 +272,7 @@ trishul,subject,,,,,13,new,
 confidence,subject,,,,,12,new,
 cross,subject,spiritual,,,,12,new,
 demon,subject,spiritual,,,,12,new,
+hindi,subject,,,,,12,new,from descriptions
 japanese collection,subject,,,,,12,new,
 ram tattoos,subject,spiritual,,,,12,new,
 rose,subject,nature,gulab|roses,,,12,new,
@@ -257,6 +283,7 @@ word tattoo,subject,words,,,,12,new,
 aqua,subject,celestial,,,,11,new,
 around arm tattoo,subject,,,,,11,new,
 arrow,subject,love,,,,11,new,
+breathe,subject,,,,,11,new,from descriptions
 cosmic,mood,celestial,,,,11,new,
 gothic,mood,dark,,,,11,new,
 infinity,subject,love,,,,11,new,
@@ -264,7 +291,7 @@ inspirational,mood,animal,,,,11,new,
 lion,subject,animal,,sher|शेर,,11,new,
 numerical,subject,words,,,,11,new,
 pet lover,subject,animal,,,,11,new,
-preorder,subject,,,,,11,new,
+preorder,junk,,,,,11,ignore,
 skull,subject,dark,,,,11,new,
 tiny,subject,,,,,11,new,
 xxl 12 inch,size,,,,,11,approved,
@@ -294,17 +321,19 @@ fun,mood,,,,,8,new,
 ganesh,subject,spiritual,,ganesh|गणेश|ganpati|गणपति,,8,new,
 ganesha,subject,spiritual,,ganesh|गणेश,,8,new,
 ganesha tattoo,subject,spiritual,,,,8,new,
+knight,subject,fantasy,,,,8,new,from descriptions
 memories,subject,dark,,,,8,new,
 minimalist collection,subject,,,,,8,new,
 mountain,theme,mountain,,,,8,new,
 new beginnings,junk,,,,new beginning,8,ignore,merged: new beginning; synonym-equals-term removed
+numbers,subject,words,,,,8,new,from descriptions
 rakhi,subject,,,,,8,new,
 ram,subject,spiritual,,ram|राम|siya ram|सिया राम,,8,new,
 spiritual aesthetic,subject,spiritual,,,,8,new,
 statement piece,subject,,,,,8,new,
 symmetry,style,,,,,8,new,
 technology,subject,,,,,8,new,
-trending tattoo,subject,,,,,8,new,
+trending tattoo,junk,,,,,8,ignore,
 triangle,subject,,,,,8,new,
 warrior energy,subject,spiritual,,,,8,new,
 weapon,subject,,,,,8,new,
@@ -317,14 +346,17 @@ freedom,subject,spiritual,,,,7,new,
 full,subject,,,,,7,new,
 full sleeve,subject,,,,,7,new,
 glow tattoo,subject,,,,,7,new,
+humor,subject,,,,,7,new,from descriptions
 inner power,subject,,,,,7,new,
 leaf,subject,nature,,,,7,new,
 lifestyle,subject,words,,,,7,new,
+mental,subject,,,,,7,new,from descriptions
 mindfulness,subject,,,,,7,new,
 mystical symbol,subject,,,,,7,new,
 nightlife,subject,,,,,7,new,
 symmetry design,subject,,,,,7,new,
 tiger,subject,animal,,tiger|बाघ|bagh|बाघ,,7,new,
+alpha,subject,,,,,6,new,from descriptions
 angle numbers,subject,words,,,,6,new,
 band,subject,,,,,6,new,
 butterfly tattoo,subject,animal,,,,6,new,
@@ -338,6 +370,7 @@ heart tattoo,subject,love,,,,6,new,
 inner balance,subject,,,,,6,new,
 inner calm,subject,,,,,6,new,
 large 7 inch,size,,,,,6,approved,
+mythical,subject,fantasy,,,,6,new,from descriptions
 skeleton,subject,dark,,,,6,new,
 spider,subject,animal,,,,6,new,
 sports,theme,sports,,,,6,new,
@@ -359,24 +392,30 @@ growth,subject,,,,,5,new,
 history,subject,,,,,5,new,
 icon,subject,,,,,5,new,
 kalki,subject,,,,,5,new,
+lover,subject,love,lovers,,,5,new,from descriptions
 passion,subject,,,,,5,new,
 philosophy,subject,,,,,5,new,
 positive energy,subject,spiritual,,,,5,new,
+potential,subject,,,,,5,new,from descriptions
 realistic,style,,,,,5,new,
 rudra,subject,spiritual,,,,5,new,
 samurai,subject,fantasy,,,,5,new,
 sarcasm,subject,,,,,5,new,
 size 3 inch,size,,,,,5,approved,
 size 4 inch,size,,,,,5,approved,
+street,subject,nature,,,,5,new,from descriptions
 textual,subject,words,,,,5,new,
+wellness,subject,,,,,5,new,from descriptions
 wolf,subject,animal,,,,5,new,
 yoga,subject,spiritual,,yoga|योग,,5,new,
 yogi,subject,,,,,5,new,
 abstract design,subject,,,,,4,new,
 anger,subject,pop culture,,,,4,new,
 black neon,subject,,,,,4,new,
+burning,subject,,,,,4,new,from descriptions
 cat,subject,animal,,,,4,new,
 celebrity,subject,,,,,4,new,
+creature,subject,,,,,4,new,from descriptions
 detailed collection,subject,,,,,4,new,
 dragon tattoo,subject,animal,,,,4,new,
 inner peace,subject,,,,,4,new,
@@ -404,7 +443,7 @@ simple tattoo,subject,,,,,4,new,
 small 1.5 inch,size,,,,,4,approved,
 strength tattoo,subject,,,,,4,new,
 superhero,subject,fantasy,,,,4,new,
-this week,subject,,,,,4,new,
+this week,junk,,,,,4,ignore,
 tribal tattoo,subject,,,,,4,new,
 wedding,subject,love,,,,4,new,
 wrist tattoo,subject,,,,,4,new,
@@ -433,6 +472,7 @@ gen z style,subject,,,,,3,new,
 half mandala,subject,spiritual,,,,3,new,
 heartbreak,subject,love,,,,3,new,
 indian culture,subject,,,,,3,new,
+latin,subject,,,,,3,new,from descriptions
 lightning,subject,celestial,,,,3,new,
 love pain,subject,love,,,,3,new,
 love tattoos,subject,love,,,,3,new,
@@ -682,7 +722,6 @@ elegant tattoo,subject,animal,,,,1,new,unsure
 elixir of everything,subject,,,,,1,new,unsure
 emotional strength,subject,dark,,,,1,new,unsure
 emotionally stable (probably),subject,dark,,,,1,new,unsure
-emotions,subject,dark,,,,1,new,unsure
 endless,subject,,,,,1,new,unsure
 even in dark,subject,dark,,,,1,new,unsure
 explicit glow,subject,,,,,1,new,unsure

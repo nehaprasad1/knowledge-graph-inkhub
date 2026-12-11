@@ -30,6 +30,20 @@ N_NEIGHBOURS = 10
 MIN_SHARE = 0.4
 FUZZY_CUTOFF = 0.85
 TOP_N = 8
+TOP_NEW = 5
+
+# template/marketing/shop words that must never become generated tags
+NOVEL_BLOCK = {
+    "tattoo", "tattoos", "ink", "inkhub", "semi", "permanent", "design",
+    "designs", "collection", "brand", "india", "price", "shipping",
+    "delivery", "order", "buy", "get", "free", "sale", "offer", "pack",
+    "packs", "bundle", "bundles", "preorder", "bogo", "new", "arrivals",
+    "trending", "best", "top", "selling", "sellers", "deal", "deals",
+    "discount", "cod", "prepaid", "waterproof", "sweatproof", "style",
+    "stylish", "wear", "care", "skin", "pain", "commitment",
+    # measurements (sizes live in the size group, not as novel tags)
+    "inch", "inches", "size", "sizes", "sized", "cm", "cms", "mm",
+}
 
 # Collections that are promo/offer buckets, never suggested.
 PROMO_PATTERNS = [
@@ -253,6 +267,8 @@ def main():
         for t in tl:
             if norm(t) not in tag_display:
                 tag_display[norm(t)] = t
+    # full existing tag vocabulary ("our tag collection") for novelty filter
+    existing_tag_norms = set(tag_display)
 
     nb_tag_scores, nb_coll_scores = [], []
     for i in range(len(prod)):
@@ -275,7 +291,49 @@ def main():
         nb_tag_scores.append(t_scores)
         nb_coll_scores.append(c_scores)
 
-    # ---- combine ----
+    # ---- method 3: novel tags from description (open vocabulary) ----
+    # top TF-IDF terms of this product that are neither KB terms nor
+    # existing tags anywhere -> genuinely new generated tags
+    feat = vec.get_feature_names_out()
+    X_csr = X.tocsr()
+    row_max = np.asarray(X.max(axis=1).todense()).ravel()
+    novel_scores = []
+    for i in range(len(prod)):
+        if row_max[i] <= 0:
+            novel_scores.append({})
+            continue
+        row = X_csr[i].toarray().ravel() / row_max[i]
+        order = np.argsort(-row, kind="stable")
+        picked = {}
+        picked_stems = set()
+        for j in order:
+            if len(picked) >= TOP_NEW or row[j] <= 0:
+                break
+            cand = str(feat[j])
+            parts = cand.split()
+            if len(parts) != 1:
+                continue  # unigrams only
+            if cand in kb_terms or cand in coll_norm_set:
+                continue
+            if cand in existing_tag_norms:
+                continue
+            # singular/plural fold per word: "names" == KB "names"? no ->
+            # == existing "name". also skips stem repeats already picked
+            def _sing(w):
+                return w[:-1] if len(w) > 4 and w.endswith("s") and not w.endswith("ss") else w
+            stem = _sing(cand)
+            if stem in picked_stems:
+                continue
+            if stem != cand and (stem in kb_terms or stem in existing_tag_norms
+                                 or stem in coll_norm_set):
+                continue
+            if cand in NOVEL_BLOCK or cand.isdigit():
+                continue
+            if len(cand) <= 3:
+                continue
+            picked[cand] = round(float(row[j]), 2)
+            picked_stems.add(stem)
+        novel_scores.append(picked)
     rows = []
     for i, r in prod.iterrows():
         have_tags = set(tags_norm[i])
@@ -306,6 +364,8 @@ def main():
         top_colls = sorted(pool.items(), key=lambda kv: (-kv[1], kv[0]))[:TOP_N]
         sug_tags = " | ".join(f"{kb_terms.get(t, t)} ({s:.2f})" for t, s in top_tags)
         sug_colls = " | ".join(f"{coll_display.get(c, c)} ({s:.2f})" for c, s in top_colls)
+        novel = sorted(novel_scores[i].items(), key=lambda kv: (-kv[1], kv[0]))
+        sug_novel = " | ".join(f"{t} ({s:.2f})" for t, s in novel)
 
         best = 0.0
         if top_tags:
@@ -327,6 +387,8 @@ def main():
             agree = max(agree, int(round(nb_c.get(c0, 0) * N_NEIGHBOURS)))
         if agree:
             parts.append(f"{agree}/{N_NEIGHBOURS} similar products")
+        if novel:
+            parts.append("novel from description: " + ", ".join(f"'{t}'" for t, _ in novel[:2]))
         reason = "; ".join(parts) if parts else "no KB match or neighbour consensus"
 
         rows.append({
@@ -335,6 +397,7 @@ def main():
             "current_tags": r["existing_tags_raw"] if str(r["existing_tags_raw"]) != "nan" else "",
             "suggested_tags": sug_tags,
             "suggested_collections": sug_colls,
+            "new_generated_tags": sug_novel,
             "confidence": confidence,
             "_best": round(float(best), 2),
             "reason": reason,
@@ -342,6 +405,7 @@ def main():
 
     out = pd.DataFrame(rows, columns=["handle", "title", "current_tags",
                                       "suggested_tags", "suggested_collections",
+                                      "new_generated_tags",
                                       "confidence", "reason"])
     out.to_csv(OUT_CSV, index=False)
 

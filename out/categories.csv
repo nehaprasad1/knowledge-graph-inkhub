@@ -2,482 +2,482 @@ id,title,main_theme,all_themes,theme_scores,styles,n_labels,n_content_terms,need
 gid://shopify/Product/10271196610875,1+1 = 11,words,words,words:0.52,minimal|typography,33,27,False,0
 gid://shopify/Product/9039384346939,11:11 manifestation,words,words,words:0.33,geometric|pattern,25,10,False,1
 gid://shopify/Product/8078029160763,A Great Feather,animal,animal,animal:0.70,,28,7,False,2
-gid://shopify/Product/10327964713275,ASCE,pop culture,pop culture,pop culture:0.52,illusion,18,5,False,3
-gid://shopify/Product/10325840494907,Above Everything,pop culture,pop culture|animal,pop culture:0.47;animal:0.30,,18,6,False,4
+gid://shopify/Product/10327964713275,ASCE,pop culture,pop culture,pop culture:0.53,illusion,18,5,False,3
+gid://shopify/Product/10325840494907,Above Everything,pop culture,pop culture|animal,pop culture:0.48;animal:0.30,,18,6,False,4
 gid://shopify/Product/8553140486459,Adiyogi,spiritual,spiritual,spiritual:1.00,,20,6,False,5
 gid://shopify/Product/9698663530811,Adventurer,nature,nature,nature:0.19,anime|geometric|minimalistic,25,16,False,6
 gid://shopify/Product/10273122320699,After Hours,celestial,celestial,celestial:0.09,anime,21,23,False,7
 gid://shopify/Product/10273171931451,Against the Odds,dark,dark,dark:0.11,minimalistic,31,24,False,8
 gid://shopify/Product/8469354676539,Aggressive Tiger,animal,animal,animal:0.57,,26,7,False,9
 gid://shopify/Product/10172901949755,Aham Brahmasmi,animal,animal,animal:0.08,,33,16,False,10
-gid://shopify/Product/10401134149947,Alexander's Creed Pack,,,,,6,2,False,11
+gid://shopify/Product/10401134149947,Alexander's Creed Pack,,,,,6,0,True,11
 gid://shopify/Product/10191825305915,Alexander’s Creed,animal,animal,animal:0.21,abstract|anime|artistic|geometric|minimalistic|pattern,41,25,False,12
 gid://shopify/Product/9109022146875,Alien Yog,celestial,celestial,celestial:0.19,,21,10,False,13
 gid://shopify/Product/9698654585147,All eyes on me,words,words,words:0.17,minimalistic,29,12,False,14
 gid://shopify/Product/10400576078139,Almost,words,words,words:0.26,typography,22,14,False,7
-gid://shopify/Product/10113319665979,Alpha Guard,celestial,celestial,celestial:0.18,,27,13,False,15
-gid://shopify/Product/10134152937787,Alpha Pack (Pack of 4),,,,,17,6,False,16
+gid://shopify/Product/10113319665979,Alpha Guard,celestial,celestial,celestial:0.19,,27,12,False,15
+gid://shopify/Product/10134152937787,Alpha Pack (Pack of 4),,,,,17,4,False,16
 gid://shopify/Product/9640827683131,Alpha Spirit,animal,animal,animal:0.41,anime,26,11,False,17
 gid://shopify/Product/9685695037755,Always By Your Side,love,love,love:0.14,,19,6,False,18
 gid://shopify/Product/9698664546619,Amore,love,love|nature,love:0.27;nature:0.27,anime|pattern,26,13,False,19
 gid://shopify/Product/10191808430395,Anant Shivoham,spiritual,spiritual,spiritual:0.30,abstract|artistic|geometric|line art|pattern,37,24,False,20
 gid://shopify/Product/10400726122811,Ananta Shiv,spiritual,spiritual,spiritual:0.66,,27,10,False,5
-gid://shopify/Product/8469351661883,Anchor,celestial,celestial,celestial:0.24,minimalistic,30,10,False,15
-gid://shopify/Product/10191809839419,Anchored Soul,animal,animal,animal:0.10,abstract|anime|artistic|geometric|pattern|tribal,38,28,False,21
-gid://shopify/Product/10327974936891,Ancient. Modern. Eternal.,pop culture,pop culture|spiritual,pop culture:0.68;spiritual:0.32,,19,4,False,3
-gid://shopify/Product/10401137590587,Angelic Aura Pack,,,,,5,2,False,11
-gid://shopify/Product/10270809358651,Angelic Knight,fantasy,fantasy,fantasy:0.20,anime|artistic|line art,19,14,False,22
-gid://shopify/Product/9216823689531,Angry Tiger,animal,animal,animal:0.26,,20,7,False,23
-gid://shopify/Product/10337093812539,Anime Ascend Pack,,,,,6,3,False,24
-gid://shopify/Product/10134149398843,Anime Pack (Pack of 4),fantasy,fantasy,fantasy:0.12,anime|cartoon|japanese,23,11,False,16
+gid://shopify/Product/8469351661883,Anchor,celestial,celestial,celestial:0.24,minimalistic,30,10,False,21
+gid://shopify/Product/10191809839419,Anchored Soul,animal,animal,animal:0.10,abstract|anime|artistic|geometric|pattern|tribal,38,28,False,22
+gid://shopify/Product/10327974936891,Ancient. Modern. Eternal.,pop culture,pop culture|spiritual,pop culture:0.69;spiritual:0.31,,19,4,False,3
+gid://shopify/Product/10401137590587,Angelic Aura Pack,,,,,5,0,True,11
+gid://shopify/Product/10270809358651,Angelic Knight,fantasy,fantasy,fantasy:0.20,anime|artistic|line art,19,14,False,23
+gid://shopify/Product/9216823689531,Angry Tiger,animal,animal,animal:0.26,,20,7,False,24
+gid://shopify/Product/10337093812539,Anime Ascend Pack,,,,,6,1,True,25
+gid://shopify/Product/10134149398843,Anime Pack (Pack of 4),fantasy,fantasy,fantasy:0.14,anime|cartoon|japanese,23,9,False,16
 gid://shopify/Product/10193212997947,Antah Aasti Prarambhah,spiritual,spiritual,spiritual:0.47,abstract|geometric|minimalistic|pattern,37,24,False,1
-gid://shopify/Product/10327947804987,Antarman,spiritual,spiritual|animal,spiritual:0.66;animal:0.26,,24,13,False,25
-gid://shopify/Product/10329996132667,Anugacchatu Pravaahe,pop culture,pop culture,pop culture:0.47,,18,5,False,26
-gid://shopify/Product/10337070186811,Apex Royale Pack,,,,,7,4,False,24
-gid://shopify/Product/9767461257531,Aquarius Flow,celestial,celestial,celestial:0.62,,29,12,False,21
-gid://shopify/Product/10270845370683,Arachne’s Curse,dark,dark|animal,dark:0.45;animal:0.25,abstract|anime|line art|minimalistic,23,16,False,27
-gid://shopify/Product/10355110838587,Arachnid Love,love,love,love:0.25,abstract|anime|illusion,42,35,False,28
-gid://shopify/Product/10304889323835,Archangel,spiritual,spiritual,spiritual:0.47,,28,21,False,29
-gid://shopify/Product/8461035864379,Armband Honeycomb,spiritual,spiritual,spiritual:0.21,geometric,21,9,False,30
-gid://shopify/Product/9107720798523,Armor Band,spiritual,spiritual,spiritual:0.08,,24,7,False,31
+gid://shopify/Product/10327947804987,Antarman,spiritual,spiritual|animal,spiritual:0.66;animal:0.26,,24,13,False,26
+gid://shopify/Product/10329996132667,Anugacchatu Pravaahe,pop culture,pop culture,pop culture:0.48,,18,5,False,27
+gid://shopify/Product/10337070186811,Apex Royale Pack,,,,,7,2,False,25
+gid://shopify/Product/9767461257531,Aquarius Flow,celestial,celestial,celestial:0.62,,29,12,False,22
+gid://shopify/Product/10270845370683,Arachne’s Curse,dark,dark|animal,dark:0.45;animal:0.25,abstract|anime|line art|minimalistic,23,16,False,28
+gid://shopify/Product/10355110838587,Arachnid Love,love,love,love:0.25,abstract|anime|illusion,42,35,False,29
+gid://shopify/Product/10304889323835,Archangel,spiritual,spiritual,spiritual:0.47,,28,21,False,30
+gid://shopify/Product/8461035864379,Armband Honeycomb,spiritual,spiritual,spiritual:0.21,geometric,21,9,False,31
+gid://shopify/Product/9107720798523,Armor Band,spiritual,spiritual,spiritual:0.08,,24,7,False,32
 gid://shopify/Product/9685680128315,Arrow of Guard,love,love,love:0.12,line art,26,8,False,18
-gid://shopify/Product/10192346415419,Ascend,animal,animal,animal:0.19,,29,8,False,32
-gid://shopify/Product/8469352120635,Astronaut,celestial,celestial,celestial:0.24,,27,9,False,33
-gid://shopify/Product/10273164493115,Atomic Balance,spiritual,spiritual,spiritual:0.16,geometric|line art|minimalist|minimalistic|symmetry,45,40,False,34
-gid://shopify/Product/10157195166011,Avocado Mood,pop culture,pop culture,pop culture:0.16,abstract|artistic|cartoon,23,15,False,30
-gid://shopify/Product/10172905226555,Awaara,words,words,words:0.22,illusion|minimalistic,29,14,False,32
-gid://shopify/Product/10191836184891,BATCODE,fantasy,fantasy,fantasy:0.29,minimalistic,28,11,False,35
-gid://shopify/Product/10270588469563,BUSHIDO PACK,fantasy,fantasy,fantasy:0.28,anime|artistic|japanese|line art,18,15,False,22
+gid://shopify/Product/10192346415419,Ascend,animal,animal,animal:0.19,,29,8,False,33
+gid://shopify/Product/8469352120635,Astronaut,celestial,celestial,celestial:0.24,,27,9,False,34
+gid://shopify/Product/10273164493115,Atomic Balance,spiritual,spiritual,spiritual:0.16,geometric|line art|minimalist|minimalistic|symmetry,45,40,False,35
+gid://shopify/Product/10157195166011,Avocado Mood,love,love,love:0.09,abstract|artistic|cartoon,23,11,False,31
+gid://shopify/Product/10172905226555,Awaara,words,words,words:0.22,illusion|minimalistic,29,14,False,33
+gid://shopify/Product/10191836184891,BATCODE,fantasy,fantasy,fantasy:0.29,minimalistic,28,11,False,21
+gid://shopify/Product/10270588469563,BUSHIDO PACK,fantasy,fantasy,fantasy:0.31,anime|artistic|japanese|line art,18,13,False,23
 gid://shopify/Product/10159705129275,Baby,spiritual,spiritual,spiritual:0.12,abstract,26,8,False,36
 gid://shopify/Product/10273122910523,Bad Idea,dark,dark,dark:0.22,symmetrical,17,17,False,37
 gid://shopify/Product/10113312751931,Baddie Drip,fantasy,fantasy,fantasy:0.10,abstract|anime,21,13,False,38
 gid://shopify/Product/8469352841531,Bajarangbali,spiritual,spiritual,spiritual:0.42,,21,5,False,39
 gid://shopify/Product/9039391588667,Balance,words,words,words:0.50,,27,9,False,14
 gid://shopify/Product/10249781870907,Balance Arrow,spiritual,spiritual,spiritual:0.25,artistic|geometric|line art|minimalistic,19,11,False,40
-gid://shopify/Product/10291996623163,Balance of Power Pack,spiritual,spiritual,spiritual:0.07,minimal|symmetry,23,20,False,37
+gid://shopify/Product/10291996623163,Balance of Power Pack,spiritual,spiritual,spiritual:0.08,minimal|symmetry,23,18,False,37
 gid://shopify/Product/10249780068667,Balidan,spiritual,spiritual,spiritual:0.74,,22,6,False,5
 gid://shopify/Product/10273171636539,Band of Night,dark,dark,dark:0.19,line art|minimalistic,31,25,False,41
 gid://shopify/Product/10355088785723,Barely OK,words,words,words:0.30,minimal,36,21,False,7
-gid://shopify/Product/10273121960251,Bark Scorpion,celestial,celestial,celestial:0.24,,17,16,False,21
+gid://shopify/Product/10273121960251,Bark Scorpion,celestial,celestial,celestial:0.24,,17,16,False,22
 gid://shopify/Product/10270843076923,Be Here Now,words,words,words:0.15,line art|minimalistic,18,14,False,42
 gid://shopify/Product/10270798184763,Be Real,words,words,words:0.30,line art|minimalistic,19,15,False,42
 gid://shopify/Product/10156881412411,Be Your Own Light,spiritual,spiritual,spiritual:1.00,,24,8,False,43
 gid://shopify/Product/9785529499963,Beacon of Hope,animal,animal,animal:0.23,,27,11,False,44
 gid://shopify/Product/9698652487995,Beast Blade,animal,animal|dark,animal:0.35;dark:0.35,anime,23,12,False,9
-gid://shopify/Product/10273165181243,Becoming,animal,animal,animal:0.05,line art|minimalistic,45,42,False,34
-gid://shopify/Product/10114024702267,Berserk Symbol of Sacrifice,pop culture,pop culture,pop culture:0.23,anime,32,14,False,45
+gid://shopify/Product/10273165181243,Becoming,animal,animal,animal:0.05,line art|minimalistic,45,42,False,35
+gid://shopify/Product/10114024702267,Berserk Symbol of Sacrifice,fantasy,fantasy,fantasy:0.18,anime,32,10,False,45
 gid://shopify/Product/10273156170043,Between Us,love,love,love:0.18,minimalistic,15,15,False,46
 gid://shopify/Product/9699367584059,Beyond Death,dark,dark|spiritual,dark:0.41;spiritual:0.31,,25,7,False,47
 gid://shopify/Product/10289036722491,Beyond Your Past,pop culture,pop culture,pop culture:0.11,minimal,25,18,False,48
-gid://shopify/Product/10157756580155,Bholenath,spiritual,spiritual,spiritual:0.49,,23,11,False,5
+gid://shopify/Product/10157756580155,Bholenath,spiritual,spiritual,spiritual:0.64,,23,8,False,5
 gid://shopify/Product/8461035897147,Bicep Eagle,animal,animal,animal:0.58,,29,8,False,49
 gid://shopify/Product/9357251281211,Birds Freedom,animal,animal,animal:0.31,,23,5,False,36
 gid://shopify/Product/9698630762811,Blade and Bloom,nature,nature,nature:0.33,anime,30,14,False,50
 gid://shopify/Product/10289504387387,Blade of Balance,dark,dark,dark:0.14,,28,19,False,51
-gid://shopify/Product/10157308739899,Blade of Shadows,dark,dark,dark:0.25,anime|artistic|tribal,23,12,False,52
+gid://shopify/Product/10157308739899,Blade of Shadows,dark,dark|fantasy,dark:0.37;fantasy:0.30,anime|artistic|tribal,23,8,False,52
 gid://shopify/Product/8461035340091,Bleeding Skull,dark,dark|celestial,dark:0.40;celestial:0.33,,29,6,False,15
-gid://shopify/Product/10159704211771,Blessed,love,love,love:0.09,,32,13,False,10
-gid://shopify/Product/10330125304123,Blessed & Unbothered,pop culture,pop culture,pop culture:0.65,,19,3,False,3
+gid://shopify/Product/10159704211771,Blessed,love,love,love:0.09,,32,13,False,53
+gid://shopify/Product/10330125304123,Blessed & Unbothered,pop culture,pop culture,pop culture:1.00,,19,2,False,3
 gid://shopify/Product/10273164132667,Bloodbound Rune,dark,dark,dark:0.23,line art|minimalistic,47,42,False,41
-gid://shopify/Product/10304890110267,Bloom & Beyond Pack,nature,nature,nature:0.19,line art|minimal,32,28,False,53
-gid://shopify/Product/10337101480251,Bloom Of Love Pack,,,,,7,3,False,24
-gid://shopify/Product/8469350646075,Bold Vikings,spiritual,spiritual,spiritual:0.29,geometric,25,6,False,54
+gid://shopify/Product/10304890110267,Bloom & Beyond Pack,nature,nature,nature:0.20,line art|minimal,32,27,False,54
+gid://shopify/Product/10337101480251,Bloom Of Love Pack,,,,,7,1,True,25
+gid://shopify/Product/8469350646075,Bold Vikings,spiritual,spiritual,spiritual:0.29,geometric,25,6,False,55
 gid://shopify/Product/9698621653307,Botanical Cat,animal,animal|nature,animal:0.34;nature:0.30,anime,24,10,False,19
-gid://shopify/Product/10329998360891,Boundaries,pop culture,pop culture,pop culture:0.47,,18,5,False,26
+gid://shopify/Product/10329998360891,Boundaries,pop culture,pop culture,pop culture:0.48,,18,5,False,27
 gid://shopify/Product/10157211058491,Boundless Horizons,spiritual,spiritual,spiritual:0.20,artistic,25,14,False,6
 gid://shopify/Product/9039403614523,Breathe,words,words,words:0.53,,28,9,False,14
-gid://shopify/Product/10273152172347,Breathe light,words,words,words:0.21,,19,20,False,55
-gid://shopify/Product/9607237796155,Breathing Om,spiritual,spiritual|flower,spiritual:0.42;flower:0.29,anime|mandala|minimalistic,26,7,False,56
-gid://shopify/Product/8078025654587,Broadcast,music,music,music:0.25,,28,7,False,15
-gid://shopify/Product/10098866913595,Broken Heart,love,love,love:0.21,,34,23,False,57
+gid://shopify/Product/10273152172347,Breathe light,words,words,words:0.21,,19,20,False,56
+gid://shopify/Product/9607237796155,Breathing Om,spiritual,spiritual|flower,spiritual:0.42;flower:0.29,anime|mandala|minimalistic,26,7,False,57
+gid://shopify/Product/8078025654587,Broadcast,music,music,music:0.25,,28,7,False,21
+gid://shopify/Product/10098866913595,Broken Heart,love,love,love:0.21,,34,23,False,58
 gid://shopify/Product/9685693858107,Brother Sister Unbreakable Tie,love,love,love:0.14,,18,7,False,18
-gid://shopify/Product/8461036224827,Buddha,spiritual,spiritual,spiritual:0.63,,24,4,False,58
+gid://shopify/Product/8461036224827,Buddha,spiritual,spiritual,spiritual:0.63,,24,4,False,59
 gid://shopify/Product/10288353509691,Built Different,words,words,words:0.14,minimal|typography,27,19,False,7
-gid://shopify/Product/9767411548475,Bullish Ascent,animal,animal,animal:0.14,,21,7,False,59
+gid://shopify/Product/9767411548475,Bullish Ascent,animal,animal,animal:0.14,,21,7,False,38
 gid://shopify/Product/10273151648059,Burning Desire,dark,dark,dark:0.23,,22,20,False,60
-gid://shopify/Product/10277720752443,Burning Hearts Pack,love,love,love:0.29,,38,30,False,60
+gid://shopify/Product/10277720752443,Burning Hearts Pack,love,love,love:0.30,,38,28,False,60
 gid://shopify/Product/8461035405627,Butterfly Larvae,animal,animal,animal:0.37,minimalistic,32,13,False,2
-gid://shopify/Product/10270580572475,CHOSEN ONE PACK,animal,animal,animal:0.16,artistic|line art|minimalistic|pattern|tribal,22,21,False,27
-gid://shopify/Product/10191834480955,CODE47,celestial,celestial,celestial:0.21,minimalistic,29,11,False,61
-gid://shopify/Product/10130973589819,Calculated Risk,animal,animal,animal:0.18,minimalistic,31,14,False,62
+gid://shopify/Product/10270580572475,CHOSEN ONE PACK,animal,animal,animal:0.17,artistic|line art|minimalistic|pattern|tribal,22,19,False,28
+gid://shopify/Product/10191834480955,CODE47,celestial,celestial,celestial:0.21,minimalistic,29,11,False,21
+gid://shopify/Product/10130973589819,Calculated Risk,animal,animal,animal:0.18,minimalistic,31,14,False,16
 gid://shopify/Product/10400573129019,Can and Will,words,words,words:0.48,typography,27,18,False,7
-gid://shopify/Product/10399305433403,Caped Crusader,fantasy,fantasy,fantasy:0.23,,21,13,False,28
-gid://shopify/Product/9767418233147,Capricorn Crest,celestial,celestial,celestial:0.46,,25,11,False,21
-gid://shopify/Product/10311040303419,Captain Cool,pop culture,pop culture,pop culture:1.00,,2,2,True,63
-gid://shopify/Product/9718259876155,Caring mother,words,words,words:0.31,,28,7,False,64
+gid://shopify/Product/10399305433403,Caped Crusader,fantasy,fantasy,fantasy:0.23,,21,13,False,61
+gid://shopify/Product/9767418233147,Capricorn Crest,celestial,celestial,celestial:0.46,,25,11,False,22
+gid://shopify/Product/10311040303419,Captain Cool,,,,,2,0,True,11
+gid://shopify/Product/9718259876155,Caring mother,words,words,words:0.31,,28,7,False,62
 gid://shopify/Product/9108967850299,Carpe Diem,words,words,words:0.37,,28,6,False,14
-gid://shopify/Product/8461035569467,Cat On The Moon,animal,animal,animal:0.55,,29,10,False,65
+gid://shopify/Product/8461035569467,Cat On The Moon,animal,animal,animal:0.55,,29,10,False,63
 gid://shopify/Product/8469352153403,Catchy Butterfly,animal,animal,animal:0.46,,31,9,False,2
-gid://shopify/Product/10270841143611,Caught in Love,animal,animal,animal:0.17,artistic|line art|minimalistic,21,14,False,66
-gid://shopify/Product/8461035372859,Celestial Axis,travel,travel,travel:0.18,artistic,25,9,False,67
-gid://shopify/Product/10327963795771,Celestial Mood Pack,,,,,6,3,False,24
-gid://shopify/Product/9590022897979,Celestial Moth,animal,animal,animal:0.46,,27,11,False,68
-gid://shopify/Product/10273173176635,Certified Menace,words,words,words:0.18,minimal|minimalistic|typography,28,22,False,69
-gid://shopify/Product/10193209819451,Champion’s Code Armband,spiritual,spiritual,spiritual:0.20,abstract|geometric,27,16,False,30
-gid://shopify/Product/10329997214011,Chanted By The Stars,spiritual,spiritual|animal,spiritual:0.68;animal:0.27,,25,12,False,25
-gid://shopify/Product/10131070484795,Chaotic Cute Pack,spiritual,spiritual,spiritual:0.20,anime|cartoon,31,23,False,70
-gid://shopify/Product/9785537626427,Chaotic Mess,love,love,love:0.15,line art,28,15,False,71
-gid://shopify/Product/10311042793787,Chase God,pop culture,pop culture,pop culture:1.00,,2,2,True,63
+gid://shopify/Product/10270841143611,Caught in Love,animal,animal,animal:0.17,artistic|line art|minimalistic,21,14,False,64
+gid://shopify/Product/8461035372859,Celestial Axis,travel,travel,travel:0.18,artistic,25,9,False,65
+gid://shopify/Product/10327963795771,Celestial Mood Pack,,,,,6,1,True,25
+gid://shopify/Product/9590022897979,Celestial Moth,animal,animal,animal:0.54,,27,9,False,2
+gid://shopify/Product/10273173176635,Certified Menace,words,words,words:0.18,minimal|minimalistic|typography,28,22,False,66
+gid://shopify/Product/10193209819451,Champion’s Code Armband,spiritual,spiritual,spiritual:0.20,abstract|geometric,27,16,False,31
+gid://shopify/Product/10329997214011,Chanted By The Stars,spiritual,spiritual|animal,spiritual:0.68;animal:0.27,,25,12,False,26
+gid://shopify/Product/10131070484795,Chaotic Cute Pack,spiritual,spiritual,spiritual:0.20,anime|cartoon,31,23,False,67
+gid://shopify/Product/9785537626427,Chaotic Mess,love,love,love:0.15,line art,28,15,False,45
+gid://shopify/Product/10311042793787,Chase God,,,,,2,0,True,11
 gid://shopify/Product/10400565920059,Chase Paper,pop culture,pop culture,pop culture:0.13,,24,17,False,7
-gid://shopify/Product/10152450392379,Chaturbhuj,spiritual,spiritual,spiritual:0.79,,25,7,False,72
-gid://shopify/Product/10069814182203,Chennai Super Kings,pop culture,pop culture|animal,pop culture:0.63;animal:0.30,,9,8,False,73
+gid://shopify/Product/10152450392379,Chaturbhuj,spiritual,spiritual,spiritual:0.79,,25,7,False,68
+gid://shopify/Product/10069814182203,Chennai Super Kings,pop culture,pop culture|animal,pop culture:0.60;animal:0.33,,9,7,False,69
 gid://shopify/Product/10177164116283,Cherry Chic,animal,animal,animal:0.26,,27,10,False,14
 gid://shopify/Product/10273163182395,Cherry in Dark,dark,dark,dark:0.21,artistic|line art|minimalistic,38,31,False,8
 gid://shopify/Product/10170368590139,Chhatrapati Mark,animal,animal|spiritual,animal:0.37;spiritual:0.36,,27,10,False,9
-gid://shopify/Product/10247534281019,Christmas Spirit,celestial,celestial,celestial:0.32,artistic|line art|minimalistic,16,11,False,74
-gid://shopify/Product/10098895192379,Circular Om,spiritual,spiritual,spiritual:0.53,,34,18,False,57
-gid://shopify/Product/10310460440891,City of Nizams,pop culture,pop culture,pop culture:1.00,,2,2,True,63
-gid://shopify/Product/10131355337019,Claimed,love,love,love:0.21,,28,14,False,75
-gid://shopify/Product/9698655895867,Clouded Moonlight,celestial,celestial,celestial:0.46,minimalistic,28,11,False,76
-gid://shopify/Product/10156913557819,Cocktail Hour,animal,animal,animal:0.07,minimalistic,33,16,False,10
-gid://shopify/Product/10131350651195,Code of Courage,love,love,love:0.11,,26,10,False,16
-gid://shopify/Product/9701008310587,Comeback,words,words,words:0.56,,25,8,False,77
-gid://shopify/Product/8461035143483,Compass,travel,travel,travel:0.23,,24,6,False,67
-gid://shopify/Product/9803439833403,Compass Voyage,celestial,celestial,celestial:0.29,,25,11,False,78
-gid://shopify/Product/10289035411771,Consistent,words,words,words:0.27,lettering|minimal|typography,25,21,False,55
-gid://shopify/Product/10177135214907,Continue,spiritual,spiritual,spiritual:0.25,,27,12,False,58
+gid://shopify/Product/10247534281019,Christmas Spirit,celestial,celestial,celestial:0.35,artistic|line art|minimalistic,16,10,False,70
+gid://shopify/Product/10098895192379,Circular Om,spiritual,spiritual,spiritual:0.53,,34,18,False,58
+gid://shopify/Product/10310460440891,City of Nizams,,,,,2,0,True,11
+gid://shopify/Product/10131355337019,Claimed,love,love,love:0.21,,28,14,False,71
+gid://shopify/Product/9698655895867,Clouded Moonlight,celestial,celestial,celestial:0.46,minimalistic,28,11,False,72
+gid://shopify/Product/10156913557819,Cocktail Hour,animal,animal,animal:0.07,minimalistic,33,16,False,71
+gid://shopify/Product/10131350651195,Code of Courage,love,love,love:0.11,,26,10,False,53
+gid://shopify/Product/9701008310587,Comeback,words,words,words:0.56,,25,8,False,73
+gid://shopify/Product/8461035143483,Compass,travel,travel,travel:0.23,,24,6,False,65
+gid://shopify/Product/9803439833403,Compass Voyage,celestial,celestial,celestial:0.29,,25,11,False,74
+gid://shopify/Product/10289035411771,Consistent,words,words,words:0.27,lettering|minimal|typography,25,21,False,56
+gid://shopify/Product/10177135214907,Continue,spiritual,spiritual,spiritual:0.25,,27,12,False,32
 gid://shopify/Product/10291002999099,Contour Snake,words,words,words:0.09,line art|minimal,26,20,False,48
-gid://shopify/Product/10277750243643,Controlled Chaos Pack,dark,dark,dark:0.18,symmetry,48,42,False,60
+gid://shopify/Product/10277750243643,Controlled Chaos Pack,dark,dark,dark:0.19,symmetry,48,40,False,60
 gid://shopify/Product/10355094651195,Core Dominion,spiritual,spiritual,spiritual:0.12,minimal|symmetry,36,18,False,37
-gid://shopify/Product/10273161150779,Core Forces,spiritual,spiritual,spiritual:0.20,artistic|geometric|line art|minimal|minimalistic,49,44,False,79
-gid://shopify/Product/9607230652731,Core Love,love,love,love:0.27,illusion|line art,31,14,False,80
-gid://shopify/Product/9767425802555,Cosmic Cancer,celestial,celestial,celestial:0.50,,19,13,False,21
-gid://shopify/Product/9590026469691,Cosmic Petal,celestial,celestial|spiritual,celestial:0.44;spiritual:0.35,anime|mandala,26,12,False,76
+gid://shopify/Product/10273161150779,Core Forces,spiritual,spiritual,spiritual:0.20,artistic|geometric|line art|minimal|minimalistic,49,44,False,75
+gid://shopify/Product/9607230652731,Core Love,love,love,love:0.27,illusion|line art,31,14,False,76
+gid://shopify/Product/9767425802555,Cosmic Cancer,celestial,celestial,celestial:0.50,,19,13,False,22
+gid://shopify/Product/9590026469691,Cosmic Petal,celestial,celestial|spiritual,celestial:0.44;spiritual:0.35,anime|mandala,26,12,False,72
 gid://shopify/Product/10270826201403,Cosmic Phoenix,animal,animal,animal:0.38,anime|artistic|line art,25,17,False,42
 gid://shopify/Product/10251714363707,Cosmic Shiva,spiritual,spiritual,spiritual:0.28,artistic|line art,25,20,False,13
-gid://shopify/Product/10177176961339,Cosmic Surge,celestial,celestial,celestial:0.37,illusion,26,8,False,33
-gid://shopify/Product/8078026670395,Couple Heartbeat,spiritual,spiritual,spiritual:0.51,illusion|line art,27,10,False,81
-gid://shopify/Product/10270836293947,Crave,love,love,love:0.31,artistic|line art|minimalistic,20,14,False,66
-gid://shopify/Product/10104231854395,Crimson Butterfly,animal,animal,animal:0.28,artistic|line art,23,13,False,82
+gid://shopify/Product/10177176961339,Cosmic Surge,celestial,celestial,celestial:0.37,illusion,26,8,False,34
+gid://shopify/Product/8078026670395,Couple Heartbeat,spiritual,spiritual,spiritual:0.51,illusion|line art,27,10,False,77
+gid://shopify/Product/10270836293947,Crave,love,love,love:0.31,artistic|line art|minimalistic,20,14,False,64
+gid://shopify/Product/10104231854395,Crimson Butterfly,animal,animal,animal:0.28,artistic|line art,23,13,False,78
 gid://shopify/Product/10273166524731,Crimson Glow,dark,dark,dark:0.29,line art|minimalistic,45,39,False,41
-gid://shopify/Product/10159718662459,Crimson Petals,animal,animal,animal:0.21,anime|japanese,29,15,False,70
-gid://shopify/Product/9698650849595,Cunning Steel,dark,dark,dark:0.45,,22,10,False,83
-gid://shopify/Product/9718090891579,Cute Dinosaur,love,love,love:0.18,minimalistic,25,12,False,76
-gid://shopify/Product/10157298975035,Cyclone Knot,,,,illusion,22,2,False,33
-gid://shopify/Product/10277702205755,DC Icons Pack,celestial,celestial,celestial:0.06,,35,30,False,60
-gid://shopify/Product/10331258716475,Daddy's Girl,spiritual,spiritual,spiritual:0.46,,20,3,False,84
-gid://shopify/Product/10170363445563,Daggerfly,animal,animal,animal:0.32,illusion,20,9,False,33
-gid://shopify/Product/9607246381371,Daisy Essence,spiritual,spiritual,spiritual:0.37,anime|mandala,27,12,False,85
-gid://shopify/Product/10098930909499,Damru Om,spiritual,spiritual,spiritual:0.54,artistic|line art,29,16,False,86
-gid://shopify/Product/10275719938363,Dangerously Desired Pack,nature,nature,nature:0.11,,35,30,False,60
-gid://shopify/Product/10355099959611,Dare You,words,words,words:0.55,illusion|minimal|typography,33,16,False,87
-gid://shopify/Product/8469352775995,Dark Butterfly,animal,animal,animal:0.59,,23,9,False,68
-gid://shopify/Product/10277737824571,Dark Humor Pack,dark,dark,dark:0.14,,35,27,False,60
-gid://shopify/Product/8078028800315,Dark Side In Naruto,fantasy,fantasy,fantasy:0.79,anime,26,4,False,88
-gid://shopify/Product/10355100909883,Dark Trinity,dark,dark,dark:0.21,,31,13,False,87
+gid://shopify/Product/10159718662459,Crimson Petals,animal,animal,animal:0.21,anime|japanese,29,15,False,67
+gid://shopify/Product/9698650849595,Cunning Steel,dark,dark,dark:0.45,,22,10,False,79
+gid://shopify/Product/9718090891579,Cute Dinosaur,love,love,love:0.18,minimalistic,25,12,False,80
+gid://shopify/Product/10157298975035,Cyclone Knot,,,,illusion,22,2,False,25
+gid://shopify/Product/10277702205755,DC Icons Pack,celestial,celestial,celestial:0.07,,35,28,False,60
+gid://shopify/Product/10331258716475,Daddy's Girl,spiritual,spiritual,spiritual:0.46,,20,3,False,81
+gid://shopify/Product/10170363445563,Daggerfly,animal,animal,animal:0.32,illusion,20,9,False,34
+gid://shopify/Product/9607246381371,Daisy Essence,spiritual,spiritual,spiritual:0.37,anime|mandala,27,12,False,82
+gid://shopify/Product/10098930909499,Damru Om,spiritual,spiritual,spiritual:0.54,artistic|line art,29,16,False,83
+gid://shopify/Product/10275719938363,Dangerously Desired Pack,nature,nature,nature:0.11,,35,28,False,60
+gid://shopify/Product/10355099959611,Dare You,words,words,words:0.55,illusion|minimal|typography,33,16,False,7
+gid://shopify/Product/8469352775995,Dark Butterfly,animal,animal,animal:0.59,,23,9,False,2
+gid://shopify/Product/10277737824571,Dark Humor Pack,dark,dark,dark:0.15,,35,25,False,60
+gid://shopify/Product/8078028800315,Dark Side In Naruto,fantasy,fantasy,fantasy:0.79,anime,26,4,False,84
+gid://shopify/Product/10355100909883,Dark Trinity,dark,dark,dark:0.21,,31,13,False,85
 gid://shopify/Product/10273162363195,Deal Me In,dark,dark,dark:0.08,artistic|line art|minimalistic,41,33,False,8
-gid://shopify/Product/8573627072827,Death One Piece Trafalgar,pop culture,pop culture|fantasy,pop culture:0.33;fantasy:0.28,anime,19,7,False,45
-gid://shopify/Product/10114027389243,Deer Mode,pop culture,pop culture,pop culture:0.17,geometric,28,17,False,61
-gid://shopify/Product/10069810970939,Delhi Capitals,pop culture,pop culture,pop culture:0.64,,9,7,False,73
-gid://shopify/Product/10310459228475,Desert Flex,pop culture,pop culture,pop culture:1.00,,2,2,True,63
-gid://shopify/Product/10131378569531,Devil Dragon,love,love,love:0.26,,21,8,False,89
-gid://shopify/Product/10329997541691,Devoted One,spiritual,spiritual|animal,spiritual:0.68;animal:0.27,,26,12,False,25
+gid://shopify/Product/8573627072827,Death One Piece Trafalgar,fantasy,fantasy,fantasy:0.42,anime,19,5,False,24
+gid://shopify/Product/10114027389243,Deer Mode,spiritual,spiritual,spiritual:0.17,geometric,28,14,False,15
+gid://shopify/Product/10069810970939,Delhi Capitals,pop culture,pop culture,pop culture:0.61,,9,6,False,69
+gid://shopify/Product/10310459228475,Desert Flex,,,,,2,0,True,11
+gid://shopify/Product/10131378569531,Devil Dragon,love,love|pop culture,love:0.26;pop culture:0.26,,21,8,False,86
+gid://shopify/Product/10329997541691,Devoted One,spiritual,spiritual|animal,spiritual:0.68;animal:0.27,,26,12,False,26
 gid://shopify/Product/10273132609851,Diamond in the Dark,nature,nature,nature:0.17,,19,21,False,0
-gid://shopify/Product/10399303958843,Die With Memories,words,words,words:0.42,typography,25,17,False,90
-gid://shopify/Product/9039405809979,Dielemma,words,words,words:0.27,,31,10,False,64
+gid://shopify/Product/10399303958843,Die With Memories,words,words,words:0.42,typography,25,17,False,87
+gid://shopify/Product/9039405809979,Dielemma,words,words,words:0.27,,31,10,False,62
 gid://shopify/Product/9656831705403,Digital Roots,nature,nature,nature:0.16,abstract,26,6,False,42
-gid://shopify/Product/10310456901947,Dil Wali Dilli,pop culture,pop culture,pop culture:1.00,,2,2,True,63
-gid://shopify/Product/9590025421115,Discipline,words,words,words:0.37,minimalistic,36,13,False,77
-gid://shopify/Product/9803626709307,Diva Energy Pack,animal,animal,animal:0.26,mandala,23,16,False,91
-gid://shopify/Product/10123071717691,Diva Energy Tattoo Packs,animal,animal,animal:0.26,mandala,23,16,False,91
-gid://shopify/Product/9590017130811,Divine,words,words,words:0.50,,29,7,False,92
+gid://shopify/Product/10310456901947,Dil Wali Dilli,,,,,2,0,True,11
+gid://shopify/Product/9590025421115,Discipline,words,words,words:0.37,minimalistic,36,13,False,73
+gid://shopify/Product/9803626709307,Diva Energy Pack,animal,animal,animal:0.26,mandala,23,16,False,88
+gid://shopify/Product/10123071717691,Diva Energy Tattoo Packs,animal,animal,animal:0.26,mandala,23,16,False,88
+gid://shopify/Product/9590017130811,Divine,words,words,words:0.50,,29,7,False,89
 gid://shopify/Product/10191830122811,Divine Pulse,spiritual,spiritual,spiritual:0.78,,28,7,False,5
-gid://shopify/Product/10170197606715,Divine Ratio,spiritual,spiritual,spiritual:0.16,illusion|line art,23,13,False,59
+gid://shopify/Product/10170197606715,Divine Ratio,spiritual,spiritual,spiritual:0.16,illusion|line art,23,13,False,38
 gid://shopify/Product/8508593045819,Divine Trishul,spiritual,spiritual,spiritual:1.00,,22,4,False,5
 gid://shopify/Product/10270811226427,Do Epic Shit.,words,words,words:0.37,line art|minimalistic,15,12,False,42
 gid://shopify/Product/10098898534715,Do It,words,words,words:0.31,line art|minimalistic,28,13,False,42
-gid://shopify/Product/10273151254843,Do What You Love,words,words,words:0.25,,17,19,False,55
-gid://shopify/Product/9109103542587,Don't Quit,words,words,words:0.45,,29,8,False,77
-gid://shopify/Product/10355058671931,Don't Stop,words,words,words:0.45,minimal|typography,38,20,False,55
+gid://shopify/Product/10273151254843,Do What You Love,words,words,words:0.25,,17,19,False,56
+gid://shopify/Product/9109103542587,Don't Quit,words,words,words:0.45,,29,8,False,73
+gid://shopify/Product/10355058671931,Don't Stop,words,words,words:0.45,minimal|typography,38,20,False,56
 gid://shopify/Product/10273162068283,Don’t Start,dark,dark,dark:0.11,artistic|line art|minimalistic,42,38,False,8
 gid://shopify/Product/8078029553979,Double Lightning Mini,celestial,celestial,celestial:0.30,minimalistic,31,7,False,15
-gid://shopify/Product/8950840099131,Dragon Ballz Goku,fantasy,fantasy,fantasy:0.35,anime|japanese,23,5,False,93
+gid://shopify/Product/8950840099131,Dragon Ballz Goku,fantasy,fantasy,fantasy:0.35,anime|japanese,23,5,False,24
 gid://shopify/Product/10251579130171,Dragon of the North,animal,animal|fantasy,animal:0.31;fantasy:0.25,anime|artistic|japanese|line art,22,13,False,52
-gid://shopify/Product/10275743400251,Dragon’s Domain Pack,fantasy,fantasy,fantasy:0.15,line art,30,26,False,94
+gid://shopify/Product/10275743400251,Dragon’s Domain Pack,fantasy,fantasy,fantasy:0.15,line art,30,24,False,90
 gid://shopify/Product/10192343564603,Drift,spiritual,spiritual,spiritual:0.12,illusion,27,8,False,36
-gid://shopify/Product/10191833858363,Dual Faces,celestial,celestial,celestial:0.09,anime|minimalistic|pattern,42,20,False,95
+gid://shopify/Product/10191833858363,Dual Faces,celestial,celestial,celestial:0.09,anime|minimalistic|pattern,42,19,False,91
 gid://shopify/Product/10104235065659,Dual Koi Tattoo,animal,animal,animal:0.39,line art|minimalistic,27,14,False,40
 gid://shopify/Product/10104236900667,Dual Tone Yin Yang,celestial,celestial,celestial:0.16,line art|minimalistic,27,12,False,40
-gid://shopify/Product/10329999278395,Duality Bites,dark,dark|animal,dark:0.51;animal:0.28,,17,6,False,4
+gid://shopify/Product/10329999278395,Duality Bites,dark,dark|animal,dark:0.51;animal:0.28,,17,6,False,47
 gid://shopify/Product/9108770619707,Dumbbell,love,love,love:0.30,,21,4,False,45
-gid://shopify/Product/10289033314619,Duty is Divine,spiritual,spiritual,spiritual:0.28,line art|minimal,26,20,False,29
-gid://shopify/Product/10270589976891,ETERNAL SHIVA PACK,spiritual,spiritual,spiritual:0.46,artistic|line art,20,19,False,96
+gid://shopify/Product/10289033314619,Duty is Divine,spiritual,spiritual,spiritual:0.28,line art|minimal,26,20,False,30
+gid://shopify/Product/10270589976891,ETERNAL SHIVA PACK,spiritual,spiritual,spiritual:0.49,artistic|line art,20,17,False,92
 gid://shopify/Product/8461035503931,Eagle On the Chest,animal,animal,animal:0.64,,26,7,False,49
-gid://shopify/Product/10311037747515,Earrings & Boundaries,pop culture,pop culture,pop culture:1.00,,2,2,True,63
-gid://shopify/Product/10131402096955,Echo Strip,spiritual,spiritual,spiritual:0.11,geometric|line art|minimalistic|pattern,26,17,False,97
-gid://shopify/Product/10157234389307,EchoMark,spiritual,spiritual,spiritual:0.12,illusion,31,7,False,98
-gid://shopify/Product/10355086065979,Ego vs Soul,words,words,words:0.40,minimal|typography,35,21,False,55
+gid://shopify/Product/10311037747515,Earrings & Boundaries,,,,,2,0,True,11
+gid://shopify/Product/10131402096955,Echo Strip,spiritual,spiritual,spiritual:0.11,geometric|line art|minimalistic|pattern,26,17,False,93
+gid://shopify/Product/10157234389307,EchoMark,spiritual,spiritual,spiritual:0.12,illusion,31,7,False,94
+gid://shopify/Product/10355086065979,Ego vs Soul,words,words,words:0.40,minimal|typography,35,21,False,56
 gid://shopify/Product/10251709546811,Elder Dragon,animal,animal,animal:0.29,anime|artistic|japanese|line art|tribal,21,14,False,52
-gid://shopify/Product/10273153188155,Elixir of Everything,fantasy,fantasy,fantasy:0.15,minimal,18,16,False,99
+gid://shopify/Product/10273153188155,Elixir of Everything,fantasy,fantasy,fantasy:0.15,minimal,18,16,False,95
 gid://shopify/Product/10273161675067,Emotionally Stable (Probably),dark,dark,dark:0.18,artistic|line art|minimalistic,43,39,False,8
-gid://shopify/Product/10247544439099,Enchanted Reindeer,nature,nature,nature:0.31,artistic|line art|minimalistic,14,10,False,74
-gid://shopify/Product/10323028345147,Endless Love Pack,,,,,6,3,False,24
-gid://shopify/Product/9108715241787,Endless Snake,animal,animal,animal:0.46,,23,8,False,31
-gid://shopify/Product/9386267967803,Enlightened Buddha,spiritual,spiritual,spiritual:0.63,,22,4,False,58
-gid://shopify/Product/9640807661883,Enso Samurai,fantasy,fantasy,fantasy:0.26,anime,24,11,False,100
+gid://shopify/Product/10247544439099,Enchanted Reindeer,nature,nature,nature:0.34,artistic|line art|minimalistic,14,9,False,70
+gid://shopify/Product/10323028345147,Endless Love Pack,,,,,6,1,True,25
+gid://shopify/Product/9108715241787,Endless Snake,animal,animal,animal:0.46,,23,8,False,32
+gid://shopify/Product/9386267967803,Enlightened Buddha,spiritual,spiritual,spiritual:0.63,,22,4,False,59
+gid://shopify/Product/9640807661883,Enso Samurai,fantasy,fantasy,fantasy:0.26,anime,24,11,False,96
 gid://shopify/Product/10271196479803,Enso Shogun,fantasy,fantasy,fantasy:0.19,japanese|line art,32,26,False,51
 gid://shopify/Product/10170359546171,Equilibrium,spiritual,spiritual,spiritual:0.17,,30,15,False,10
-gid://shopify/Product/9698630074683,Equilibrium in Between,love,love,love:0.23,,28,10,False,101
+gid://shopify/Product/9698630074683,Equilibrium in Between,love,love,love:0.23,,28,10,False,97
 gid://shopify/Product/10289502224699,Error 404,words,words,words:0.33,minimal|typography,26,19,False,0
 gid://shopify/Product/10156917391675,Eternal Cycle,spiritual,spiritual,spiritual:0.97,,22,9,False,5
-gid://shopify/Product/10157221216571,Eternal Flight,love,love,love:0.14,abstract|artistic|minimalistic,25,11,False,30
-gid://shopify/Product/9698623258939,Eternal Hallows,,,,illusion,26,7,False,102
-gid://shopify/Product/10355087737147,Eternal Trishul,spiritual,spiritual,spiritual:0.48,minimal,32,16,False,29
-gid://shopify/Product/10290345476411,Ethereal Drift,animal,animal,animal:0.19,minimal,27,21,False,53
-gid://shopify/Product/9610187538747,Ethereal Owl,animal,animal,animal:0.74,,21,7,False,103
+gid://shopify/Product/10157221216571,Eternal Flight,love,love,love:0.14,abstract|artistic|minimalistic,25,11,False,31
+gid://shopify/Product/9698623258939,Eternal Hallows,,,,illusion,26,7,False,98
+gid://shopify/Product/10355087737147,Eternal Trishul,spiritual,spiritual,spiritual:0.48,minimal,32,16,False,30
+gid://shopify/Product/10290345476411,Ethereal Drift,animal,animal,animal:0.19,minimal,27,21,False,54
+gid://shopify/Product/9610187538747,Ethereal Owl,animal,animal,animal:0.74,,21,7,False,99
 gid://shopify/Product/10273163837755,Even in Dark,words,words,words:0.12,3d|minimalistic|typography,44,39,False,8
 gid://shopify/Product/10270799593787,Excalibur,dark,dark,dark:0.17,anime|artistic|line art|tribal,18,15,False,52
-gid://shopify/Product/10273173537083,Explicit Glow,dark,dark,dark:0.12,line art|minimal|minimalistic,28,20,False,69
-gid://shopify/Product/8469349990715,Extended,,,,,29,5,False,93
-gid://shopify/Product/9107771621691,Extended Armband,,,,,22,4,False,31
-gid://shopify/Product/10177138327867,Eye of Horus,spiritual,spiritual,spiritual:0.13,abstract|anime|illusion|minimalistic,34,17,False,95
-gid://shopify/Product/10191828648251,Eye of Luna,fantasy,fantasy,fantasy:0.12,anime,28,11,False,98
-gid://shopify/Product/10355114115387,Eye of Providence,spiritual,spiritual,spiritual:0.20,,49,30,False,87
+gid://shopify/Product/10273173537083,Explicit Glow,dark,dark,dark:0.12,line art|minimal|minimalistic,28,20,False,66
+gid://shopify/Product/8469349990715,Extended,,,,,29,5,False,24
+gid://shopify/Product/9107771621691,Extended Armband,,,,,22,4,False,32
+gid://shopify/Product/10177138327867,Eye of Horus,spiritual,spiritual,spiritual:0.13,abstract|anime|illusion|minimalistic,34,17,False,91
+gid://shopify/Product/10191828648251,Eye of Luna,fantasy,fantasy,fantasy:0.12,anime,28,11,False,94
+gid://shopify/Product/10355114115387,Eye of Providence,spiritual,spiritual,spiritual:0.20,,49,30,False,85
 gid://shopify/Product/9785533104443,F*uck this shit,words,words,words:0.15,,31,12,False,45
-gid://shopify/Product/8461035209019,F_You,celestial,celestial,celestial:0.38,,12,7,False,15
-gid://shopify/Product/8461036650811,Faith,words,words,words:0.85,,3,3,True,104
-gid://shopify/Product/9690574258491,Fallen Angel,spiritual,spiritual,spiritual:0.26,,25,10,False,105
-gid://shopify/Product/8078028767547,Fatal Temptation,animal,animal,animal:0.68,,27,10,False,65
+gid://shopify/Product/8461035209019,F_You,celestial,celestial,celestial:0.38,,12,7,False,100
+gid://shopify/Product/8461036650811,Faith,words,words,words:0.85,,3,3,True,101
+gid://shopify/Product/9690574258491,Fallen Angel,spiritual,spiritual,spiritual:0.26,,25,10,False,102
+gid://shopify/Product/8078028767547,Fatal Temptation,animal,animal,animal:0.68,,27,10,False,63
 gid://shopify/Product/10327976411451,Fearless By Faith,spiritual,spiritual,spiritual:1.00,,15,2,False,39
-gid://shopify/Product/10113399357755,Feather to Freedom,animal,animal,animal:0.20,,32,15,False,105
-gid://shopify/Product/10133329969467,Finger Charm (Pack of 2),nature,nature,nature:0.13,abstract|anime|geometric|minimalistic,67,38,False,70
-gid://shopify/Product/10098934874427,Fire Blade,dark,dark,dark:0.17,anime|artistic|line art,27,15,False,82
-gid://shopify/Product/10113305641275,Fire Flicker,celestial,celestial,celestial:0.15,abstract|line art|minimalistic,25,15,False,15
+gid://shopify/Product/10113399357755,Feather to Freedom,animal,animal,animal:0.20,,32,15,False,102
+gid://shopify/Product/10133329969467,Finger Charm (Pack of 2),nature,nature,nature:0.13,abstract|anime|geometric|minimalistic,67,38,False,67
+gid://shopify/Product/10098934874427,Fire Blade,dark,dark,dark:0.17,anime|artistic|line art,27,15,False,78
+gid://shopify/Product/10113305641275,Fire Flicker,celestial,celestial,celestial:0.16,abstract|line art|minimalistic,25,14,False,21
 gid://shopify/Product/9785542377787,Flames of Aspiration,words,words|fantasy,words:0.30;fantasy:0.28,anime,28,11,False,1
-gid://shopify/Product/10098902040891,Flaming Guitar,nature,nature,nature:0.13,artistic|line art,26,15,False,82
-gid://shopify/Product/10325811953979,Flaming Steel,animal,animal,animal:0.27,,19,6,False,106
-gid://shopify/Product/10098899845435,Floral Beat,love,love,love:0.20,anime|artistic|line art|minimalistic,29,19,False,107
-gid://shopify/Product/9803468079419,Floral Finger Pack,nature,nature,nature:0.25,anime|mandala,28,13,False,56
+gid://shopify/Product/10098902040891,Flaming Guitar,nature,nature,nature:0.13,artistic|line art,26,15,False,78
+gid://shopify/Product/10325811953979,Flaming Steel,animal,animal,animal:0.27,,19,6,False,103
+gid://shopify/Product/10098899845435,Floral Beat,love,love,love:0.20,anime|artistic|line art|minimalistic,29,19,False,104
+gid://shopify/Product/9803468079419,Floral Finger Pack,nature,nature,nature:0.25,anime|mandala,28,13,False,57
 gid://shopify/Product/9590021914939,Floral Heartbeat,nature,nature|love,nature:0.39;love:0.30,anime,25,12,False,50
-gid://shopify/Product/9850293453115,Floral Lighthouse,nature,nature,nature:0.37,anime,28,14,False,56
-gid://shopify/Product/10114010579259,Floral Stem Set,nature,nature,nature:0.35,anime,27,15,False,108
-gid://shopify/Product/10399305531707,Flow State,spiritual,spiritual,spiritual:0.13,anime|minimal,24,16,False,40
-gid://shopify/Product/10104234082619,Flutter & Flame,animal,animal,animal:0.25,artistic|line art,23,13,False,82
+gid://shopify/Product/9850293453115,Floral Lighthouse,nature,nature,nature:0.37,anime,28,14,False,57
+gid://shopify/Product/10114010579259,Floral Stem Set,nature,nature,nature:0.39,anime,27,13,False,105
+gid://shopify/Product/10399305531707,Flow State,spiritual,spiritual,spiritual:0.13,anime|minimal,24,16,False,54
+gid://shopify/Product/10104234082619,Flutter & Flame,animal,animal,animal:0.25,artistic|line art,23,13,False,78
 gid://shopify/Product/9109058257211,Flying Birds,animal,animal,animal:0.56,,23,6,False,2
-gid://shopify/Product/10325753659707,Focus,spiritual,spiritual,spiritual:1.00,,15,2,False,84
-gid://shopify/Product/10270822564155,Forbidden Bite,love,love,love:0.24,artistic|line art,22,17,False,66
-gid://shopify/Product/9216808780091,Forest Band,animal,animal,animal:0.10,,27,9,False,109
-gid://shopify/Product/10355093864763,Forever Connected,love,love,love:0.61,minimal,31,12,False,65
-gid://shopify/Product/10399306383675,Forever Free,animal,animal,animal:0.21,line art|minimal,27,17,False,79
-gid://shopify/Product/10191843655995,Forever Us,spiritual,spiritual,spiritual:0.48,line art,31,9,False,98
+gid://shopify/Product/10325753659707,Focus,spiritual,spiritual,spiritual:1.00,,15,2,False,81
+gid://shopify/Product/10270822564155,Forbidden Bite,love,love,love:0.24,artistic|line art,22,17,False,64
+gid://shopify/Product/9216808780091,Forest Band,animal,animal,animal:0.10,,27,9,False,106
+gid://shopify/Product/10355093864763,Forever Connected,love,love,love:0.61,minimal,31,12,False,63
+gid://shopify/Product/10399306383675,Forever Free,animal,animal,animal:0.21,line art|minimal,27,17,False,75
+gid://shopify/Product/10191843655995,Forever Us,spiritual,spiritual,spiritual:0.48,line art,31,9,False,94
 gid://shopify/Product/9610168860987,Foxy Flutters,animal,animal,animal:0.36,,25,12,False,44
-gid://shopify/Product/9767401259323,Free Yourself,,,,,21,4,False,110
+gid://shopify/Product/9767401259323,Free Yourself,,,,,21,4,False,107
 gid://shopify/Product/10159718334779,Freedom,words,words,words:0.37,,22,8,False,14
-gid://shopify/Product/10247546437947,Frosty Friend,,,,cartoon|line art|minimalistic,12,6,False,111
-gid://shopify/Product/9774865711419,Gajanan,spiritual,spiritual,spiritual:0.71,,14,7,False,72
-gid://shopify/Product/10152478900539,Gajanana,spiritual,spiritual,spiritual:0.96,,19,6,False,72
-gid://shopify/Product/10152481292603,Gajavakra,spiritual,spiritual,spiritual:0.94,,22,6,False,72
+gid://shopify/Product/10247546437947,Frosty Friend,,,,cartoon|line art|minimalistic,12,5,False,108
+gid://shopify/Product/9774865711419,Gajanan,spiritual,spiritual,spiritual:0.71,,14,7,False,68
+gid://shopify/Product/10152478900539,Gajanana,spiritual,spiritual,spiritual:0.96,,19,6,False,68
+gid://shopify/Product/10152481292603,Gajavakra,spiritual,spiritual,spiritual:0.94,,22,6,False,68
 gid://shopify/Product/10290987696443,Game On,words,words,words:0.10,minimal,24,17,False,0
-gid://shopify/Product/9774868365627,Ganpati Mandala,spiritual,spiritual,spiritual:0.62,anime|mandala,24,16,False,72
-gid://shopify/Product/10325849604411,Geometrical Alpha,love,love|pop culture,love:0.35;pop culture:0.34,illusion,18,7,False,89
-gid://shopify/Product/10131353108795,Ghosted,animal,animal,animal:0.13,,27,9,False,62
+gid://shopify/Product/9774868365627,Ganpati Mandala,spiritual,spiritual,spiritual:0.62,anime|mandala,24,16,False,68
+gid://shopify/Product/10325849604411,Geometrical Alpha,love,love|pop culture,love:0.35;pop culture:0.35,illusion,18,7,False,86
+gid://shopify/Product/10131353108795,Ghosted,animal,animal,animal:0.13,,27,9,False,109
 gid://shopify/Product/10273124122939,Glow in Control,dark,dark,dark:0.10,,18,17,False,37
-gid://shopify/Product/10289027580219,God & Family,spiritual,spiritual,spiritual:0.16,minimal,26,17,False,29
+gid://shopify/Product/10289027580219,God & Family,spiritual,spiritual,spiritual:0.16,minimal,26,17,False,30
 gid://shopify/Product/9785548702011,God is greater than high and lows( Geometric ),words,words,words:0.36,line art,23,9,False,1
-gid://shopify/Product/9590019555643,God is greater than highs and lows,spiritual,spiritual,spiritual:0.45,geometric,27,7,False,54
-gid://shopify/Product/10193248813371,God’s Plan 777,spiritual,spiritual,spiritual:0.30,,31,13,False,112
-gid://shopify/Product/9384665678139,Gokillin,fantasy,fantasy,fantasy:0.12,abstract|anime|japanese,26,11,False,93
-gid://shopify/Product/9384673968443,Goku On Nimbus,fantasy,fantasy,fantasy:0.18,anime|japanese,25,8,False,93
-gid://shopify/Product/10192361488699,Golden Hour Pack,animal,animal,animal:0.16,anime|minimalistic,50,26,False,108
-gid://shopify/Product/10400580600123,Gone With Grace,animal,animal,animal:0.23,line art|minimal,24,16,False,79
+gid://shopify/Product/9590019555643,God is greater than highs and lows,spiritual,spiritual,spiritual:0.45,geometric,27,7,False,55
+gid://shopify/Product/10193248813371,God’s Plan 777,spiritual,spiritual,spiritual:0.30,,31,13,False,110
+gid://shopify/Product/9384665678139,Gokillin,fantasy,fantasy,fantasy:0.12,abstract|anime|japanese,26,11,False,24
+gid://shopify/Product/9384673968443,Goku On Nimbus,fantasy,fantasy,fantasy:0.18,anime|japanese,25,8,False,24
+gid://shopify/Product/10192361488699,Golden Hour Pack,animal,animal,animal:0.16,anime|minimalistic,50,26,False,105
+gid://shopify/Product/10400580600123,Gone With Grace,animal,animal,animal:0.23,line art|minimal,24,16,False,75
 gid://shopify/Product/10400566083899,Good Girl,words,words,words:0.48,minimal|typography,23,17,False,7
-gid://shopify/Product/10273173864763,Gotham Knight,dark,dark,dark:0.14,comic|line art|minimal|minimalistic,31,23,False,69
-gid://shopify/Product/10331255734587,Greatest Of All,spiritual,spiritual,spiritual:1.00,,16,2,False,84
+gid://shopify/Product/10273173864763,Gotham Knight,dark,dark,dark:0.14,comic|line art|minimal|minimalistic,31,23,False,66
+gid://shopify/Product/10331255734587,Greatest Of All,spiritual,spiritual,spiritual:1.00,,16,2,False,81
 gid://shopify/Product/10270820499771,Guardian Angel,spiritual,spiritual,spiritual:0.27,line art|minimalistic,21,16,False,42
-gid://shopify/Product/10113326645563,Guardian Cross,spiritual,spiritual,spiritual:0.65,,19,7,False,112
-gid://shopify/Product/10069799108923,Gujarat Titans,pop culture,pop culture|animal,pop culture:0.49;animal:0.47,,10,9,False,73
-gid://shopify/Product/10399304253755,Haare Ka Sahara,spiritual,spiritual,spiritual:0.55,,25,18,False,113
-gid://shopify/Product/10399310840123,Hand Me Down,spiritual,spiritual,spiritual:0.20,,26,19,False,90
-gid://shopify/Product/10290347278651,Hand in Hand,words,words,words:0.36,minimal|typography,28,21,False,55
-gid://shopify/Product/10355115557179,Hanging By A Thread,dark,dark,dark:0.32,abstract|anime|illusion|minimal,51,39,False,28
+gid://shopify/Product/10113326645563,Guardian Cross,spiritual,spiritual,spiritual:0.65,,19,7,False,110
+gid://shopify/Product/10069799108923,Gujarat Titans,animal,animal|pop culture,animal:0.50;pop culture:0.45,,10,8,False,69
+gid://shopify/Product/10399304253755,Haare Ka Sahara,spiritual,spiritual,spiritual:0.55,,25,18,False,111
+gid://shopify/Product/10399310840123,Hand Me Down,spiritual,spiritual,spiritual:0.20,,26,19,False,87
+gid://shopify/Product/10290347278651,Hand in Hand,words,words,words:0.36,minimal|typography,28,21,False,56
+gid://shopify/Product/10355115557179,Hanging By A Thread,dark,dark,dark:0.32,abstract|anime|illusion|minimal,51,39,False,29
 gid://shopify/Product/9109044429115,Hanuman in Dhyaan,spiritual,spiritual,spiritual:0.78,,25,6,False,39
-gid://shopify/Product/10068932493627,Hardik Pandya,pop culture,pop culture,pop culture:0.91,,9,6,False,73
-gid://shopify/Product/10355106316603,Hari Har,spiritual,spiritual,spiritual:0.53,,26,13,False,113
-gid://shopify/Product/10134152839483,Heal Pack (Pack of 5),love,love,love:0.19,,16,7,False,114
-gid://shopify/Product/10113321107771,Healing Bloom,love,love,love:0.24,,18,7,False,110
-gid://shopify/Product/10191766585659,Heart Initials,love,love,love:0.14,minimalistic,27,9,False,98
+gid://shopify/Product/10068932493627,Hardik Pandya,pop culture,pop culture,pop culture:0.90,,9,5,False,69
+gid://shopify/Product/10355106316603,Hari Har,spiritual,spiritual,spiritual:0.53,,26,13,False,111
+gid://shopify/Product/10134152839483,Heal Pack (Pack of 5),love,love,love:0.26,,16,5,False,112
+gid://shopify/Product/10113321107771,Healing Bloom,love,love,love:0.24,,18,7,False,107
+gid://shopify/Product/10191766585659,Heart Initials,love,love,love:0.15,minimalistic,27,8,False,94
 gid://shopify/Product/9690575012155,Heart Spotted Fury,love,love,love:0.19,abstract,28,17,False,10
-gid://shopify/Product/10400572375355,Heart and Wings,love,love,love:0.35,minimal,27,18,False,115
-gid://shopify/Product/10177203241275,Heart of Home,spiritual,spiritual,spiritual:0.20,,26,6,False,110
-gid://shopify/Product/10157225738555,Heartwing,animal,animal,animal:0.30,,30,10,False,116
-gid://shopify/Product/9590018670907,Heart’s Sacrifice,love,love,love:0.44,,28,10,False,117
-gid://shopify/Product/10114034925883,High Vibes,nature,nature,nature:0.22,,28,14,False,15
-gid://shopify/Product/8078025982267,Hip-Hop Skeleton,dark,dark,dark:0.55,,29,10,False,88
-gid://shopify/Product/10113328087355,Hold the Faith,spiritual,spiritual,spiritual:0.51,,19,5,False,112
-gid://shopify/Product/10327956357435,Honor & Steel Pack,,,,,6,3,False,24
-gid://shopify/Product/10273172062523,Hope in Dark,dark,dark,dark:0.19,comic|minimalistic,26,21,False,69
-gid://shopify/Product/8469349531963,Humming Bird,animal,animal|pop culture,animal:0.41;pop culture:0.26,,27,7,False,2
+gid://shopify/Product/10400572375355,Heart and Wings,love,love,love:0.35,minimal,27,18,False,113
+gid://shopify/Product/10177203241275,Heart of Home,spiritual,spiritual,spiritual:0.20,,26,6,False,107
+gid://shopify/Product/10157225738555,Heartwing,animal,animal,animal:0.30,,30,10,False,114
+gid://shopify/Product/9590018670907,Heart’s Sacrifice,love,love,love:0.44,,28,10,False,115
+gid://shopify/Product/10114034925883,High Vibes,nature,nature,nature:0.23,,28,13,False,15
+gid://shopify/Product/8078025982267,Hip-Hop Skeleton,dark,dark,dark:0.55,,29,10,False,84
+gid://shopify/Product/10113328087355,Hold the Faith,spiritual,spiritual,spiritual:0.62,,19,4,False,110
+gid://shopify/Product/10327956357435,Honor & Steel Pack,,,,,6,1,True,25
+gid://shopify/Product/10273172062523,Hope in Dark,dark,dark,dark:0.19,comic|minimalistic,26,21,False,66
+gid://shopify/Product/8469349531963,Humming Bird,animal,animal|pop culture,animal:0.41;pop culture:0.27,,27,7,False,2
 gid://shopify/Product/10157292060987,I Am Greater,spiritual,spiritual,spiritual:0.34,,27,10,False,46
-gid://shopify/Product/10325810872635,I Came. I Saw. I Conquered.,pop culture,pop culture|animal,pop culture:0.47;animal:0.30,,18,6,False,4
-gid://shopify/Product/9844879491387,I am Leo,spiritual,spiritual,spiritual:0.55,mandala,23,8,False,118
+gid://shopify/Product/10325810872635,I Came. I Saw. I Conquered.,pop culture,pop culture|animal,pop culture:0.48;animal:0.30,,18,6,False,4
+gid://shopify/Product/9844879491387,I am Leo,spiritual,spiritual,spiritual:0.55,mandala,23,8,False,116
 gid://shopify/Product/9108793950523,I am okay bandage,spiritual,spiritual,spiritual:0.14,,28,6,False,14
-gid://shopify/Product/9039408988475,I'm Possible,words,words,words:0.51,,27,9,False,77
-gid://shopify/Product/10191839330619,IMPROVE,spiritual,spiritual,spiritual:0.49,,26,4,False,84
-gid://shopify/Product/10069799764283,IPL 2025,pop culture,pop culture,pop culture:0.91,,8,6,False,73
+gid://shopify/Product/9039408988475,I'm Possible,words,words,words:0.51,,27,9,False,73
+gid://shopify/Product/10191839330619,IMPROVE,spiritual,spiritual,spiritual:0.49,,26,4,False,81
+gid://shopify/Product/10069799764283,IPL 2025,pop culture,pop culture,pop culture:0.90,,8,5,False,69
 gid://shopify/Product/10270843142459,Icarus Falls,fantasy,fantasy,fantasy:0.31,anime|artistic|line art,24,17,False,42
 gid://shopify/Product/10400728613179,Icarus Unbound,dark,dark|spiritual,dark:0.27;spiritual:0.27,,23,8,False,51
 gid://shopify/Product/10270842782011,If Not Then When,words,words,words:0.32,line art|minimalistic,18,16,False,42
-gid://shopify/Product/9053299605819,If you never bleed,pop culture,pop culture,pop culture:0.39,anime,27,10,False,119
-gid://shopify/Product/10159705817403,Ikigai,fantasy,fantasy,fantasy:0.11,anime|japanese,29,10,False,67
+gid://shopify/Product/9053299605819,If you never bleed,pop culture,pop culture,pop culture:0.39,anime,27,10,False,117
+gid://shopify/Product/10159705817403,Ikigai,fantasy,fantasy,fantasy:0.11,anime|japanese,29,10,False,65
 gid://shopify/Product/10113324843323,Illuminati Mark,celestial,celestial,celestial:0.21,abstract,28,13,False,15
-gid://shopify/Product/10104229790011,Inferno Tiger,animal,animal,animal:0.25,anime|artistic|line art,23,16,False,82
-gid://shopify/Product/8469349826875,Infinite Love,love,love,love:0.55,,29,10,False,80
-gid://shopify/Product/10098927337787,Infinity Dragon,animal,animal,animal:0.24,anime|artistic|line art,26,17,False,82
-gid://shopify/Product/10191847293243,Inflow,flower,flower,flower:0.11,anime|illusion|line art|minimalistic,42,16,False,95
+gid://shopify/Product/10104229790011,Inferno Tiger,animal,animal,animal:0.25,anime|artistic|line art,23,16,False,78
+gid://shopify/Product/8469349826875,Infinite Love,love,love,love:0.55,,29,10,False,76
+gid://shopify/Product/10098927337787,Infinity Dragon,animal,animal,animal:0.24,anime|artistic|line art,26,17,False,78
+gid://shopify/Product/10191847293243,Inflow,flower,flower,flower:0.11,anime|illusion|line art|minimalistic,42,16,False,91
 gid://shopify/Product/10191817310523,Inner Balance,words,words,words:0.15,abstract|anime|minimalistic,33,20,False,1
 gid://shopify/Product/10289501012283,Inner Harmony,spiritual,spiritual,spiritual:0.23,minimal,23,17,False,51
 gid://shopify/Product/10114041676091,Inner Peace Om Symbol,spiritual,spiritual,spiritual:0.70,,26,8,False,13
-gid://shopify/Product/9858700443963,Inner Turmoil,love,love,love:0.17,line art,26,14,False,71
-gid://shopify/Product/10113404698939,Inner Voice,,,,,14,4,False,110
-gid://shopify/Product/10330121503035,It's Giving Mood,spiritual,spiritual,spiritual:0.29,,22,9,False,89
-gid://shopify/Product/10156427510075,Item Personalization,spiritual,spiritual,spiritual:0.48,,13,12,False,81
+gid://shopify/Product/9858700443963,Inner Turmoil,love,love,love:0.17,line art,26,14,False,45
+gid://shopify/Product/10113404698939,Inner Voice,,,,,14,4,False,107
+gid://shopify/Product/10330121503035,It's Giving Mood,spiritual,spiritual,spiritual:0.32,,22,8,False,86
+gid://shopify/Product/10156427510075,Item Personalization,spiritual,spiritual,spiritual:0.48,,13,12,False,77
 gid://shopify/Product/9405264855355,Jai Shree Ram,spiritual,spiritual,spiritual:0.85,,24,7,False,39
 gid://shopify/Product/9590027485499,Jai Shree Shyam,spiritual,spiritual,spiritual:0.76,,27,9,False,39
 gid://shopify/Product/9216813990203,Japanese Dragon,animal,animal,animal:0.42,anime,25,8,False,52
-gid://shopify/Product/10068935672123,Jasprit Bumrah,pop culture,pop culture,pop culture:0.91,,9,6,False,73
-gid://shopify/Product/10170189218107,Jatt Mood,pop culture,pop culture,pop culture:0.19,,29,11,False,33
-gid://shopify/Product/10247533527355,Jesus,words,words|spiritual,words:0.34;spiritual:0.28,line art|minimalistic,17,10,False,112
-gid://shopify/Product/10247548830011,Jesus Crossline,spiritual,spiritual,spiritual:0.63,line art|minimalistic,16,9,False,112
-gid://shopify/Product/10247538114875,Jesus Heartline,love,love|words,love:0.25;words:0.25,line art|minimalistic,21,14,False,92
+gid://shopify/Product/10068935672123,Jasprit Bumrah,pop culture,pop culture,pop culture:0.90,,9,5,False,69
+gid://shopify/Product/10170189218107,Jatt Mood,pop culture,pop culture,pop culture:0.19,,29,11,False,34
+gid://shopify/Product/10247533527355,Jesus,words,words|spiritual,words:0.37;spiritual:0.31,line art|minimalistic,17,9,False,110
+gid://shopify/Product/10247548830011,Jesus Crossline,spiritual,spiritual,spiritual:0.68,line art|minimalistic,16,8,False,110
+gid://shopify/Product/10247538114875,Jesus Heartline,love,love|words,love:0.27;words:0.27,line art|minimalistic,21,13,False,89
 gid://shopify/Product/9698620375355,Journey with shiva,spiritual,spiritual,spiritual:0.54,,23,10,False,5
-gid://shopify/Product/8461036585275,KALKI Forward,love,love,love:0.11,,21,11,False,30
-gid://shopify/Product/8461036192059,KALKI Triangle,love,love,love:0.09,,21,12,False,30
-gid://shopify/Product/10270578180411,KESARI PACK,fantasy,fantasy,fantasy:0.16,anime|artistic|line art|pattern|tribal,24,22,False,97
-gid://shopify/Product/10170297385275,Kailash Path,spiritual,spiritual,spiritual:0.54,,25,8,False,120
+gid://shopify/Product/8461036585275,KALKI Forward,love,love,love:0.11,,21,11,False,31
+gid://shopify/Product/8461036192059,KALKI Triangle,love,love,love:0.09,,21,12,False,31
+gid://shopify/Product/10270578180411,KESARI PACK,fantasy,fantasy,fantasy:0.17,anime|artistic|line art|pattern|tribal,24,20,False,93
+gid://shopify/Product/10170297385275,Kailash Path,spiritual,spiritual,spiritual:0.54,,25,8,False,118
 gid://shopify/Product/10288348266811,Kaleshi Aurat,words,words,words:0.13,minimal|typography,24,17,False,7
-gid://shopify/Product/10131089621307,Kanji Harmony,animal,animal,animal:0.19,illusion,21,9,False,32
-gid://shopify/Product/10291952976187,Kanji Values Pack,words,words,words:0.21,japanese|minimal|typography,25,22,False,55
-gid://shopify/Product/9039411577147,Karma,words,words,words:0.39,,28,13,False,77
-gid://shopify/Product/9629346562363,Karma Knot,spiritual,spiritual,spiritual:0.10,abstract|minimalistic,24,7,False,101
-gid://shopify/Product/9690577142075,Karma Maze Armband,love,love,love:0.12,geometric|tribal,21,11,False,31
+gid://shopify/Product/10131089621307,Kanji Harmony,animal,animal,animal:0.19,illusion,21,9,False,33
+gid://shopify/Product/10291952976187,Kanji Values Pack,words,words,words:0.22,japanese|minimal|typography,25,20,False,56
+gid://shopify/Product/9039411577147,Karma,words,words,words:0.39,,28,13,False,73
+gid://shopify/Product/9629346562363,Karma Knot,spiritual,spiritual,spiritual:0.10,abstract|minimalistic,24,7,False,97
+gid://shopify/Product/9690577142075,Karma Maze Armband,love,love,love:0.12,geometric|tribal,21,11,False,32
 gid://shopify/Product/10172911223099,Karma Sabra Moksha,spiritual,spiritual|words,spiritual:0.45;words:0.28,line art,27,9,False,5
-gid://shopify/Product/10191835169083,Karma Trishul,spiritual,spiritual,spiritual:0.69,,37,12,False,120
+gid://shopify/Product/10191835169083,Karma Trishul,spiritual,spiritual,spiritual:0.69,,37,12,False,118
 gid://shopify/Product/9039415738683,Karmic Cycle,spiritual,spiritual|words,spiritual:0.39;words:0.28,,27,9,False,1
-gid://shopify/Product/10157199556923,Karmic Flow,pop culture,pop culture,pop culture:0.26,abstract|line art|minimalistic,24,10,False,114
+gid://shopify/Product/10157199556923,Karmic Flow,spiritual,spiritual,spiritual:0.10,abstract|line art|minimalistic,24,6,False,73
 gid://shopify/Product/10273170882875,Karmic Glow,spiritual,spiritual,spiritual:0.19,line art|minimalistic,36,33,False,41
-gid://shopify/Product/10157200408891,Karmic Return,pop culture,pop culture,pop culture:0.24,,20,11,False,114
+gid://shopify/Product/10157200408891,Karmic Return,love,love,love:0.18,,20,7,False,112
 gid://shopify/Product/10399311987003,Kasam,fantasy,fantasy,fantasy:0.24,anime|minimal,24,15,False,51
-gid://shopify/Product/10277714526523,Keep Going Neon Pack,words,words,words:0.20,typography,37,30,False,55
+gid://shopify/Product/10277714526523,Keep Going Neon Pack,words,words,words:0.21,typography,37,28,False,56
 gid://shopify/Product/10400725827899,Kesari,spiritual,spiritual,spiritual:0.19,abstract,42,28,False,38
 gid://shopify/Product/9590017392955,Khalsa,spiritual,spiritual,spiritual:0.48,,20,6,False,20
-gid://shopify/Product/10104235852091,King & Queen,love,love|animal,love:0.30;animal:0.28,line art|minimalistic,28,13,False,66
+gid://shopify/Product/10104235852091,King & Queen,love,love|animal,love:0.30;animal:0.28,line art|minimalistic,28,13,False,64
 gid://shopify/Product/10288346399035,King Cobra,animal,animal,animal:0.18,line art,23,17,False,48
-gid://shopify/Product/8461034815803,King Crown,celestial,celestial,celestial:0.22,minimalistic,29,12,False,15
+gid://shopify/Product/8461034815803,King Crown,celestial,celestial,celestial:0.24,minimalistic,29,11,False,15
 gid://shopify/Product/10157208076603,King of Curses,spiritual,spiritual|dark,spiritual:0.42;dark:0.26,anime|artistic,22,8,False,47
-gid://shopify/Product/10273174749499,Knight of Night,dark,dark,dark:0.30,anime|line art|minimal|minimalistic,32,24,False,82
-gid://shopify/Product/10332020179259,Koi Balance Pack,,,,,5,2,False,11
-gid://shopify/Product/10069802811707,Kolkata Knight Riders,pop culture,pop culture,pop culture:0.64,,9,7,False,73
+gid://shopify/Product/10273174749499,Knight of Night,dark,dark,dark:0.30,anime|line art|minimal|minimalistic,32,24,False,78
+gid://shopify/Product/10332020179259,Koi Balance Pack,,,,,5,0,True,11
+gid://shopify/Product/10069802811707,Kolkata Knight Riders,pop culture,pop culture,pop culture:0.61,,9,6,False,69
 gid://shopify/Product/8469346844987,Krishna Flute,spiritual,spiritual,spiritual:0.57,line art,22,6,False,43
 gid://shopify/Product/10251583783227,Krishna In Dhyan,spiritual,spiritual,spiritual:0.42,artistic|line art|minimalistic,19,10,False,13
 gid://shopify/Product/8469345763643,Krishna Sada Sahayate,spiritual,spiritual,spiritual:0.65,,24,9,False,43
 gid://shopify/Product/10159722955067,Krishna’s Grace,spiritual,spiritual,spiritual:0.73,line art,23,7,False,43
 gid://shopify/Product/10156859523387,Krishna’s Promise,spiritual,spiritual,spiritual:0.58,,29,12,False,43
-gid://shopify/Product/10355108806971,Kundalini Rising,spiritual,spiritual,spiritual:0.40,,48,32,False,87
-gid://shopify/Product/10355109724475,Kurukshetra & Beyond,spiritual,spiritual,spiritual:0.24,,47,35,False,113
-gid://shopify/Product/10131061506363,Labubu,love,love,love:0.08,,31,14,False,62
+gid://shopify/Product/10355108806971,Kundalini Rising,spiritual,spiritual,spiritual:0.40,,48,32,False,85
+gid://shopify/Product/10355109724475,Kurukshetra & Beyond,spiritual,spiritual,spiritual:0.24,,47,35,False,111
+gid://shopify/Product/10131061506363,Labubu,love,love,love:0.08,,31,14,False,109
 gid://shopify/Product/10273148502331,Laugh It Off,dark,dark,dark:0.10,anime,21,21,False,60
-gid://shopify/Product/10292011008315,Legacy Lines Pack,spiritual,spiritual,spiritual:0.22,line art|mandala|minimal|symmetry,22,20,False,37
-gid://shopify/Product/9108893040955,Leisure with Nature,nature,nature|celestial,nature:0.31;celestial:0.31,,26,8,False,78
-gid://shopify/Product/9767438745915,Leo legacy,animal,animal,animal:0.39,,24,10,False,121
+gid://shopify/Product/10292011008315,Legacy Lines Pack,spiritual,spiritual,spiritual:0.25,line art|mandala|minimal|symmetry,22,16,False,37
+gid://shopify/Product/9108893040955,Leisure with Nature,nature,nature|celestial,nature:0.31;celestial:0.31,,26,8,False,74
+gid://shopify/Product/9767438745915,Leo legacy,animal,animal,animal:0.39,,24,10,False,119
 gid://shopify/Product/10270839210299,Let Go,words,words|animal,words:0.33;animal:0.25,artistic|minimalistic,16,13,False,42
-gid://shopify/Product/9767456833851,Libra's Balance,celestial,celestial,celestial:0.32,,28,10,False,21
+gid://shopify/Product/9767456833851,Libra's Balance,celestial,celestial,celestial:0.32,,28,10,False,22
 gid://shopify/Product/10270814142779,Life Battery,words,words,words:0.14,line art|minimalistic,13,11,False,42
-gid://shopify/Product/10273175667003,Life: Fully Charged,words,words,words:0.44,line art|minimal|minimalistic|typography,27,21,False,69
+gid://shopify/Product/10273175667003,Life: Fully Charged,words,words,words:0.44,line art|minimal|minimalistic|typography,27,21,False,66
 gid://shopify/Product/10400564511035,Limited Edition,words,words,words:0.42,minimal|typography,25,18,False,7
-gid://shopify/Product/9640841085243,Lion's Legacy Armband,animal,animal,animal:0.29,,22,10,False,109
-gid://shopify/Product/10098890047803,Lone Wolf,animal,animal,animal:0.21,,34,23,False,57
+gid://shopify/Product/9640841085243,Lion's Legacy Armband,animal,animal,animal:0.29,,22,10,False,106
+gid://shopify/Product/10098890047803,Lone Wolf,animal,animal,animal:0.22,,34,20,False,58
 gid://shopify/Product/10400581747003,Lost Connection,words,words,words:0.30,cartoon|typography,25,16,False,7
-gid://shopify/Product/10098928845115,Love & Death,dark,dark,dark:0.41,artistic|line art,26,15,False,107
-gid://shopify/Product/10098897289531,Love Hate,love,love,love:0.23,,33,20,False,57
-gid://shopify/Product/8461035110715,Love Heartbeat,love,love,love:0.54,line art,31,10,False,117
+gid://shopify/Product/10098928845115,Love & Death,dark,dark,dark:0.41,artistic|line art,26,15,False,104
+gid://shopify/Product/10098897289531,Love Hate,love,love,love:0.23,,33,20,False,58
+gid://shopify/Product/8461035110715,Love Heartbeat,love,love,love:0.54,line art,31,10,False,115
 gid://shopify/Product/10273169899835,Love Hurts,dark,dark,dark:0.26,artistic|line art|minimalistic,40,32,False,41
-gid://shopify/Product/9225302737211,Love Ishq Urdu,words,words,words:0.30,,32,9,False,122
-gid://shopify/Product/8078026375483,Love Peach,love,love,love:0.57,,28,10,False,117
-gid://shopify/Product/9828099686715,Love Within,love,love,love:0.37,abstract|line art|minimalistic,27,16,False,117
-gid://shopify/Product/9053300818235,Lover Tattoo,pop culture,pop culture|love,pop culture:0.32;love:0.27,line art,31,13,False,119
-gid://shopify/Product/10131391349051,Lowkey Lit,animal,animal,animal:0.16,,30,13,False,62
-gid://shopify/Product/10069801402683,Lucknow Super Giants,pop culture,pop culture,pop culture:0.66,,9,7,False,73
-gid://shopify/Product/9850297319739,Lucky Sevens,words,words,words:0.72,,25,6,False,79
-gid://shopify/Product/10157788561723,Lunar Cross,spiritual,spiritual,spiritual:0.25,abstract|geometric|minimalistic|pattern,28,21,False,70
-gid://shopify/Product/10270578704699,MINDSET PACK,words,words,words:0.34,line art|minimalistic,14,13,False,42
-gid://shopify/Product/10068936720699,MS Dhoni,pop culture,pop culture,pop culture:1.00,,7,5,False,123
-gid://shopify/Product/8461033865531,Ma English,words,words,words:0.35,,26,7,False,64
-gid://shopify/Product/8461035012411,Maa Hindi,love,love,love:0.19,,24,7,False,64
-gid://shopify/Product/8469347991867,Maa Paa,words,words,words:0.20,,33,11,False,64
-gid://shopify/Product/9039419703611,Made In Hell,words,words,words:0.47,,26,10,False,77
+gid://shopify/Product/9225302737211,Love Ishq Urdu,words,words,words:0.30,,32,9,False,120
+gid://shopify/Product/8078026375483,Love Peach,love,love,love:0.62,,28,9,False,115
+gid://shopify/Product/9828099686715,Love Within,love,love,love:0.37,abstract|line art|minimalistic,27,16,False,115
+gid://shopify/Product/9053300818235,Lover Tattoo,pop culture,pop culture|love,pop culture:0.33;love:0.27,line art,31,13,False,117
+gid://shopify/Product/10131391349051,Lowkey Lit,animal,animal,animal:0.16,,30,13,False,109
+gid://shopify/Product/10069801402683,Lucknow Super Giants,pop culture,pop culture,pop culture:0.62,,9,6,False,69
+gid://shopify/Product/9850297319739,Lucky Sevens,words,words,words:0.72,,25,6,False,75
+gid://shopify/Product/10157788561723,Lunar Cross,spiritual,spiritual,spiritual:0.25,abstract|geometric|minimalistic|pattern,28,21,False,67
+gid://shopify/Product/10270578704699,MINDSET PACK,words,words,words:0.38,line art|minimalistic,14,11,False,42
+gid://shopify/Product/10068936720699,MS Dhoni,pop culture,pop culture,pop culture:1.00,,7,4,False,121
+gid://shopify/Product/8461033865531,Ma English,words,words,words:0.35,,26,7,False,62
+gid://shopify/Product/8461035012411,Maa Hindi,love,love,love:0.19,,24,7,False,62
+gid://shopify/Product/8469347991867,Maa Paa,words,words,words:0.20,,33,11,False,62
+gid://shopify/Product/9039419703611,Made In Hell,words,words,words:0.47,,26,10,False,73
 gid://shopify/Product/8469344518459,Mahabali,spiritual,spiritual,spiritual:0.73,,25,8,False,39
-gid://shopify/Product/8461034717499,Mahadev,spiritual,spiritual,spiritual:0.70,,24,6,False,120
+gid://shopify/Product/8461034717499,Mahadev,spiritual,spiritual,spiritual:0.70,,24,6,False,118
 gid://shopify/Product/8469348090171,Mahadev Damru,spiritual,spiritual,spiritual:1.00,,28,5,False,5
 gid://shopify/Product/8469347959099,Mahadev Symbol,spiritual,spiritual,spiritual:0.95,,22,6,False,5
-gid://shopify/Product/10291003326779,Mahadev in Dhyan,spiritual,spiritual,spiritual:0.59,,27,20,False,29
-gid://shopify/Product/10400570704187,Main Character,dark,dark,dark:0.09,artistic|minimal,25,18,False,28
-gid://shopify/Product/8461033668923,Mandala 2,spiritual,spiritual,spiritual:0.66,mandala,19,6,False,118
-gid://shopify/Product/10273150861627,Mark of Cursed Rage,dark,dark,dark:0.40,abstract,19,17,False,87
+gid://shopify/Product/10291003326779,Mahadev in Dhyan,spiritual,spiritual,spiritual:0.59,,27,20,False,30
+gid://shopify/Product/10400570704187,Main Character,dark,dark,dark:0.09,artistic|minimal,25,18,False,61
+gid://shopify/Product/8461033668923,Mandala 2,spiritual,spiritual,spiritual:0.66,mandala,19,6,False,116
+gid://shopify/Product/10273150861627,Mark of Cursed Rage,dark,dark,dark:0.40,abstract,19,17,False,85
 gid://shopify/Product/10249756082491,Mark of Endurance,words,words|fantasy,words:0.28;fantasy:0.27,anime|minimalistic,26,12,False,1
-gid://shopify/Product/10157226328379,Mark of Rudra,spiritual,spiritual,spiritual:0.17,,26,4,False,124
+gid://shopify/Product/10157226328379,Mark of Rudra,spiritual,spiritual,spiritual:0.17,,26,4,False,122
 gid://shopify/Product/9590023160123,Market Maverick,spiritual,spiritual,spiritual:0.16,abstract,26,12,False,47
-gid://shopify/Product/10399304810811,Maryada Purushottam,spiritual,spiritual,spiritual:0.41,anime,24,19,False,113
-gid://shopify/Product/9701008408891,Masked Menace,dark,dark,dark:0.38,,23,8,False,125
-gid://shopify/Product/9878263595323,Masked Slave,love,love,love:0.24,,30,13,False,75
-gid://shopify/Product/9588216103227,Medusa,animal,animal,animal:0.27,,25,9,False,65
-gid://shopify/Product/9590017818939,Memento Mori,words,words,words:0.22,,23,6,False,104
-gid://shopify/Product/10247532904763,Merry Christmas,words,words,words:0.37,artistic|line art|minimalistic,19,14,False,111
-gid://shopify/Product/10400567263547,Metamorphosis,love,love,love:0.15,minimal,22,15,False,115
-gid://shopify/Product/10273131495739,Midnight Butterfly,animal,animal,animal:0.46,,18,19,False,53
-gid://shopify/Product/10193227415867,Midnight Fairy,dark,dark,dark:0.31,,30,14,False,88
-gid://shopify/Product/10401140244795,Midnight Hustle Pack,,,,,5,2,False,11
-gid://shopify/Product/8469353005371,Midnight Wolf,animal,animal,animal:0.61,,23,7,False,17
-gid://shopify/Product/10337095352635,Mindset Manifest Pack,,,,,7,3,False,24
-gid://shopify/Product/10290349179195,Mindset Over Everything,words,words,words:0.37,minimal|typography,23,19,False,55
-gid://shopify/Product/10114029715771,Mini Diamond,celestial,celestial,celestial:0.19,minimalistic,26,12,False,15
+gid://shopify/Product/10399304810811,Maryada Purushottam,spiritual,spiritual,spiritual:0.41,anime,24,19,False,111
+gid://shopify/Product/9701008408891,Masked Menace,dark,dark,dark:0.38,,23,8,False,123
+gid://shopify/Product/9878263595323,Masked Slave,love,love,love:0.24,,30,13,False,71
+gid://shopify/Product/9588216103227,Medusa,animal,animal,animal:0.27,,25,9,False,63
+gid://shopify/Product/9590017818939,Memento Mori,words,words,words:0.22,,23,6,False,101
+gid://shopify/Product/10247532904763,Merry Christmas,words,words,words:0.39,artistic|line art|minimalistic,19,13,False,108
+gid://shopify/Product/10400567263547,Metamorphosis,love,love,love:0.15,minimal,22,15,False,113
+gid://shopify/Product/10273131495739,Midnight Butterfly,animal,animal,animal:0.46,,18,19,False,54
+gid://shopify/Product/10193227415867,Midnight Fairy,dark,dark,dark:0.31,,30,14,False,84
+gid://shopify/Product/10401140244795,Midnight Hustle Pack,,,,,5,0,True,11
+gid://shopify/Product/8469353005371,Midnight Wolf,animal,animal,animal:0.68,,23,6,False,17
+gid://shopify/Product/10337095352635,Mindset Manifest Pack,,,,,7,1,True,25
+gid://shopify/Product/10290349179195,Mindset Over Everything,words,words,words:0.37,minimal|typography,23,19,False,56
+gid://shopify/Product/10114029715771,Mini Diamond,celestial,celestial,celestial:0.21,minimalistic,26,11,False,21
 gid://shopify/Product/8469348647227,Mini Dragon,animal,animal,animal:0.20,abstract|anime|artistic|minimalistic,29,14,False,16
-gid://shopify/Product/10113327071547,Mini Mood Pack,pop culture,pop culture,pop culture:0.16,abstract,30,13,False,61
-gid://shopify/Product/10247546798395,Mini Rudolph,,,,cartoon|line art|minimalistic,12,6,False,111
-gid://shopify/Product/10355096584507,Mini Serpent,animal,animal,animal:0.44,minimal,26,11,False,65
-gid://shopify/Product/8469354348859,Mini Tune,music,music,music:0.25,,30,10,False,15
-gid://shopify/Product/10191826551099,Minimal Balance,words,words|spiritual,words:0.30;spiritual:0.26,abstract|artistic|geometric|minimalistic,22,14,False,126
-gid://shopify/Product/9053302751547,Mirror ball,pop culture,pop culture,pop culture:0.35,,24,12,False,119
-gid://shopify/Product/10331258028347,Molon Labe,spiritual,spiritual,spiritual:1.00,,16,2,False,84
-gid://shopify/Product/10400571457851,Mom,words,words,words:0.34,typography,26,17,False,90
-gid://shopify/Product/10098907349307,Mom and Dad,words,words,words:0.18,line art|minimalistic,29,15,False,66
-gid://shopify/Product/10277769543995,Moment Control Pack,spiritual,spiritual,spiritual:0.16,,43,36,False,60
-gid://shopify/Product/10104234639675,Monarch Butterfly,animal,animal,animal:0.25,line art|minimalistic,26,14,False,82
+gid://shopify/Product/10113327071547,Mini Mood Pack,love,love,love:0.17,abstract,30,10,False,15
+gid://shopify/Product/10247546798395,Mini Rudolph,,,,cartoon|line art|minimalistic,12,5,False,108
+gid://shopify/Product/10355096584507,Mini Serpent,animal,animal,animal:0.44,minimal,26,11,False,63
+gid://shopify/Product/8469354348859,Mini Tune,music,music,music:0.25,,30,10,False,21
+gid://shopify/Product/10191826551099,Minimal Balance,words,words|spiritual,words:0.30;spiritual:0.26,abstract|artistic|geometric|minimalistic,22,14,False,124
+gid://shopify/Product/9053302751547,Mirror ball,pop culture,pop culture,pop culture:0.35,,24,12,False,117
+gid://shopify/Product/10331258028347,Molon Labe,spiritual,spiritual,spiritual:1.00,,16,2,False,81
+gid://shopify/Product/10400571457851,Mom,words,words,words:0.34,typography,26,17,False,87
+gid://shopify/Product/10098907349307,Mom and Dad,words,words,words:0.18,line art|minimalistic,29,15,False,64
+gid://shopify/Product/10277769543995,Moment Control Pack,spiritual,spiritual,spiritual:0.17,,43,34,False,60
+gid://shopify/Product/10104234639675,Monarch Butterfly,animal,animal,animal:0.25,line art|minimalistic,26,14,False,78
 gid://shopify/Product/10156886393147,Money Heist Cupid,spiritual,spiritual,spiritual:0.18,illusion,28,16,False,36
-gid://shopify/Product/9590022603067,Monkey D Luffy,pop culture,pop culture,pop culture:0.42,anime|japanese,24,8,False,93
+gid://shopify/Product/9590022603067,Monkey D Luffy,pop culture,pop culture,pop culture:0.42,anime|japanese,24,8,False,24
 gid://shopify/Product/10290976162107,Mood Molecule,spiritual,spiritual,spiritual:0.02,line art|minimal,23,18,False,37
-gid://shopify/Product/9690577862971,Moonlit Aura,celestial,celestial,celestial:0.38,anime|minimalistic,25,15,False,127
-gid://shopify/Product/9002285072699,Moonlit Serpent,celestial,celestial,celestial:0.48,,25,10,False,76
-gid://shopify/Product/10170344243515,Moonstruck,celestial,celestial,celestial:0.27,,27,10,False,33
+gid://shopify/Product/9690577862971,Moonlit Aura,celestial,celestial,celestial:0.38,anime|minimalistic,25,15,False,125
+gid://shopify/Product/9002285072699,Moonlit Serpent,celestial,celestial,celestial:0.48,,25,10,False,72
+gid://shopify/Product/10170344243515,Moonstruck,celestial,celestial,celestial:0.27,,27,10,False,34
 gid://shopify/Product/9850286080315,Mother's Garden,nature,nature,nature:0.32,anime,26,12,False,50
-gid://shopify/Product/10327982997819,Move By Move,love,love|pop culture,love:0.51;pop culture:0.49,,16,4,False,89
-gid://shopify/Product/10311034208571,Mr. 360,pop culture,pop culture,pop culture:1.00,,2,2,True,63
-gid://shopify/Product/10069804810555,Mumbai Indians,pop culture,pop culture,pop culture:0.69,,7,6,False,123
-gid://shopify/Product/10310428852539,Muskuraiye – Aap Lucknow Mein Hain,pop culture,pop culture,pop culture:1.00,,2,2,True,63
-gid://shopify/Product/9858703589691,My Body My Rules,words,words,words:0.39,,25,6,False,104
-gid://shopify/Product/9858701328699,Mystic Dragonfly,animal,animal|celestial,animal:0.32;celestial:0.28,anime,25,12,False,127
-gid://shopify/Product/9698654060859,Mystic Koi,animal,animal,animal:0.28,abstract|anime|minimalistic,28,19,False,21
-gid://shopify/Product/9640831222075,Mystic Lotus,spiritual,spiritual,spiritual:0.27,anime|minimalistic,25,11,False,76
-gid://shopify/Product/10257466949947,Natural Geometry,spiritual,spiritual,spiritual:0.36,artistic|geometric,14,11,False,54
-gid://shopify/Product/10288345874747,Natural Way,spiritual,spiritual,spiritual:0.12,fine line|minimal,24,16,False,53
-gid://shopify/Product/10133331542331,Naturepack (Pack of 2),celestial,celestial,celestial:0.15,abstract|minimalistic,48,20,False,76
-gid://shopify/Product/9384677605691,Naughty Demon,fantasy,fantasy,fantasy:0.20,anime|cartoon,20,7,False,23
+gid://shopify/Product/10327982997819,Move By Move,love,love|pop culture,love:0.50;pop culture:0.50,,16,4,False,86
+gid://shopify/Product/10311034208571,Mr. 360,,,,,2,0,True,11
+gid://shopify/Product/10069804810555,Mumbai Indians,pop culture,pop culture,pop culture:0.65,,7,5,False,121
+gid://shopify/Product/10310428852539,Muskuraiye – Aap Lucknow Mein Hain,,,,,2,0,True,11
+gid://shopify/Product/9858703589691,My Body My Rules,words,words,words:0.39,,25,6,False,101
+gid://shopify/Product/9858701328699,Mystic Dragonfly,animal,animal|celestial,animal:0.32;celestial:0.28,anime,25,12,False,125
+gid://shopify/Product/9698654060859,Mystic Koi,animal,animal,animal:0.28,abstract|anime|minimalistic,28,19,False,22
+gid://shopify/Product/9640831222075,Mystic Lotus,spiritual,spiritual,spiritual:0.27,anime|minimalistic,25,11,False,72
+gid://shopify/Product/10257466949947,Natural Geometry,spiritual,spiritual,spiritual:0.36,artistic|geometric,14,11,False,55
+gid://shopify/Product/10288345874747,Natural Way,spiritual,spiritual,spiritual:0.12,fine line|minimal,24,16,False,54
+gid://shopify/Product/10133331542331,Naturepack (Pack of 2),celestial,celestial,celestial:0.15,abstract|minimalistic,48,19,False,72
+gid://shopify/Product/9384677605691,Naughty Demon,fantasy,fantasy,fantasy:0.20,anime|cartoon,20,7,False,24
 gid://shopify/Product/8461034684731,Neck Dragon,animal,animal,animal:0.38,anime,27,7,False,52
-gid://shopify/Product/10273173242171,Neon Shock,dark,dark,dark:0.10,line art|minimal|minimalistic,28,22,False,69
+gid://shopify/Product/10273173242171,Neon Shock,dark,dark,dark:0.10,line art|minimal|minimalistic,28,22,False,66
 gid://shopify/Product/10272841990459,Neon Spiral,dark,dark,dark:0.13,anime,17,18,False,37
-gid://shopify/Product/10273123565883,Nerve Burn,dark,dark,dark:0.16,,17,16,False,28
+gid://shopify/Product/10273123565883,Nerve Burn,dark,dark,dark:0.16,,17,16,False,29
 gid://shopify/Product/9039423177019,Never Give Up,words,words,words:0.48,,24,6,False,1
-gid://shopify/Product/10272850215227,Night Rune,spiritual,spiritual,spiritual:0.20,anime,16,16,False,87
-gid://shopify/Product/9590017556795,Night's Wisdom,animal,animal,animal:0.66,,29,10,False,103
-gid://shopify/Product/9698658320699,Nightmare,animal,animal,animal:0.51,,27,12,False,65
+gid://shopify/Product/10272850215227,Night Rune,spiritual,spiritual,spiritual:0.20,anime,16,16,False,85
+gid://shopify/Product/9590017556795,Night's Wisdom,animal,animal,animal:0.66,,29,10,False,99
+gid://shopify/Product/9698658320699,Nightmare,animal,animal,animal:0.51,,27,12,False,63
 gid://shopify/Product/10400724123963,No Days Off,words,words,words:0.45,typography,26,19,False,7
-gid://shopify/Product/10192344547643,No Risk No Story,animal,animal,animal:0.32,illusion,28,8,False,33
+gid://shopify/Product/10192344547643,No Risk No Story,animal,animal,animal:0.32,illusion,28,8,False,34
 gid://shopify/Product/10273127137595,Nordic Will,fantasy,fantasy,fantasy:0.25,,17,17,False,51
-gid://shopify/Product/10273174028603,Normal is boring,words,words,words:0.41,minimal|minimalistic|typography,26,20,False,69
+gid://shopify/Product/10273174028603,Normal is boring,words,words,words:0.41,minimal|minimalistic|typography,26,20,False,66
 gid://shopify/Product/10400724648251,Norse Shield,spiritual,spiritual,spiritual:0.13,geometric|minimal,24,15,False,60
 gid://shopify/Product/9785544212795,Nothing lasts forever,love,love,love:0.21,,27,8,False,45
 gid://shopify/Product/10157298909499,Nuclear Knot,,,,abstract,24,5,False,16
 gid://shopify/Product/10131077267771,Numerology Ink Set,spiritual,spiritual,spiritual:0.19,illusion,27,18,False,10
-gid://shopify/Product/9108816560443,ONEPIECE,fantasy,fantasy,fantasy:0.35,anime|japanese,23,5,False,93
+gid://shopify/Product/9108816560443,ONEPIECE,fantasy,fantasy,fantasy:0.35,anime|japanese,23,5,False,24
 gid://shopify/Product/9610175480123,Odin's Compass,spiritual,spiritual,spiritual:0.20,artistic,19,10,False,6
 gid://shopify/Product/8461034750267,Om,spiritual,spiritual,spiritual:0.75,,24,5,False,20
 gid://shopify/Product/8461034946875,Om 1,spiritual,spiritual,spiritual:1.00,,23,4,False,20
@@ -487,339 +487,339 @@ gid://shopify/Product/8553142976827,Om Namah Shivay,spiritual,spiritual,spiritua
 gid://shopify/Product/8469354053947,Om Outline,spiritual,spiritual|celestial,spiritual:0.43;celestial:0.26,,24,8,False,20
 gid://shopify/Product/10157301268795,Om Trishul Mandala,spiritual,spiritual,spiritual:0.72,mandala,23,7,False,5
 gid://shopify/Product/8461034619195,Omkar,spiritual,spiritual,spiritual:0.57,,29,7,False,20
-gid://shopify/Product/10355101696315,One Chance,words,words,words:0.38,minimal|typography,39,25,False,87
-gid://shopify/Product/8480894222651,One Piece Trafalgar,fantasy,fantasy,fantasy:0.23,anime|japanese,15,7,False,23
+gid://shopify/Product/10355101696315,One Chance,words,words,words:0.38,minimal|typography,39,25,False,85
+gid://shopify/Product/8480894222651,One Piece Trafalgar,fantasy,fantasy,fantasy:0.23,anime|japanese,15,7,False,24
 gid://shopify/Product/10288350036283,Oni Mask,fantasy,fantasy,fantasy:0.22,japanese|line art,20,13,False,48
 gid://shopify/Product/10113309638971,Only Good Vibes Tattoos,sports,sports,sports:0.37,abstract|artistic,20,5,False,12
-gid://shopify/Product/10325814837563,Orbit & Origin,pop culture,pop culture|spiritual,pop culture:0.68;spiritual:0.32,,17,4,False,3
-gid://shopify/Product/9858703098171,Osorenai,pop culture,pop culture,pop culture:0.23,japanese,28,8,False,3
-gid://shopify/Product/8469354709307,Owl Mandala,animal,animal|spiritual,animal:0.42;spiritual:0.30,mandala,17,9,False,103
-gid://shopify/Product/9109068153147,Painful heart,love,love,love:0.15,,21,8,False,75
-gid://shopify/Product/10310395396411,Paltan Forever,pop culture,pop culture,pop culture:1.00,,2,2,True,63
-gid://shopify/Product/10311035453755,Paltan Ka Captain,pop culture,pop culture,pop culture:1.00,,2,2,True,63
+gid://shopify/Product/10325814837563,Orbit & Origin,pop culture,pop culture|spiritual,pop culture:0.69;spiritual:0.31,,17,4,False,3
+gid://shopify/Product/9858703098171,Osorenai,pop culture,pop culture,pop culture:0.24,japanese,28,8,False,3
+gid://shopify/Product/8469354709307,Owl Mandala,animal,animal|spiritual,animal:0.42;spiritual:0.30,mandala,17,9,False,99
+gid://shopify/Product/9109068153147,Painful heart,love,love,love:0.15,,21,8,False,71
+gid://shopify/Product/10310395396411,Paltan Forever,,,,,2,0,True,11
+gid://shopify/Product/10311035453755,Paltan Ka Captain,,,,,2,0,True,11
 gid://shopify/Product/10331264516411,Panchmukhi,spiritual,spiritual,spiritual:1.00,,18,5,False,5
 gid://shopify/Product/9690587332923,Parents Love,nature,nature|love,nature:0.29;love:0.26,,26,12,False,50
-gid://shopify/Product/10249751920955,Past Present Future,spiritual,spiritual,spiritual:0.21,abstract|geometric|minimalistic|pattern,28,12,False,126
-gid://shopify/Product/10273153810747,Path to Horizon,celestial,celestial,celestial:0.13,minimal,17,19,False,79
-gid://shopify/Product/10323033456955,Pathfinder Pack,pop culture,pop culture,pop culture:0.63,,7,5,False,24
+gid://shopify/Product/10249751920955,Past Present Future,spiritual,spiritual,spiritual:0.21,abstract|geometric|minimalistic|pattern,28,12,False,124
+gid://shopify/Product/10273153810747,Path to Horizon,celestial,celestial,celestial:0.13,minimal,17,19,False,75
+gid://shopify/Product/10323033456955,Pathfinder Pack,pop culture,pop culture,pop culture:0.91,,7,3,False,75
 gid://shopify/Product/9039427207483,Patience,words,words,words:0.27,,31,10,False,14
-gid://shopify/Product/10325804515643,Patience & Gratitude,pop culture,pop culture,pop culture:0.45,illusion,19,4,False,3
-gid://shopify/Product/10289505173819,Patient Predator,dark,dark,dark:0.16,,26,19,False,94
-gid://shopify/Product/10291000443195,Pavanputra Hanuman,spiritual,spiritual,spiritual:0.46,,27,19,False,29
-gid://shopify/Product/9690585727291,Paw & Heart,animal,animal|love,animal:0.51;love:0.31,line art,27,11,False,65
-gid://shopify/Product/10157207028027,Paw Paw,animal,animal,animal:0.49,abstract,21,10,False,65
-gid://shopify/Product/10273172881723,Paw Walk,animal,animal,animal:0.49,minimal|minimalistic,28,21,False,65
-gid://shopify/Product/9690583335227,Paws and Family,animal,animal|nature,animal:0.55;nature:0.35,,22,7,False,65
-gid://shopify/Product/8469354578235,Peace,,,,geometric|pattern,21,5,False,128
+gid://shopify/Product/10325804515643,Patience & Gratitude,pop culture,pop culture,pop culture:0.46,illusion,19,4,False,3
+gid://shopify/Product/10289505173819,Patient Predator,dark,dark,dark:0.16,,26,19,False,90
+gid://shopify/Product/10291000443195,Pavanputra Hanuman,spiritual,spiritual,spiritual:0.46,,27,19,False,30
+gid://shopify/Product/9690585727291,Paw & Heart,animal,animal|love,animal:0.51;love:0.31,line art,27,11,False,63
+gid://shopify/Product/10157207028027,Paw Paw,animal,animal,animal:0.49,abstract,21,10,False,63
+gid://shopify/Product/10273172881723,Paw Walk,animal,animal,animal:0.49,minimal|minimalistic,28,21,False,63
+gid://shopify/Product/9690583335227,Paws and Family,animal,animal|nature,animal:0.55;nature:0.35,,22,7,False,63
+gid://shopify/Product/8469354578235,Peace,,,,geometric|pattern,21,5,False,126
 gid://shopify/Product/8469354512699,Peacock Feather,animal,animal,animal:0.52,,21,8,False,43
-gid://shopify/Product/10193234723131,Perfect Fit,love,love,love:0.13,abstract|geometric|minimalistic|pattern,39,22,False,95
-gid://shopify/Product/9690576322875,Perfectly Imperfect,words,words,words:0.60,,25,7,False,77
-gid://shopify/Product/10289502519611,Personal Universe Pack,celestial,celestial,celestial:0.25,minimal,29,23,False,53
+gid://shopify/Product/10193234723131,Perfect Fit,love,love,love:0.13,abstract|geometric|minimalistic|pattern,39,22,False,91
+gid://shopify/Product/9690576322875,Perfectly Imperfect,words,words,words:0.60,,25,7,False,73
+gid://shopify/Product/10289502519611,Personal Universe Pack,celestial,celestial,celestial:0.26,minimal,29,22,False,54
 gid://shopify/Product/9039429861691,Perspective,words,words,words:0.50,,27,5,False,14
 gid://shopify/Product/9590027157819,Petal Panorama,nature,nature,nature:0.38,anime,21,8,False,19
-gid://shopify/Product/10114059239739,Petal Promise,animal,animal,animal:0.18,anime,26,17,False,108
-gid://shopify/Product/10272836682043,Phantom Dragon,animal,animal,animal:0.30,,16,15,False,94
+gid://shopify/Product/10114059239739,Petal Promise,animal,animal,animal:0.18,anime,26,17,False,105
+gid://shopify/Product/10272836682043,Phantom Dragon,animal,animal,animal:0.30,,16,15,False,90
 gid://shopify/Product/10273149681979,Phantom Wolf,spiritual,spiritual,spiritual:0.26,,19,18,False,17
-gid://shopify/Product/10159727313211,Phoenix Ascend,animal,animal,animal:0.78,,22,5,False,103
-gid://shopify/Product/10192342090043,Phoenix Born,animal,animal,animal:0.23,anime,39,21,False,108
-gid://shopify/Product/9767505625403,Pine Constellation,celestial,celestial|nature,celestial:0.44;nature:0.35,,13,9,False,127
-gid://shopify/Product/10113337655611,Pinky Promise,love,love,love:0.46,,23,8,False,117
-gid://shopify/Product/10191824126267,Pirate Hunter,fantasy,fantasy,fantasy:0.22,abstract|anime|artistic|minimalistic,34,20,False,88
-gid://shopify/Product/9767469121851,Pisces  Harmony,celestial,celestial,celestial:0.50,,26,12,False,21
-gid://shopify/Product/8469354283323,Plain Rose,nature,nature,nature:0.25,anime|line art,29,15,False,107
-gid://shopify/Product/8469354938683,Plane,celestial,celestial,celestial:0.30,minimalistic,27,9,False,15
-gid://shopify/Product/10157304119611,Platform 9¾,animal,animal,animal:0.24,,24,6,False,67
+gid://shopify/Product/10159727313211,Phoenix Ascend,animal,animal,animal:0.78,,22,5,False,99
+gid://shopify/Product/10192342090043,Phoenix Born,animal,animal,animal:0.23,anime,39,21,False,105
+gid://shopify/Product/9767505625403,Pine Constellation,celestial,celestial|nature,celestial:0.44;nature:0.35,,13,9,False,125
+gid://shopify/Product/10113337655611,Pinky Promise,love,love,love:0.46,,23,8,False,115
+gid://shopify/Product/10191824126267,Pirate Hunter,fantasy,fantasy,fantasy:0.22,abstract|anime|artistic|minimalistic,34,20,False,84
+gid://shopify/Product/9767469121851,Pisces  Harmony,celestial,celestial,celestial:0.50,,26,12,False,22
+gid://shopify/Product/8469354283323,Plain Rose,nature,nature,nature:0.25,anime|line art,29,15,False,104
+gid://shopify/Product/8469354938683,Plane,celestial,celestial,celestial:0.30,minimalistic,27,9,False,100
+gid://shopify/Product/10157304119611,Platform 9¾,animal,animal,animal:0.24,,24,6,False,65
 gid://shopify/Product/8461032423739,Playboy,love,love,love:0.19,anime,29,13,False,15
-gid://shopify/Product/8469353693499,Power,fantasy,fantasy,fantasy:0.16,anime|tribal,27,15,False,128
-gid://shopify/Product/8078028931387,Power Button,dark,dark,dark:0.24,,32,12,False,15
+gid://shopify/Product/8469353693499,Power,fantasy,fantasy,fantasy:0.16,anime|tribal,27,15,False,126
+gid://shopify/Product/8078028931387,Power Button,dark,dark,dark:0.24,,32,12,False,100
 gid://shopify/Product/9803460772155,Predator Eye,animal,animal,animal:0.39,anime,25,13,False,9
-gid://shopify/Product/10325752742203,Pretty By Nature,love,love,love:0.36,illusion|line art,19,7,False,89
-gid://shopify/Product/10327977951547,Pretty Little Menace,pop culture,pop culture,pop culture:0.46,,18,4,False,26
-gid://shopify/Product/9607297925435,Pride of Aces,animal,animal,animal:0.33,anime,20,10,False,121
-gid://shopify/Product/10327973396795,Primal Venom Pack,,,,,7,3,False,24
-gid://shopify/Product/10277756338491,Primal Will Pack,fantasy,fantasy,fantasy:0.09,symmetry|tribal,53,47,False,60
-gid://shopify/Product/10399301239099,Processibus Confido,words,words,words:0.24,anime,27,20,False,90
-gid://shopify/Product/10069804056891,Punjab Kings,pop culture,pop culture,pop culture:0.64,,9,7,False,123
-gid://shopify/Product/9002282942779,Pupil Mirage,spiritual,spiritual,spiritual:0.31,abstract,30,11,False,95
-gid://shopify/Product/10310459719995,Purple Haze,pop culture,pop culture,pop culture:1.00,,2,2,True,63
-gid://shopify/Product/10113384153403,Queen Bee,love,love,love:0.15,,26,11,False,124
-gid://shopify/Product/9384683569467,RYUK Shinigami,fantasy,fantasy,fantasy:0.21,anime|japanese,19,7,False,23
-gid://shopify/Product/10289501372731,Radha Krishna,spiritual,spiritual|love,spiritual:0.39;love:0.28,minimal,21,17,False,29
+gid://shopify/Product/10325752742203,Pretty By Nature,love,love,love:0.36,illusion|line art,19,7,False,86
+gid://shopify/Product/10327977951547,Pretty Little Menace,pop culture,pop culture,pop culture:0.62,,18,3,False,27
+gid://shopify/Product/9607297925435,Pride of Aces,animal,animal,animal:0.33,anime,20,10,False,119
+gid://shopify/Product/10327973396795,Primal Venom Pack,,,,,7,1,True,25
+gid://shopify/Product/10277756338491,Primal Will Pack,fantasy,fantasy,fantasy:0.09,symmetry|tribal,53,45,False,60
+gid://shopify/Product/10399301239099,Processibus Confido,words,words,words:0.24,anime,27,20,False,87
+gid://shopify/Product/10069804056891,Punjab Kings,pop culture,pop culture,pop culture:0.61,,9,6,False,121
+gid://shopify/Product/9002282942779,Pupil Mirage,spiritual,spiritual,spiritual:0.31,abstract,30,11,False,91
+gid://shopify/Product/10310459719995,Purple Haze,,,,,2,0,True,11
+gid://shopify/Product/10113384153403,Queen Bee,love,love,love:0.21,,26,9,False,127
+gid://shopify/Product/9384683569467,RYUK Shinigami,fantasy,fantasy,fantasy:0.21,anime|japanese,19,7,False,24
+gid://shopify/Product/10289501372731,Radha Krishna,spiritual,spiritual|love,spiritual:0.39;love:0.28,minimal,21,17,False,30
 gid://shopify/Product/9656295686459,Radhe Radhe,spiritual,spiritual,spiritual:0.53,,28,7,False,43
-gid://shopify/Product/8469354611003,Radiation,celestial,celestial,celestial:0.28,pattern,22,7,False,128
-gid://shopify/Product/10399320113467,Radioactive,dark,dark,dark:0.30,minimal,24,14,False,28
-gid://shopify/Product/10069805662523,Rajasthan Royals,pop culture,pop culture,pop culture:0.64,,9,7,False,123
-gid://shopify/Product/9685676949819,Rakhi Band,,,,,10,3,False,129
+gid://shopify/Product/8469354611003,Radiation,celestial,celestial,celestial:0.28,pattern,22,7,False,126
+gid://shopify/Product/10399320113467,Radioactive,dark,dark,dark:0.30,minimal,24,14,False,61
+gid://shopify/Product/10069805662523,Rajasthan Royals,pop culture,pop culture,pop culture:0.61,,9,6,False,121
+gid://shopify/Product/9685676949819,Rakhi Band,,,,,10,3,False,128
 gid://shopify/Product/8469354381627,Ram,spiritual,spiritual,spiritual:0.42,,26,11,False,43
-gid://shopify/Product/10401139851579,Ram Astra Pack,,,,,5,2,False,11
+gid://shopify/Product/10401139851579,Ram Astra Pack,,,,,5,0,True,11
 gid://shopify/Product/9405263413563,Ram Bhakt Hanuman,spiritual,spiritual,spiritual:0.69,,19,8,False,43
-gid://shopify/Product/10098904990011,Ram Shakti,spiritual,spiritual,spiritual:0.28,anime|artistic|line art,27,17,False,113
+gid://shopify/Product/10098904990011,Ram Shakti,spiritual,spiritual,spiritual:0.28,anime|artistic|line art,27,17,False,111
 gid://shopify/Product/10170381664571,Ramdut,spiritual,spiritual,spiritual:0.97,,29,8,False,5
-gid://shopify/Product/10068937572667,Ravindra Jadeja,pop culture,pop culture,pop culture:1.00,,7,5,False,123
-gid://shopify/Product/9699371123003,Reborn Again,animal,animal,animal:0.25,,16,12,False,65
-gid://shopify/Product/10309755404603,Red & Bold,pop culture,pop culture,pop culture:1.00,,2,2,True,63
-gid://shopify/Product/9699374858555,Regal Pride,animal,animal,animal:0.63,,22,6,False,121
-gid://shopify/Product/10399312183611,Reign Supreme,animal,animal,animal:0.37,anime,26,17,False,99
-gid://shopify/Product/9053304586555,Reputation,animal,animal|pop culture,animal:0.29;pop culture:0.25,,26,16,False,119
+gid://shopify/Product/10068937572667,Ravindra Jadeja,pop culture,pop culture,pop culture:1.00,,7,4,False,121
+gid://shopify/Product/9699371123003,Reborn Again,animal,animal,animal:0.25,,16,12,False,63
+gid://shopify/Product/10309755404603,Red & Bold,,,,,2,0,True,11
+gid://shopify/Product/9699374858555,Regal Pride,animal,animal,animal:0.63,,22,6,False,119
+gid://shopify/Product/10399312183611,Reign Supreme,animal,animal,animal:0.37,anime,26,17,False,95
+gid://shopify/Product/9053304586555,Reputation,animal,animal|pop culture,animal:0.29;pop culture:0.25,,26,16,False,117
 gid://shopify/Product/10400564642107,Respawn Pending,words,words,words:0.29,minimal|typography,25,17,False,7
 gid://shopify/Product/10273168818491,Rest Day,animal,animal,animal:0.07,cartoon|illustration|minimalistic,39,34,False,41
-gid://shopify/Product/9690582188347,Resurrection,dark,dark,dark:0.33,abstract,23,8,False,125
-gid://shopify/Product/10194228773179,Revolve,love,love,love:0.20,artistic|line art|minimalistic,19,16,False,74
+gid://shopify/Product/9690582188347,Resurrection,dark,dark,dark:0.33,abstract,23,8,False,123
+gid://shopify/Product/10194228773179,Revolve,love,love,love:0.21,artistic|line art|minimalistic,19,15,False,78
 gid://shopify/Product/10249784394043,Rider’s Mantra,words,words,words:0.20,artistic|line art,14,10,False,12
 gid://shopify/Product/10270843601211,Rise up,words,words,words:0.33,line art|minimalistic,16,14,False,42
-gid://shopify/Product/10325807300923,"Roam Free, Stand Tall",pop culture,pop culture|animal|travel,pop culture:0.45;animal:0.29;travel:0.26,,17,5,False,4
-gid://shopify/Product/10400722813243,Rocking Poison,animal,animal,animal:0.41,anime,27,18,False,99
-gid://shopify/Product/10068938654011,Rohit Sharma,pop culture,pop culture,pop culture:1.00,,7,5,False,123
+gid://shopify/Product/10325807300923,"Roam Free, Stand Tall",pop culture,pop culture|animal|travel,pop culture:0.46;animal:0.28;travel:0.25,,17,5,False,4
+gid://shopify/Product/10400722813243,Rocking Poison,animal,animal,animal:0.41,anime,27,18,False,95
+gid://shopify/Product/10068938654011,Rohit Sharma,pop culture,pop culture,pop culture:1.00,,7,4,False,121
 gid://shopify/Product/10271196840251,Roll Your Opinions,words,words,words:0.29,line art|minimal,28,22,False,0
-gid://shopify/Product/10170366951739,Ronin,pop culture,pop culture,pop culture:0.36,anime|illusion|japanese,27,10,False,114
-gid://shopify/Product/10325816312123,Roots Run Deep,pop culture,pop culture,pop culture:0.19,,15,7,False,31
-gid://shopify/Product/10098921111867,Rose,nature,nature,nature:0.19,anime|artistic|line art|minimalistic,28,18,False,107
-gid://shopify/Product/10288354754875,Rose Essence,nature,nature,nature:0.21,artistic|fine line,25,19,False,28
-gid://shopify/Product/10098948079931,Rose Wings,animal,animal,animal:0.18,anime|artistic|line art,26,19,False,107
-gid://shopify/Product/10159731671355,Rose of Love,nature,nature,nature:0.25,,34,10,False,98
-gid://shopify/Product/10069812707643,Royal Challengers Bangalore,pop culture,pop culture,pop culture:0.67,,6,5,False,123
+gid://shopify/Product/10170366951739,Ronin,pop culture,pop culture,pop culture:0.36,anime|illusion|japanese,27,10,False,129
+gid://shopify/Product/10325816312123,Roots Run Deep,pop culture,pop culture,pop culture:0.24,,15,6,False,32
+gid://shopify/Product/10098921111867,Rose,nature,nature,nature:0.19,anime|artistic|line art|minimalistic,28,18,False,104
+gid://shopify/Product/10288354754875,Rose Essence,nature,nature,nature:0.21,artistic|fine line,25,19,False,61
+gid://shopify/Product/10098948079931,Rose Wings,animal,animal,animal:0.18,anime|artistic|line art,26,19,False,104
+gid://shopify/Product/10159731671355,Rose of Love,nature,nature,nature:0.25,,34,10,False,94
+gid://shopify/Product/10069812707643,Royal Challengers Bangalore,pop culture,pop culture,pop culture:0.62,,6,4,False,121
 gid://shopify/Product/9698658844987,Royal Pair Set,love,love,love:0.38,minimalistic,27,9,False,46
-gid://shopify/Product/9109087060283,Royal Sword,dark,dark,dark:0.58,,16,8,False,22
-gid://shopify/Product/10247542571323,Rudolph Spirit,animal,animal,animal:0.33,artistic|line art|minimalistic,15,10,False,74
-gid://shopify/Product/10098943885627,Rudra,spiritual,spiritual,spiritual:0.41,anime|artistic|line art,25,18,False,86
-gid://shopify/Product/10325751398715,Rudra's Axis,spiritual,spiritual|animal,spiritual:0.72;animal:0.28,,23,11,False,25
-gid://shopify/Product/8469353464123,Saadhna,spiritual,spiritual,spiritual:0.25,minimalistic,25,11,False,58
-gid://shopify/Product/9225349103931,Sabr Patience Urdu,words,words,words:0.27,,25,9,False,122
-gid://shopify/Product/10123103928635,Sacred Bloom Chest,spiritual,spiritual,spiritual:0.38,,22,6,False,118
-gid://shopify/Product/9803587977531,Sacred Elements,nature,nature,nature:0.39,,23,8,False,78
-gid://shopify/Product/9698650227003,Sacred Hamsa,spiritual,spiritual|celestial,spiritual:0.32;celestial:0.30,mandala|pattern,25,10,False,85
-gid://shopify/Product/10114006614331,Sacred Mandala,spiritual,spiritual,spiritual:0.46,mandala,13,4,False,116
-gid://shopify/Product/10113302233403,Sacred Serenity Buddha Armband,spiritual,spiritual,spiritual:0.58,,18,6,False,58
-gid://shopify/Product/10157300056379,Sacred Swastik,spiritual,spiritual,spiritual:0.30,,19,3,False,114
-gid://shopify/Product/9698657960251,Sacred Taurus,celestial,celestial,celestial:0.27,,25,12,False,21
-gid://shopify/Product/10191828091195,Sacrifice Seal,spiritual,spiritual,spiritual:0.21,abstract|anime|artistic|cartoon|geometric|minimalistic|pattern,31,19,False,54
-gid://shopify/Product/10325851537723,Safe Up Here,love,love,love:1.00,,13,2,False,89
+gid://shopify/Product/9109087060283,Royal Sword,dark,dark,dark:0.58,,16,8,False,23
+gid://shopify/Product/10247542571323,Rudolph Spirit,animal,animal,animal:0.37,artistic|line art|minimalistic,15,9,False,70
+gid://shopify/Product/10098943885627,Rudra,spiritual,spiritual,spiritual:0.41,anime|artistic|line art,25,18,False,83
+gid://shopify/Product/10325751398715,Rudra's Axis,spiritual,spiritual|animal,spiritual:0.72;animal:0.28,,23,11,False,26
+gid://shopify/Product/8469353464123,Saadhna,spiritual,spiritual,spiritual:0.25,minimalistic,25,11,False,59
+gid://shopify/Product/9225349103931,Sabr Patience Urdu,words,words,words:0.27,,25,9,False,120
+gid://shopify/Product/10123103928635,Sacred Bloom Chest,spiritual,spiritual,spiritual:0.38,,22,6,False,116
+gid://shopify/Product/9803587977531,Sacred Elements,nature,nature,nature:0.39,,23,8,False,74
+gid://shopify/Product/9698650227003,Sacred Hamsa,spiritual,spiritual|celestial,spiritual:0.32;celestial:0.30,mandala|pattern,25,10,False,82
+gid://shopify/Product/10114006614331,Sacred Mandala,spiritual,spiritual,spiritual:0.46,mandala,13,4,False,114
+gid://shopify/Product/10113302233403,Sacred Serenity Buddha Armband,spiritual,spiritual,spiritual:0.58,,18,6,False,59
+gid://shopify/Product/10157300056379,Sacred Swastik,spiritual,spiritual,spiritual:0.66,,19,2,False,81
+gid://shopify/Product/9698657960251,Sacred Taurus,celestial,celestial,celestial:0.27,,25,12,False,22
+gid://shopify/Product/10191828091195,Sacrifice Seal,spiritual,spiritual,spiritual:0.21,abstract|anime|artistic|cartoon|geometric|minimalistic|pattern,31,19,False,55
+gid://shopify/Product/10325851537723,Safe Up Here,love,love,love:1.00,,13,2,False,86
 gid://shopify/Product/10400578371899,Safety First,celestial,celestial,celestial:0.09,line art|minimal,26,18,False,7
-gid://shopify/Product/9767433175355,Sagittarius Spirit,celestial,celestial,celestial:0.23,anime,22,14,False,21
-gid://shopify/Product/10098916819259,Saiyan Spirit,fantasy,fantasy,fantasy:0.20,anime|artistic|line art,24,13,False,82
-gid://shopify/Product/10157757989179,Sakura Blade,nature,nature,nature:0.21,abstract|artistic|minimalistic,26,14,False,100
-gid://shopify/Product/10152422048059,Sampoornam,spiritual,spiritual,spiritual:0.40,,20,7,False,120
-gid://shopify/Product/10134152675643,Samurai Pack (Pack of 3),fantasy,fantasy,fantasy:0.15,anime|japanese,20,9,False,16
-gid://shopify/Product/10289507991867,Sankat Mochan,spiritual,spiritual,spiritual:0.54,,25,16,False,29
-gid://shopify/Product/10290996478267,Sankat Mochan Hanuman,spiritual,spiritual,spiritual:0.49,,22,16,False,29
-gid://shopify/Product/10247545356603,Santa’s Flight,fantasy,fantasy,fantasy:0.13,artistic|cartoon|line art|minimalistic,14,8,False,111
-gid://shopify/Product/10170189676859,Saraswati Yantra,spiritual,spiritual,spiritual:0.21,line art,26,7,False,116
-gid://shopify/Product/9690586644795,Sasuke's Emblem,dark,dark|animal,dark:0.32;animal:0.25,anime|japanese,23,10,False,83
-gid://shopify/Product/9699372630331,Saturn's Horizon,celestial,celestial,celestial:0.71,,21,7,False,76
-gid://shopify/Product/10104233296187,Scarlet Alpha,animal,animal,animal:0.26,anime|artistic|line art,22,15,False,82
-gid://shopify/Product/8469353595195,Scorpion,celestial,celestial,celestial:0.37,tribal,27,12,False,21
-gid://shopify/Product/10399304778043,Seen Enough,nature,nature,nature:0.11,minimalist,22,17,False,28
-gid://shopify/Product/10157222428987,Seize the Day,words,words,words:0.21,minimalistic,24,9,False,14
-gid://shopify/Product/10157770965307,Serpent’s Wrath,animal,animal,animal:0.21,abstract|anime|mandala|tribal,25,17,False,127
+gid://shopify/Product/9767433175355,Sagittarius Spirit,celestial,celestial,celestial:0.23,anime,22,14,False,22
+gid://shopify/Product/10098916819259,Saiyan Spirit,fantasy,fantasy,fantasy:0.20,anime|artistic|line art,24,13,False,78
+gid://shopify/Product/10157757989179,Sakura Blade,nature,nature,nature:0.21,abstract|artistic|minimalistic,26,14,False,96
+gid://shopify/Product/10152422048059,Sampoornam,spiritual,spiritual,spiritual:0.40,,20,7,False,118
+gid://shopify/Product/10134152675643,Samurai Pack (Pack of 3),fantasy,fantasy,fantasy:0.19,anime|japanese,20,7,False,16
+gid://shopify/Product/10289507991867,Sankat Mochan,spiritual,spiritual,spiritual:0.54,,25,16,False,30
+gid://shopify/Product/10290996478267,Sankat Mochan Hanuman,spiritual,spiritual,spiritual:0.49,,22,16,False,30
+gid://shopify/Product/10247545356603,Santa’s Flight,fantasy,fantasy,fantasy:0.15,artistic|cartoon|line art|minimalistic,14,7,False,108
+gid://shopify/Product/10170189676859,Saraswati Yantra,spiritual,spiritual,spiritual:0.21,line art,26,7,False,114
+gid://shopify/Product/9690586644795,Sasuke's Emblem,dark,dark|animal,dark:0.32;animal:0.25,anime|japanese,23,10,False,79
+gid://shopify/Product/9699372630331,Saturn's Horizon,celestial,celestial,celestial:0.71,,21,7,False,72
+gid://shopify/Product/10104233296187,Scarlet Alpha,animal,animal,animal:0.26,anime|artistic|line art,22,15,False,78
+gid://shopify/Product/8469353595195,Scorpion,celestial,celestial,celestial:0.37,tribal,27,12,False,22
+gid://shopify/Product/10399304778043,Seen Enough,nature,nature,nature:0.11,minimalist,22,17,False,61
+gid://shopify/Product/10157222428987,Seize the Day,words,words,words:0.25,minimalistic,24,8,False,14
+gid://shopify/Product/10157770965307,Serpent’s Wrath,animal,animal,animal:0.21,abstract|anime|mandala|tribal,25,17,False,125
 gid://shopify/Product/9699367223611,Set a course,celestial,celestial,celestial:0.19,,25,12,False,6
-gid://shopify/Product/8469354185019,Sexy Lips,love,love,love:0.10,abstract,28,12,False,75
-gid://shopify/Product/9828102897979,Shades of weather,celestial,celestial,celestial:0.31,abstract,24,10,False,15
+gid://shopify/Product/8469354185019,Sexy Lips,love,love,love:0.10,abstract,28,12,False,71
+gid://shopify/Product/9828102897979,Shades of weather,celestial,celestial,celestial:0.33,abstract,24,9,False,72
 gid://shopify/Product/10355107299643,Shadow Twin,animal,animal,animal:0.38,illusion,26,14,False,17
 gid://shopify/Product/10170278641979,Shakti Yantra,spiritual,spiritual,spiritual:0.38,geometric|mandala|minimalistic,32,16,False,1
-gid://shopify/Product/10157194084667,Shakti’s Gaze,pop culture,pop culture,pop culture:0.15,,25,16,False,30
-gid://shopify/Product/10304889487675,Shambhu,spiritual,spiritual,spiritual:0.72,,25,19,False,29
-gid://shopify/Product/8469345927483,Sharp Cross,spiritual,spiritual,spiritual:0.67,,23,4,False,112
-gid://shopify/Product/8461032685883,Sharp Triangle,celestial,celestial,celestial:0.23,minimalistic|pattern,28,8,False,61
-gid://shopify/Product/8469345272123,Sharpest Triangle,,,,geometric,26,4,False,54
-gid://shopify/Product/10309752291643,Sher-E-Punjab,pop culture,pop culture,pop culture:1.00,,2,2,True,63
-gid://shopify/Product/9108752597307,Ship Anchor,celestial,celestial,celestial:0.36,,23,6,False,21
+gid://shopify/Product/10157194084667,Shakti’s Gaze,spiritual,spiritual,spiritual:0.18,,25,12,False,31
+gid://shopify/Product/10304889487675,Shambhu,spiritual,spiritual,spiritual:0.72,,25,19,False,30
+gid://shopify/Product/8469345927483,Sharp Cross,spiritual,spiritual,spiritual:0.67,,23,4,False,110
+gid://shopify/Product/8461032685883,Sharp Triangle,celestial,celestial,celestial:0.23,minimalistic|pattern,28,8,False,15
+gid://shopify/Product/8469345272123,Sharpest Triangle,,,,geometric,26,4,False,55
+gid://shopify/Product/10309752291643,Sher-E-Punjab,,,,,2,0,True,11
+gid://shopify/Product/9108752597307,Ship Anchor,celestial,celestial,celestial:0.36,,23,6,False,22
 gid://shopify/Product/8553145303355,Shiv,spiritual,spiritual,spiritual:0.61,,26,7,False,5
-gid://shopify/Product/8461033210171,Shiv Name,spiritual,spiritual,spiritual:0.67,,20,6,False,81
+gid://shopify/Product/8461033210171,Shiv Name,spiritual,spiritual,spiritual:0.67,,20,6,False,77
 gid://shopify/Product/10400726745403,Shiv Sutra,spiritual,spiritual,spiritual:0.60,geometric,33,19,False,20
-gid://shopify/Product/9698622341435,Shiva Nandi Embrace,spiritual,spiritual,spiritual:0.68,,20,11,False,120
-gid://shopify/Product/10098918949179,Shiva Shakti,spiritual,spiritual,spiritual:0.30,artistic|line art,28,16,False,86
-gid://shopify/Product/10098937921851,Shiva Tandav,spiritual,spiritual,spiritual:0.41,anime|artistic|line art,26,18,False,86
+gid://shopify/Product/9698622341435,Shiva Nandi Embrace,spiritual,spiritual,spiritual:0.68,,20,11,False,118
+gid://shopify/Product/10098918949179,Shiva Shakti,spiritual,spiritual,spiritual:0.30,artistic|line art,28,16,False,83
+gid://shopify/Product/10098937921851,Shiva Tandav,spiritual,spiritual,spiritual:0.41,anime|artistic|line art,26,18,False,83
 gid://shopify/Product/9607289504059,Shiva's Grace,spiritual,spiritual,spiritual:0.75,,27,9,False,20
 gid://shopify/Product/10157303857467,Shiva’s Serenity,spiritual,spiritual,spiritual:0.57,abstract|minimalistic,25,12,False,20
-gid://shopify/Product/10191829467451,Shivtatva,spiritual,spiritual,spiritual:0.65,,29,9,False,120
-gid://shopify/Product/10269377102139,Shlok Pack,spiritual,spiritual,spiritual:0.44,artistic|line art|minimalistic,22,22,False,96
-gid://shopify/Product/10291376947515,Shogun Spirit Pack,spiritual,spiritual,spiritual:0.21,japanese,25,24,False,51
+gid://shopify/Product/10191829467451,Shivtatva,spiritual,spiritual,spiritual:0.65,,29,9,False,118
+gid://shopify/Product/10269377102139,Shlok Pack,spiritual,spiritual,spiritual:0.47,artistic|line art|minimalistic,22,20,False,92
+gid://shopify/Product/10291376947515,Shogun Spirit Pack,spiritual,spiritual,spiritual:0.23,japanese,25,20,False,51
 gid://shopify/Product/9828100211003,Shooting Stars,celestial,celestial,celestial:0.19,abstract|minimalistic,32,18,False,130
-gid://shopify/Product/10191839822139,Shukr,words,words,words:0.20,minimalistic,35,14,False,62
+gid://shopify/Product/10191839822139,Shukr,words,words,words:0.20,minimalistic,35,14,False,109
 gid://shopify/Product/10270801330491,Shuriken,fantasy,fantasy,fantasy:0.14,japanese|minimal|symmetry,28,25,False,37
 gid://shopify/Product/9701012013371,Shyam Baba,spiritual,spiritual|love,spiritual:0.61;love:0.28,,21,8,False,43
-gid://shopify/Product/9685690745147,Sibling Chaos,,,,,14,4,False,129
-gid://shopify/Product/9685683700027,Siblings Forever,,,,,16,7,False,129
-gid://shopify/Product/9607222460731,Siddhartha’s Serenity,spiritual,spiritual,spiritual:0.41,anime,26,14,False,72
-gid://shopify/Product/9774872199483,Siddhivinayak,spiritual,spiritual,spiritual:0.72,,23,7,False,72
-gid://shopify/Product/10249786556731,Silent Ronin,dark,dark,dark:0.16,anime|artistic|japanese|line art|minimalistic,21,15,False,83
-gid://shopify/Product/10098936348987,Silent Shiva,spiritual,spiritual,spiritual:0.54,artistic|line art,26,15,False,86
-gid://shopify/Product/9690575733051,Silent Warrior,dark,dark,dark:0.23,anime|cartoon|japanese,24,11,False,83
-gid://shopify/Product/10098940346683,Silent Wolf,animal,animal,animal:0.25,anime|artistic|line art,23,15,False,82
-gid://shopify/Product/10131066290491,Silken Trap,celestial,celestial,celestial:0.29,illusion,25,13,False,21
-gid://shopify/Product/10273125630267,Sin of Supremacy,words,words,words:0.24,,16,18,False,90
+gid://shopify/Product/9685690745147,Sibling Chaos,,,,,14,4,False,128
+gid://shopify/Product/9685683700027,Siblings Forever,,,,,16,7,False,128
+gid://shopify/Product/9607222460731,Siddhartha’s Serenity,spiritual,spiritual,spiritual:0.41,anime,26,14,False,68
+gid://shopify/Product/9774872199483,Siddhivinayak,spiritual,spiritual,spiritual:0.72,,23,7,False,68
+gid://shopify/Product/10249786556731,Silent Ronin,dark,dark,dark:0.16,anime|artistic|japanese|line art|minimalistic,21,15,False,79
+gid://shopify/Product/10098936348987,Silent Shiva,spiritual,spiritual,spiritual:0.54,artistic|line art,26,15,False,83
+gid://shopify/Product/9690575733051,Silent Warrior,dark,dark,dark:0.23,anime|cartoon|japanese,24,11,False,79
+gid://shopify/Product/10098940346683,Silent Wolf,animal,animal,animal:0.25,anime|artistic|line art,23,15,False,78
+gid://shopify/Product/10131066290491,Silken Trap,celestial,celestial,celestial:0.29,illusion,25,13,False,22
+gid://shopify/Product/10273125630267,Sin of Supremacy,words,words,words:0.24,,16,18,False,87
 gid://shopify/Product/9590022406459,Sinister Mask,spiritual,spiritual,spiritual:0.44,,23,6,False,47
-gid://shopify/Product/10177180172603,Sinner,spiritual,spiritual,spiritual:0.17,illusion|minimalistic,32,20,False,112
-gid://shopify/Product/9604488102203,Sister Love,,,,line art,8,2,False,124
-gid://shopify/Product/10399309726011,Skin and Sin,animal,animal,animal:0.22,line art|minimal,25,18,False,99
-gid://shopify/Product/8461032456507,Skull Butterfly,spiritual,spiritual|animal,spiritual:0.42;animal:0.35,,20,12,False,81
+gid://shopify/Product/10177180172603,Sinner,spiritual,spiritual,spiritual:0.17,illusion|minimalistic,32,20,False,110
+gid://shopify/Product/9604488102203,Sister Love,,,,line art,8,2,False,127
+gid://shopify/Product/10399309726011,Skin and Sin,animal,animal,animal:0.22,line art|minimal,25,18,False,95
+gid://shopify/Product/8461032456507,Skull Butterfly,spiritual,spiritual|animal,spiritual:0.42;animal:0.35,,20,12,False,77
 gid://shopify/Product/8469345599803,Skull Snake,dark,dark|animal,dark:0.28;animal:0.25,abstract,25,10,False,47
-gid://shopify/Product/10113401520443,Skull Viper,,,,,13,2,False,124
-gid://shopify/Product/9828109386043,Sleeping Panda,animal,animal,animal:0.39,cartoon,29,10,False,15
-gid://shopify/Product/10330122846523,Small Magic,pop culture,pop culture|spiritual,pop culture:0.28;spiritual:0.25,illusion,21,8,False,4
-gid://shopify/Product/10273175339323,Smile at Dark,words,words,words:0.33,line art|minimal|minimalistic,29,25,False,69
-gid://shopify/Product/9607212958011,Sneaker,sports,sports,sports:0.18,,26,13,False,15
-gid://shopify/Product/10399311462715,Soft Thorns,nature,nature,nature:0.38,anime|line art|minimal,24,16,False,107
-gid://shopify/Product/9656298144059,Solar Mandala,spiritual,spiritual|celestial,spiritual:0.48;celestial:0.30,mandala,29,10,False,85
-gid://shopify/Product/10157757333819,Son Goku,pop culture,pop culture,pop culture:0.19,abstract|anime|cartoon|japanese,25,16,False,114
-gid://shopify/Product/10191826944315,Soul Mates,dark,dark,dark:0.20,abstract|anime|artistic|cartoon,32,22,False,88
-gid://shopify/Product/10289503338811,Soul Pack,spiritual,spiritual,spiritual:0.15,minimal,26,22,False,53
-gid://shopify/Product/10270809686331,Spider Code,animal,animal,animal:0.31,abstract|anime|line art|minimalistic,21,16,False,27
-gid://shopify/Product/9690584744251,Spider Sense,fantasy,fantasy,fantasy:0.38,cartoon,29,8,False,35
-gid://shopify/Product/8469346648379,Spine Mandala,spiritual,spiritual,spiritual:0.35,,20,9,False,124
-gid://shopify/Product/9002286448955,Spine Rhythms,love,love,love:0.22,,24,10,False,124
-gid://shopify/Product/10170191544635,Spiral of Abundance,spiritual,spiritual,spiritual:0.29,illusion,25,8,False,106
-gid://shopify/Product/9610193568059,Spirit Guide,fantasy,fantasy,fantasy:0.16,anime|tribal,23,14,False,128
-gid://shopify/Product/9181855056187,Spiritual Chakras,love,love,love:0.24,,17,7,False,124
-gid://shopify/Product/10133331018043,Spiritual Symbol (Pack of 4),spiritual,spiritual,spiritual:0.50,minimalistic,37,14,False,5
-gid://shopify/Product/8078025326907,Spring,flower,flower,flower:0.18,anime,25,12,False,124
+gid://shopify/Product/10113401520443,Skull Viper,,,,,13,2,False,127
+gid://shopify/Product/9828109386043,Sleeping Panda,animal,animal,animal:0.39,cartoon,29,10,False,100
+gid://shopify/Product/10330122846523,Small Magic,pop culture,pop culture|spiritual,pop culture:0.34;spiritual:0.30,illusion,21,7,False,4
+gid://shopify/Product/10273175339323,Smile at Dark,words,words,words:0.33,line art|minimal|minimalistic,29,25,False,66
+gid://shopify/Product/9607212958011,Sneaker,sports,sports,sports:0.18,,26,13,False,100
+gid://shopify/Product/10399311462715,Soft Thorns,nature,nature,nature:0.38,anime|line art|minimal,24,16,False,104
+gid://shopify/Product/9656298144059,Solar Mandala,spiritual,spiritual|celestial,spiritual:0.48;celestial:0.30,mandala,29,10,False,82
+gid://shopify/Product/10157757333819,Son Goku,love,love,love:0.13,abstract|anime|cartoon|japanese,25,12,False,24
+gid://shopify/Product/10191826944315,Soul Mates,dark,dark,dark:0.20,abstract|anime|artistic|cartoon,32,22,False,84
+gid://shopify/Product/10289503338811,Soul Pack,spiritual,spiritual,spiritual:0.16,minimal,26,21,False,54
+gid://shopify/Product/10270809686331,Spider Code,animal,animal,animal:0.31,abstract|anime|line art|minimalistic,21,16,False,28
+gid://shopify/Product/9690584744251,Spider Sense,fantasy,fantasy,fantasy:0.38,cartoon,29,8,False,21
+gid://shopify/Product/8469346648379,Spine Mandala,spiritual,spiritual,spiritual:0.35,,20,9,False,127
+gid://shopify/Product/9002286448955,Spine Rhythms,love,love,love:0.22,,24,10,False,127
+gid://shopify/Product/10170191544635,Spiral of Abundance,spiritual,spiritual,spiritual:0.29,illusion,25,8,False,103
+gid://shopify/Product/9610193568059,Spirit Guide,fantasy,fantasy,fantasy:0.16,anime|tribal,23,14,False,126
+gid://shopify/Product/9181855056187,Spiritual Chakras,love,love,love:0.24,,17,7,False,122
+gid://shopify/Product/10133331018043,Spiritual Symbol (Pack of 4),spiritual,spiritual,spiritual:0.52,minimalistic,37,13,False,5
+gid://shopify/Product/8078025326907,Spring,flower,flower,flower:0.18,anime,25,12,False,122
 gid://shopify/Product/9828120691003,Star Trail,celestial,celestial,celestial:0.19,minimalistic,34,20,False,130
-gid://shopify/Product/10273152270651,Star of Dawn,celestial,celestial,celestial:0.32,,15,15,False,79
-gid://shopify/Product/10272845562171,Static Web,dark,dark,dark:0.34,anime,20,19,False,87
-gid://shopify/Product/10273164788027,Stay Steady,love,love,love:0.07,line art|minimalist|minimalistic,48,43,False,34
-gid://shopify/Product/10273174520123,Stay Wild,words,words,words:0.35,minimal|minimalistic|typography,27,23,False,69
-gid://shopify/Product/10270812242235,Steel Flow Armband,fantasy,fantasy,fantasy:0.12,anime|geometric|line art|minimalistic|pattern|tribal,21,18,False,97
-gid://shopify/Product/10400727466299,Steel Venom,animal,animal,animal:0.21,,32,19,False,65
+gid://shopify/Product/10273152270651,Star of Dawn,celestial,celestial,celestial:0.32,,15,15,False,75
+gid://shopify/Product/10272845562171,Static Web,dark,dark,dark:0.34,anime,20,19,False,29
+gid://shopify/Product/10273164788027,Stay Steady,love,love,love:0.07,line art|minimalist|minimalistic,48,43,False,35
+gid://shopify/Product/10273174520123,Stay Wild,words,words,words:0.35,minimal|minimalistic|typography,27,23,False,66
+gid://shopify/Product/10270812242235,Steel Flow Armband,fantasy,fantasy,fantasy:0.12,anime|geometric|line art|minimalistic|pattern|tribal,21,18,False,93
+gid://shopify/Product/10400727466299,Steel Venom,animal,animal,animal:0.21,,32,19,False,63
 gid://shopify/Product/10273158201659,Still Burning,love,love,love:0.18,minimalistic,18,16,False,46
-gid://shopify/Product/10273157546299,Still With You,spiritual,spiritual,spiritual:0.29,minimalistic,14,11,False,112
-gid://shopify/Product/10329995444539,Still. Silent. Supreme.,spiritual,spiritual|animal,spiritual:0.68;animal:0.27,,24,12,False,25
-gid://shopify/Product/10133328298299,Stillness Pack (Pack of 4),,,,,13,3,False,24
-gid://shopify/Product/10113324155195,Sun & Spirit,celestial,celestial,celestial:0.23,,28,16,False,61
-gid://shopify/Product/9357206290747,Sunrise Om,love,love|dark,love:0.40;dark:0.39,,20,5,False,124
-gid://shopify/Product/10069807399227,Sunrisers Hyderabad,pop culture,pop culture,pop culture:0.64,,9,7,False,123
-gid://shopify/Product/10157759725883,Super Saiyan,pop culture,pop culture,pop culture:0.38,abstract|anime,24,12,False,114
-gid://shopify/Product/10251544658235,Supernatural Anti-Possession,nature,nature,nature:0.22,artistic|line art|minimalistic|tribal,23,11,False,27
-gid://shopify/Product/10290974392635,Supreme Rule,words,words,words:0.37,minimal|typography,29,21,False,55
-gid://shopify/Product/9850291716411,Sweet Invitation,love,love,love:0.33,,29,13,False,64
-gid://shopify/Product/9698672378171,Sword of Light,spiritual,spiritual,spiritual:0.26,,26,11,False,83
-gid://shopify/Product/9767520108859,Sword of valor,nature,nature|celestial|dark,nature:0.38;celestial:0.30;dark:0.28,,21,7,False,127
+gid://shopify/Product/10273157546299,Still With You,spiritual,spiritual,spiritual:0.29,minimalistic,14,11,False,110
+gid://shopify/Product/10329995444539,Still. Silent. Supreme.,spiritual,spiritual|animal,spiritual:0.68;animal:0.27,,24,12,False,26
+gid://shopify/Product/10133328298299,Stillness Pack (Pack of 4),,,,,13,1,True,25
+gid://shopify/Product/10113324155195,Sun & Spirit,celestial,celestial,celestial:0.27,,28,13,False,21
+gid://shopify/Product/9357206290747,Sunrise Om,love,love|dark,love:0.40;dark:0.39,,20,5,False,127
+gid://shopify/Product/10069807399227,Sunrisers Hyderabad,pop culture,pop culture,pop culture:0.61,,9,6,False,121
+gid://shopify/Product/10157759725883,Super Saiyan,pop culture,pop culture|fantasy,pop culture:0.31;fantasy:0.28,abstract|anime,24,9,False,129
+gid://shopify/Product/10251544658235,Supernatural Anti-Possession,nature,nature,nature:0.22,artistic|line art|minimalistic|tribal,23,11,False,28
+gid://shopify/Product/10290974392635,Supreme Rule,words,words,words:0.37,minimal|typography,29,21,False,56
+gid://shopify/Product/9850291716411,Sweet Invitation,love,love,love:0.33,,29,13,False,89
+gid://shopify/Product/9698672378171,Sword of Light,spiritual,spiritual,spiritual:0.26,,26,11,False,79
+gid://shopify/Product/9767520108859,Sword of valor,nature,nature|celestial|dark,nature:0.38;celestial:0.30;dark:0.28,,21,7,False,125
 gid://shopify/Product/9629340893499,Symmetry Wings,spiritual,spiritual,spiritual:0.34,geometric|mandala,28,10,False,44
-gid://shopify/Product/10170307150139,Tattoo Roulette Pack,dark,dark,dark:0.14,abstract|anime|artistic|cartoon,59,38,False,108
-gid://shopify/Product/9053305831739,Taylor's Version,pop culture,pop culture,pop culture:0.36,,25,10,False,119
+gid://shopify/Product/10170307150139,Tattoo Roulette Pack,dark,dark,dark:0.14,abstract|anime|artistic|cartoon,59,38,False,105
+gid://shopify/Product/9053305831739,Taylor's Version,pop culture,pop culture,pop culture:0.36,,25,10,False,117
 gid://shopify/Product/10177175716155,Teach Peace,animal,animal,animal:0.16,illusion,27,9,False,14
-gid://shopify/Product/10132037435707,Tender Bloom,nature,nature,nature:0.22,anime|minimalistic,32,22,False,108
+gid://shopify/Product/10132037435707,Tender Bloom,nature,nature,nature:0.22,anime|minimalistic,32,22,False,105
 gid://shopify/Product/10255136129339,Test Product,,,,,0,0,True,131
 gid://shopify/Product/10109018964283,Test digisidekick,,,,,1,0,True,132
-gid://shopify/Product/10170385826107,Test patch,celestial,celestial,celestial:0.19,line art|minimalistic,26,15,False,66
-gid://shopify/Product/10309746426171,Thala's City,pop culture,pop culture,pop culture:1.00,,2,2,True,63
-gid://shopify/Product/8469343666491,The Buddha,spiritual,spiritual,spiritual:0.48,,19,6,False,58
-gid://shopify/Product/10311036207419,The Comeback Kid,pop culture,pop culture,pop culture:1.00,,2,2,True,63
+gid://shopify/Product/10170385826107,Test patch,celestial,celestial,celestial:0.19,line art|minimalistic,26,15,False,64
+gid://shopify/Product/10309746426171,Thala's City,,,,,2,0,True,11
+gid://shopify/Product/8469343666491,The Buddha,spiritual,spiritual,spiritual:0.48,,19,6,False,59
+gid://shopify/Product/10311036207419,The Comeback Kid,,,,,2,0,True,11
 gid://shopify/Product/10169860882747,The Conqueror of Death,words,words,words:0.23,minimalistic|pattern,31,14,False,1
-gid://shopify/Product/10399312970043,The Descent,animal,animal,animal:0.25,,25,15,False,99
-gid://shopify/Product/10288345055547,The Eastern Dragon,animal,animal,animal:0.13,chinese|japanese,26,18,False,99
+gid://shopify/Product/10399312970043,The Descent,animal,animal,animal:0.25,,25,15,False,95
+gid://shopify/Product/10288345055547,The Eastern Dragon,animal,animal,animal:0.13,chinese|japanese,26,18,False,95
 gid://shopify/Product/9590022144315,The End is the beginning,spiritual,spiritual,spiritual:0.63,,26,9,False,43
-gid://shopify/Product/10131074515259,The Explorer Pack,animal,animal,animal:0.22,artistic|line art|minimalistic,24,20,False,78
-gid://shopify/Product/10327973822779,The First Rebel,pop culture,pop culture|spiritual,pop culture:0.68;spiritual:0.32,,18,4,False,3
-gid://shopify/Product/10399311659323,The Flute Knows,spiritual,spiritual,spiritual:0.48,artistic,24,17,False,113
-gid://shopify/Product/10400725303611,The King's Quill,animal,animal,animal:0.25,,28,17,False,121
-gid://shopify/Product/10400575750459,The Patient One,animal,animal,animal:0.20,realistic,24,15,False,121
-gid://shopify/Product/10291001131323,The Preserver,spiritual,spiritual,spiritual:0.45,,28,19,False,29
-gid://shopify/Product/10399311135035,The Release,animal,animal,animal:0.22,line art|minimal,27,16,False,79
+gid://shopify/Product/10131074515259,The Explorer Pack,animal,animal,animal:0.22,artistic|line art|minimalistic,24,20,False,74
+gid://shopify/Product/10327973822779,The First Rebel,pop culture,pop culture|spiritual,pop culture:0.69;spiritual:0.31,,18,4,False,3
+gid://shopify/Product/10399311659323,The Flute Knows,spiritual,spiritual,spiritual:0.48,artistic,24,17,False,111
+gid://shopify/Product/10400725303611,The King's Quill,animal,animal,animal:0.25,,28,17,False,119
+gid://shopify/Product/10400575750459,The Patient One,animal,animal,animal:0.20,realistic,24,15,False,119
+gid://shopify/Product/10291001131323,The Preserver,spiritual,spiritual,spiritual:0.45,,28,19,False,30
+gid://shopify/Product/10399311135035,The Release,animal,animal,animal:0.22,line art|minimal,27,16,False,75
 gid://shopify/Product/8553146122555,The Shivling,spiritual,spiritual,spiritual:0.58,,18,8,False,5
-gid://shopify/Product/10400571031867,The Sign,words,words,words:0.27,minimal,25,17,False,79
-gid://shopify/Product/10327952490811,The Sky Went Dark,love,love|pop culture,love:0.39;pop culture:0.37,,18,6,False,89
-gid://shopify/Product/10399303860539,The Temptress,nature,nature,nature:0.19,anime,27,22,False,99
+gid://shopify/Product/10400571031867,The Sign,words,words,words:0.27,minimal,25,17,False,75
+gid://shopify/Product/10327952490811,The Sky Went Dark,love,love|pop culture,love:0.38;pop culture:0.38,,18,6,False,86
+gid://shopify/Product/10399303860539,The Temptress,nature,nature,nature:0.19,anime,27,22,False,95
 gid://shopify/Product/10193210868027,The Warrior’s Code,spiritual,spiritual,spiritual:0.27,anime|artistic|geometric|tribal,35,24,False,1
-gid://shopify/Product/9039432909115,Think Positive,words,words,words:0.42,,27,11,False,77
-gid://shopify/Product/9588152992059,Third Eye Awakening,spiritual,spiritual,spiritual:0.61,,25,6,False,106
+gid://shopify/Product/9039432909115,Think Positive,words,words,words:0.42,,27,11,False,73
+gid://shopify/Product/9588152992059,Third Eye Awakening,spiritual,spiritual,spiritual:0.61,,25,6,False,103
 gid://shopify/Product/10355111756091,This Is Sparta,fantasy,fantasy,fantasy:0.20,abstract|anime,47,34,False,51
 gid://shopify/Product/10273167475003,This Night Never Ends,love,love,love:0.16,line art|minimal|minimalistic,41,34,False,41
-gid://shopify/Product/10130998690107,This Too Shall Pass,pop culture,pop culture,pop culture:0.23,,20,11,False,59
+gid://shopify/Product/10130998690107,This Too Shall Pass,love,love,love:0.14,,20,8,False,38
 gid://shopify/Product/10191809478971,Threadborn,words,words,words:0.12,abstract|anime|artistic|minimalistic|tribal,39,20,False,47
 gid://shopify/Product/8461032849723,Three Eagles,animal,animal,animal:0.86,,27,6,False,49
-gid://shopify/Product/9607300776251,Time Turner,spiritual,spiritual,spiritual:0.36,illusion,18,6,False,102
-gid://shopify/Product/10290999460155,Time Will Tell,words,words,words:0.37,minimal|typography,25,18,False,55
+gid://shopify/Product/9607300776251,Time Turner,spiritual,spiritual,spiritual:0.36,illusion,18,6,False,98
+gid://shopify/Product/10290999460155,Time Will Tell,words,words,words:0.37,minimal|typography,25,18,False,56
 gid://shopify/Product/9698620834107,Time heals all wounds,words,words,words:0.26,,26,8,False,45
-gid://shopify/Product/9597779607867,Tiny finger pack,celestial,celestial,celestial:0.23,anime|mandala,27,16,False,91
-gid://shopify/Product/10132049953083,Tipsy Muse,love,love,love:0.13,,37,21,False,16
-gid://shopify/Product/10309750489403,Titans of the West,pop culture,pop culture,pop culture:1.00,,2,2,True,63
-gid://shopify/Product/9053310222651,To live for the hope,pop culture,pop culture,pop culture:0.43,,27,8,False,119
+gid://shopify/Product/9597779607867,Tiny finger pack,celestial,celestial,celestial:0.23,anime|mandala,27,16,False,88
+gid://shopify/Product/10132049953083,Tipsy Muse,love,love,love:0.13,,37,21,False,53
+gid://shopify/Product/10309750489403,Titans of the West,,,,,2,0,True,11
+gid://shopify/Product/9053310222651,To live for the hope,pop culture,pop culture,pop culture:0.43,,27,8,False,117
 gid://shopify/Product/10290976424251,Today Tomorrow Forever,words,words,words:0.24,minimal,24,16,False,48
-gid://shopify/Product/10098908397883,Together Forever,love,love,love:0.48,line art|minimalistic,24,15,False,66
+gid://shopify/Product/10098908397883,Together Forever,love,love,love:0.48,line art|minimalistic,24,15,False,64
 gid://shopify/Product/9685692416315,Together We Rise,love,love,love:0.14,,18,7,False,18
-gid://shopify/Product/8469344387387,Together fish,animal,animal,animal:0.46,,26,9,False,21
+gid://shopify/Product/8469344387387,Together fish,animal,animal,animal:0.46,,26,9,False,22
 gid://shopify/Product/10272848216379,Toxic Kiss,love,love,love:0.21,,20,18,False,60
-gid://shopify/Product/9107748913467,Tribal Armband,love,love,love:0.17,tribal,23,8,False,31
-gid://shopify/Product/10291375735099,Tribal Edge Pack,words,words,words:0.08,symmetry|tribal,22,21,False,37
-gid://shopify/Product/10131060162875,Tribal Temptation,love,love,love:0.24,tribal,18,13,False,61
-gid://shopify/Product/10290346099003,Trikaal,spiritual,spiritual,spiritual:0.70,,25,18,False,29
-gid://shopify/Product/9610197926203,Trimurti Talisman,spiritual,spiritual,spiritual:0.62,,24,8,False,120
-gid://shopify/Product/9629364158779,Triple Blessing,celestial,celestial,celestial:0.27,geometric|tribal,22,13,False,91
-gid://shopify/Product/10249772990779,Triple Spiral,nature,nature,nature:0.14,abstract|geometric|minimalistic|pattern,20,7,False,126
-gid://shopify/Product/8461033242939,Trishul,spiritual,spiritual,spiritual:0.36,,25,4,False,120
-gid://shopify/Product/10291377635643,Trishul Authority Pack,spiritual,spiritual,spiritual:0.41,,24,21,False,29
+gid://shopify/Product/9107748913467,Tribal Armband,love,love,love:0.17,tribal,23,8,False,32
+gid://shopify/Product/10291375735099,Tribal Edge Pack,words,words,words:0.09,symmetry|tribal,22,17,False,37
+gid://shopify/Product/10131060162875,Tribal Temptation,love,love,love:0.30,tribal,18,10,False,80
+gid://shopify/Product/10290346099003,Trikaal,spiritual,spiritual,spiritual:0.70,,25,18,False,30
+gid://shopify/Product/9610197926203,Trimurti Talisman,spiritual,spiritual,spiritual:0.62,,24,8,False,118
+gid://shopify/Product/9629364158779,Triple Blessing,celestial,celestial,celestial:0.27,geometric|tribal,22,13,False,88
+gid://shopify/Product/10249772990779,Triple Spiral,nature,nature,nature:0.14,abstract|geometric|minimalistic|pattern,20,7,False,124
+gid://shopify/Product/8461033242939,Trishul,spiritual,spiritual,spiritual:0.36,,25,4,False,118
+gid://shopify/Product/10291377635643,Trishul Authority Pack,spiritual,spiritual,spiritual:0.44,,24,19,False,30
 gid://shopify/Product/10170284835131,Trishul Faith,spiritual,spiritual,spiritual:0.38,minimalistic,39,18,False,1
-gid://shopify/Product/10098932318523,Trishul Om Shiva,spiritual,spiritual,spiritual:0.50,anime|artistic|line art,27,19,False,86
+gid://shopify/Product/10098932318523,Trishul Om Shiva,spiritual,spiritual,spiritual:0.50,anime|artistic|line art,27,19,False,83
 gid://shopify/Product/9690583957819,Trishula Power,spiritual,spiritual|dark,spiritual:0.63;dark:0.26,,24,9,False,5
-gid://shopify/Product/10270819778875,True North,animal,animal,animal:0.38,artistic|line art|minimalistic,18,12,False,78
+gid://shopify/Product/10270819778875,True North,animal,animal,animal:0.38,artistic|line art|minimalistic,18,12,False,74
 gid://shopify/Product/10400576864571,Trust No One,words,words,words:0.56,typography,22,15,False,7
-gid://shopify/Product/9629365797179,Trust The Process,love,love,love:0.18,,25,8,False,98
-gid://shopify/Product/9590026862907,Twin Paradox,,,,minimalistic|pattern,26,4,False,128
-gid://shopify/Product/10157761003835,Twin Tigers,nature,nature,nature:0.21,abstract|tribal,24,13,False,127
-gid://shopify/Product/10327968252219,Two Blessings,pop culture,pop culture,pop culture:0.52,,16,3,False,3
-gid://shopify/Product/10177197932859,Unapologetically Bold,words,words,words:0.25,,28,13,False,77
-gid://shopify/Product/9685675409723,Unbreakable Ties,,,,line art,7,4,False,129
-gid://shopify/Product/10169878511931,Unbroken,words,words,words:0.32,minimalistic,26,15,False,77
-gid://shopify/Product/10401138999611,Unconditional Love Pack,,,,,5,2,False,11
+gid://shopify/Product/9629365797179,Trust The Process,love,love,love:0.18,,25,8,False,94
+gid://shopify/Product/9590026862907,Twin Paradox,,,,minimalistic|pattern,26,4,False,126
+gid://shopify/Product/10157761003835,Twin Tigers,nature,nature,nature:0.23,abstract|tribal,24,12,False,125
+gid://shopify/Product/10327968252219,Two Blessings,pop culture,pop culture,pop culture:1.00,,16,2,False,3
+gid://shopify/Product/10177197932859,Unapologetically Bold,words,words,words:0.25,,28,13,False,73
+gid://shopify/Product/9685675409723,Unbreakable Ties,,,,line art,7,4,False,128
+gid://shopify/Product/10169878511931,Unbroken,words,words,words:0.35,minimalistic,26,14,False,73
+gid://shopify/Product/10401138999611,Unconditional Love Pack,,,,,5,0,True,11
 gid://shopify/Product/10400580075835,Undaunted,fantasy,fantasy,fantasy:0.27,anime,23,15,False,51
 gid://shopify/Product/10290974851387,Under Construction,words,words,words:0.35,minimal|typography,23,17,False,0
-gid://shopify/Product/10130981060923,Unfinished,fantasy,fantasy,fantasy:0.11,anime|minimalistic,32,19,False,59
-gid://shopify/Product/10113319993659,Unicorn Bloom,love,love,love:0.17,,21,11,False,124
-gid://shopify/Product/10400564773179,Unknown,dark,dark,dark:0.29,minimal,23,15,False,28
-gid://shopify/Product/10288352330043,Unstoppable (King Kohli Inspired),pop culture,pop culture,pop culture:0.11,,24,18,False,99
+gid://shopify/Product/10130981060923,Unfinished,fantasy,fantasy,fantasy:0.11,anime|minimalistic,32,19,False,38
+gid://shopify/Product/10113319993659,Unicorn Bloom,love,love,love:0.20,,21,10,False,127
+gid://shopify/Product/10400564773179,Unknown,dark,dark,dark:0.29,minimal,23,15,False,61
+gid://shopify/Product/10288352330043,Unstoppable (King Kohli Inspired),animal,animal,animal:0.11,,24,17,False,95
 gid://shopify/Product/10260213858619,Untitled 6Jan_17:26,,,,,0,0,True,133
-gid://shopify/Product/10152477163835,Vakratunda,spiritual,spiritual,spiritual:1.00,,10,3,False,81
+gid://shopify/Product/10152477163835,Vakratunda,spiritual,spiritual,spiritual:1.00,,10,3,False,77
 gid://shopify/Product/10249755427131,Veni Vidi Vici,words,words,words:0.18,abstract|minimalistic,23,11,False,45
-gid://shopify/Product/10290973999419,Venom & Wings,animal,animal,animal:0.17,,25,20,False,94
-gid://shopify/Product/10355063095611,Venom Butterfly,animal,animal,animal:0.33,minimal,35,22,False,53
-gid://shopify/Product/10401133756731,Venom Instinct Pack,,,,,5,2,False,11
-gid://shopify/Product/10157232587067,Venomheart,animal,animal,animal:0.45,,23,6,False,98
+gid://shopify/Product/10290973999419,Venom & Wings,animal,animal,animal:0.17,,25,20,False,90
+gid://shopify/Product/10355063095611,Venom Butterfly,animal,animal,animal:0.33,minimal,35,22,False,54
+gid://shopify/Product/10401133756731,Venom Instinct Pack,,,,,5,0,True,11
+gid://shopify/Product/10157232587067,Venomheart,animal,animal,animal:0.45,,23,6,False,94
 gid://shopify/Product/10157223608635,Venomshade,nature,nature,nature:0.29,abstract,25,10,False,47
-gid://shopify/Product/9774871445819,Vighnaharta,spiritual,spiritual,spiritual:0.89,,23,8,False,72
+gid://shopify/Product/9774871445819,Vighnaharta,spiritual,spiritual,spiritual:0.89,,23,8,False,68
 gid://shopify/Product/8461033931067,Viking,celestial,celestial,celestial:0.26,,34,8,False,15
-gid://shopify/Product/8469344682299,Vikings Sign,spiritual,spiritual,spiritual:0.28,geometric,28,7,False,54
-gid://shopify/Product/10191853846843,Viper Bloom,animal,animal,animal:0.28,,30,13,False,62
-gid://shopify/Product/10068934361403,Virat Kohli,pop culture,pop culture,pop culture:1.00,,7,5,False,123
-gid://shopify/Product/9767444218171,Virgo’s Charm,celestial,celestial,celestial:0.34,,24,12,False,21
-gid://shopify/Product/10113325957435,Wanderline,pop culture,pop culture,pop culture:0.21,,27,13,False,61
+gid://shopify/Product/8469344682299,Vikings Sign,spiritual,spiritual,spiritual:0.28,geometric,28,7,False,55
+gid://shopify/Product/10191853846843,Viper Bloom,animal,animal,animal:0.28,,30,13,False,16
+gid://shopify/Product/10068934361403,Virat Kohli,pop culture,pop culture,pop culture:1.00,,7,4,False,121
+gid://shopify/Product/9767444218171,Virgo’s Charm,celestial,celestial,celestial:0.34,,24,12,False,22
+gid://shopify/Product/10113325957435,Wanderline,celestial,celestial,celestial:0.23,,27,10,False,15
 gid://shopify/Product/9828113940795,Wanderlust,spiritual,spiritual,spiritual:0.26,,24,10,False,6
 gid://shopify/Product/9699374793019,Wanna Ride,love,love,love:0.12,,29,8,False,16
 gid://shopify/Product/10249750053179,Wanted,,,,abstract|minimalistic,23,8,False,38
-gid://shopify/Product/8078028144955,Warrior,fantasy,fantasy,fantasy:0.35,anime,19,7,False,100
-gid://shopify/Product/10327964811579,Warrior Ascend Pack,,,,,6,3,False,24
-gid://shopify/Product/8469344059707,Warrior Mask,fantasy,fantasy|celestial,fantasy:0.32;celestial:0.27,anime,29,8,False,128
-gid://shopify/Product/10399304515899,Watcher,spiritual,spiritual,spiritual:0.35,line art|minimal,21,14,False,87
-gid://shopify/Product/9690576060731,Wave of Emotions,love,love,love:0.21,,27,13,False,80
-gid://shopify/Product/9850290274619,Waves and Peaks,celestial,celestial|nature,celestial:0.29;nature:0.29,,25,11,False,78
-gid://shopify/Product/10291381502267,Way of Honor Pack,fantasy,fantasy,fantasy:0.20,japanese,24,23,False,51
-gid://shopify/Product/10174677385531,Wayfinder,,,,,19,2,False,84
-gid://shopify/Product/10273159610683,Weightless,spiritual,spiritual,spiritual:0.17,artistic|line art|minimal|minimalistic,41,32,False,79
-gid://shopify/Product/10304889717051,Weird & Wonderful Pack,words,words,words:0.14,line art|minimal,23,17,False,0
-gid://shopify/Product/10399313920315,Where Love Began,spiritual,spiritual,spiritual:0.39,artistic,24,16,False,113
+gid://shopify/Product/8078028144955,Warrior,fantasy,fantasy,fantasy:0.35,anime,19,7,False,96
+gid://shopify/Product/10327964811579,Warrior Ascend Pack,,,,,6,1,True,25
+gid://shopify/Product/8469344059707,Warrior Mask,fantasy,fantasy|celestial,fantasy:0.32;celestial:0.27,anime,29,8,False,126
+gid://shopify/Product/10399304515899,Watcher,spiritual,spiritual,spiritual:0.35,line art|minimal,21,14,False,85
+gid://shopify/Product/9690576060731,Wave of Emotions,love,love,love:0.21,,27,13,False,76
+gid://shopify/Product/9850290274619,Waves and Peaks,celestial,celestial|nature,celestial:0.29;nature:0.29,,25,11,False,74
+gid://shopify/Product/10291381502267,Way of Honor Pack,fantasy,fantasy,fantasy:0.21,japanese,24,21,False,51
+gid://shopify/Product/10174677385531,Wayfinder,,,,,19,2,False,81
+gid://shopify/Product/10273159610683,Weightless,spiritual,spiritual,spiritual:0.17,artistic|line art|minimal|minimalistic,41,32,False,75
+gid://shopify/Product/10304889717051,Weird & Wonderful Pack,words,words,words:0.14,line art|minimal,23,16,False,0
+gid://shopify/Product/10399313920315,Where Love Began,spiritual,spiritual,spiritual:0.39,artistic,24,16,False,111
 gid://shopify/Product/9610181869883,Whisker Wilds,animal,animal,animal:0.29,anime,27,12,False,19
 gid://shopify/Product/10157217775931,Whispering Wings,animal,animal,animal:0.32,,30,12,False,44
-gid://shopify/Product/9590021652795,Who dares wins,pop culture,pop culture,pop culture:0.23,,28,9,False,83
-gid://shopify/Product/10400723140923,Wicked Muse,dark,dark,dark:0.31,abstract|anime|minimal|typography,25,20,False,87
-gid://shopify/Product/10400578076987,Wide Open,animal,animal,animal:0.28,minimal,24,17,False,79
-gid://shopify/Product/10289038459195,Wilderness Within,nature,nature,nature:0.19,,26,19,False,78
-gid://shopify/Product/9767473873211,Winged Gemini,celestial,celestial,celestial:0.27,,26,14,False,21
+gid://shopify/Product/9590021652795,Who dares wins,pop culture,pop culture,pop culture:0.23,,28,9,False,79
+gid://shopify/Product/10400723140923,Wicked Muse,dark,dark,dark:0.31,abstract|anime|minimal|typography,25,20,False,29
+gid://shopify/Product/10400578076987,Wide Open,animal,animal,animal:0.28,minimal,24,17,False,75
+gid://shopify/Product/10289038459195,Wilderness Within,nature,nature,nature:0.19,,26,19,False,74
+gid://shopify/Product/9767473873211,Winged Gemini,celestial,celestial,celestial:0.27,,26,14,False,22
 gid://shopify/Product/9803586404667,Wings of Change,animal,animal,animal:0.28,minimalistic,26,13,False,44
-gid://shopify/Product/9803582112059,Wings of charges,nature,nature,nature:0.30,anime|line art,30,13,False,107
-gid://shopify/Product/10270592106811,Woof Pack,animal,animal,animal:0.56,artistic|line art|minimalistic,22,17,False,65
-gid://shopify/Product/10325820834107,Worn By The Blessed,spiritual,spiritual|animal,spiritual:0.63;animal:0.26,,20,12,False,25
-gid://shopify/Product/10270576476475,XO PACK,love,love,love:0.34,line art|minimalistic,19,16,False,66
+gid://shopify/Product/9803582112059,Wings of charges,nature,nature,nature:0.30,anime|line art,30,13,False,104
+gid://shopify/Product/10270592106811,Woof Pack,animal,animal,animal:0.60,artistic|line art|minimalistic,22,15,False,63
+gid://shopify/Product/10325820834107,Worn By The Blessed,spiritual,spiritual|animal,spiritual:0.63;animal:0.26,,20,12,False,26
+gid://shopify/Product/10270576476475,XO PACK,love,love,love:0.37,line art|minimalistic,19,14,False,64
 gid://shopify/Product/10249766502715,XO Tattoo,love,love,love:0.16,minimalistic,24,10,False,14
-gid://shopify/Product/10249756246331,XXX Tattoo,animal,animal,animal:0.29,,22,7,False,98
-gid://shopify/Product/10191825895739,Yin & Koi,celestial,celestial,celestial:0.17,geometric|minimalistic|pattern,40,20,False,21
+gid://shopify/Product/10249756246331,XXX Tattoo,animal,animal,animal:0.29,,22,7,False,94
+gid://shopify/Product/10191825895739,Yin & Koi,celestial,celestial,celestial:0.17,geometric|minimalistic|pattern,40,20,False,22
 gid://shopify/Product/8469344616763,Yin Yang,love,love,love:0.18,,26,9,False,40
 gid://shopify/Product/9718161113403,Yin Yang Tree,spiritual,spiritual,spiritual:0.31,,21,7,False,130
-gid://shopify/Product/10311041876283,York You Later,pop culture,pop culture,pop culture:1.00,,2,2,True,63
+gid://shopify/Product/10311041876283,York You Later,,,,,2,0,True,11
 gid://shopify/Product/10289034592571,You Decide,fantasy,fantasy,fantasy:0.10,minimal,21,17,False,7
 gid://shopify/Product/8469345698107,You are my everything,spiritual,spiritual,spiritual:0.69,,27,8,False,43
-gid://shopify/Product/9858700771643,You're not alone,words,words,words:0.25,,26,8,False,77
-gid://shopify/Product/9698673295675,Your History,celestial,celestial,celestial:0.45,line art,28,9,False,76
-gid://shopify/Product/10113396703547,Youth Ink Kit,celestial,celestial,celestial:0.20,minimalistic,29,12,False,61
-gid://shopify/Product/10098949357883,Zen Samurai,fantasy,fantasy,fantasy:0.25,anime|artistic|japanese|line art,24,17,False,82
-gid://shopify/Product/10157297991995,Zero O’Clock,spiritual,spiritual,spiritual:0.20,,31,13,False,10
-gid://shopify/Product/8461034914107,lion,animal,animal,animal:0.56,,26,6,False,121
-gid://shopify/Product/9774870659387,sri ganeshaya namaha,spiritual,spiritual,spiritual:0.65,,17,12,False,72
+gid://shopify/Product/9858700771643,You're not alone,words,words,words:0.25,,26,8,False,73
+gid://shopify/Product/9698673295675,Your History,celestial,celestial,celestial:0.45,line art,28,9,False,72
+gid://shopify/Product/10113396703547,Youth Ink Kit,celestial,celestial,celestial:0.22,minimalistic,29,11,False,21
+gid://shopify/Product/10098949357883,Zen Samurai,fantasy,fantasy,fantasy:0.25,anime|artistic|japanese|line art,24,17,False,78
+gid://shopify/Product/10157297991995,Zero O’Clock,spiritual,spiritual,spiritual:0.20,,31,13,False,53
+gid://shopify/Product/8461034914107,lion,animal,animal,animal:0.56,,26,6,False,119
+gid://shopify/Product/9774870659387,sri ganeshaya namaha,spiritual,spiritual,spiritual:0.65,,17,12,False,68
