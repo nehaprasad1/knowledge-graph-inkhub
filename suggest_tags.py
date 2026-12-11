@@ -1,0 +1,366 @@
+"""Suggest tags and collections for every product.
+
+Reads product descriptions (column "description" in data/allProductDescription.csv),
+existing tags/collections (data/products_clean.csv) and kb/knowledge_base.csv
+(only status approved/new). Does not modify any product data.
+
+Methods:
+  1. KB match on cleaned title + description (exact 1.0 / fuzzy 0.8 / parent 0.5).
+  2. Neighbour vote via TF-IDF (1-2 grams, english stop words) + cosine,
+     10 most similar products, tags/collections held by >= 40% of neighbours.
+  3. Combine: final = max + 0.2 if both methods agree (capped at 1.0).
+
+Only pandas, numpy and scikit-learn (plus the Python standard library).
+"""
+
+import re
+from difflib import SequenceMatcher
+
+import numpy as np
+import pandas as pd
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import cosine_similarity
+
+DESC_CSV = "data/allProductDescription.csv"
+CLEAN_CSV = "data/products_clean.csv"
+KB_CSV = "kb/knowledge_base.csv"
+OUT_CSV = "out/suggested_tags.csv"
+
+N_NEIGHBOURS = 10
+MIN_SHARE = 0.4
+FUZZY_CUTOFF = 0.85
+TOP_N = 8
+
+# Collections that are promo/offer buckets, never suggested.
+PROMO_PATTERNS = [
+    r"\bbogo\b",
+    r"\bon sale\b",
+    r"\bsale\b",
+    r"\bnew\b",
+    r"trending",
+    r"top.?selling",
+    r"best.?sell",
+    r"products?\s+(above|below)",
+    r"\boffer\b",
+    r"\bbuy\b",
+    r"\bget\b",
+    r"\bfree\b",
+    r"b1g1",
+    r"black friday",
+    r"\bpacks?\b",
+    r"\bpack\b",
+    r"bundle",
+    r"pre.?order",
+    r"\brecent",
+    r"this week",
+    r"christmas",
+    r"halloween",
+    r"\bipl\b",
+    r"influencer",
+    r"high ink vibes",
+    r"\bcustom\b",
+]
+PROMO_RE = re.compile("|".join(f"(?:{p})" for p in PROMO_PATTERNS), re.IGNORECASE)
+
+WORD_RE = re.compile(r"[a-z0-9\u0900-\u097f]+")
+WS_RE = re.compile(r"\s+")
+
+
+def clean_text(s):
+    """Lowercase and strip HTML, matching the spec."""
+    if s is None or (isinstance(s, float) and np.isnan(s)):
+        return ""
+    s = str(s)
+    s = re.sub(r"<[^>]+>", " ", s)  # strip HTML
+    s = s.lower()
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def split_aliases(cell):
+    if cell is None or (isinstance(cell, float) and np.isnan(cell)):
+        return []
+    parts = re.split(r"[|;,]", str(cell))
+    return [p.strip().lower() for p in parts if p.strip()]
+
+
+def split_list(cell):
+    """Split existing tags / collections on '|'."""
+    if cell is None or (isinstance(cell, float) and np.isnan(cell)):
+        return []
+    return [p.strip() for p in str(cell).split("|") if p.strip()]
+
+
+def norm(s):
+    return str(s).strip().lower()
+
+
+def is_promo_collection(name):
+    return bool(PROMO_RE.search(str(name)))
+
+
+def load_kb(path):
+    kb = pd.read_csv(path)
+    kb["status"] = kb["status"].astype(str).str.strip().str.lower()
+    kb = kb[kb["status"].isin(["approved", "new"])].copy()
+    entries = []
+    for _, row in kb.iterrows():
+        term = str(row["term"]).strip()
+        if not term or term.lower() == "nan":
+            continue
+        aliases = [term.lower()]
+        for col in ("synonyms", "hindi", "variants"):
+            aliases.extend(split_aliases(row.get(col, np.nan)))
+        # de-dup, drop empties
+        seen, uniq = set(), []
+        for a in aliases:
+            if a and a not in seen:
+                seen.add(a)
+                uniq.append(a)
+        parent = row.get("parent", np.nan)
+        parent = "" if (parent is None or (isinstance(parent, float) and np.isnan(parent))) else str(parent).strip()
+        entries.append({"term": term, "term_norm": norm(term),
+                        "aliases": uniq, "parent": parent,
+                        "parent_norm": norm(parent) if parent else ""})
+    return entries
+
+
+def kb_match(cleaned, words_set, buckets, entries):
+    """Return {term_norm: (score, evidence_alias)} for one product."""
+    out = {}
+
+    def record(term_norm, score, evidence):
+        if term_norm in out and out[term_norm][0] >= score:
+            return
+        out[term_norm] = (score, evidence)
+
+    for e in entries:
+        term_norm = e["term_norm"]
+        hit_exact, hit_fuzzy, fuzzy_ev = False, False, ""
+        for alias in e["aliases"]:
+            if not alias:
+                continue
+            # whole word/phrase exact match
+            if re.search(r"(?<!\w)" + re.escape(alias) + r"(?!\w)", cleaned):
+                hit_exact = True
+                record(term_norm, 1.0, alias)
+                break
+        if hit_exact:
+            continue
+        for alias in e["aliases"]:
+            if not alias or " " in alias.strip():
+                continue  # phrases: exact only
+            a = alias.strip()
+            if len(a) <= 4:
+                continue  # fuzzy only for words longer than 4 letters
+            cands = buckets.get(a[0], ())
+            for w in cands:
+                if abs(len(w) - len(a)) > 2:
+                    continue
+                if SequenceMatcher(None, a, w).ratio() >= FUZZY_CUTOFF:
+                    hit_fuzzy = True
+                    fuzzy_ev = a
+                    break
+            if hit_fuzzy:
+                break
+        if hit_fuzzy and term_norm not in out:
+            record(term_norm, 0.8, fuzzy_ev)
+    return out
+
+
+def main():
+    desc = pd.read_csv(DESC_CSV)
+    # actual description column in this CSV is "description"
+    desc_col = "description" if "description" in desc.columns else None
+    if desc_col is None:
+        for c in ("description_text", "descriptionHtml", "description_html"):
+            if c in desc.columns:
+                desc_col = c
+                break
+    if desc_col is None:
+        raise KeyError(f"No description column found in {DESC_CSV}: {list(desc.columns)}")
+
+    clean = pd.read_csv(CLEAN_CSV)
+    kb_entries = load_kb(KB_CSV)
+    kb_terms = {e["term_norm"]: e["term"] for e in kb_entries}
+
+    # join existing tags/collections onto every described product (left on handle)
+    tag_map, coll_map = {}, {}
+    for _, r in clean.iterrows():
+        tag_map[norm(r.get("handle", ""))] = r.get("tags", "")
+        coll_map[norm(r.get("handle", ""))] = r.get("collections", "")
+    prod = desc.copy()
+    prod["existing_tags_raw"] = prod["handle"].map(
+        lambda h: tag_map.get(norm(h), ""))
+    prod["existing_colls_raw"] = prod["handle"].map(
+        lambda h: coll_map.get(norm(h), ""))
+    # fall back to NaN -> ""
+    prod["existing_tags_raw"] = prod["existing_tags_raw"].fillna("")
+    prod["existing_colls_raw"] = prod["existing_colls_raw"].fillna("")
+
+    prod["cleaned"] = (prod["title"].fillna("").astype(str) + " "
+                       + prod[desc_col].fillna("").astype(str)).map(clean_text)
+    # full set of collections that already exist (original casing kept)
+    coll_display = {}
+    for v in clean["collections"].fillna(""):
+        for c in split_list(v):
+            key = norm(c)
+            if key and key not in coll_display:
+                coll_display[key] = c
+    coll_norm_set = set(coll_display)
+    good_coll_set = {c for c in coll_norm_set if not is_promo_collection(coll_display[c])}
+
+    # ---- method 1: KB match ----
+    kb_hits, kb_evidences, kb_coll_hits = [], [], []
+    for txt in prod["cleaned"]:
+        words = WORD_RE.findall(txt)
+        wset = set(words)
+        buckets = {}
+        for w in wset:
+            if len(w) > 4:
+                buckets.setdefault(w[0], []).append(w)
+        hits = kb_match(txt, wset, buckets, kb_entries)
+        # add parent themes at 0.5
+        extra = {}
+        for e in kb_entries:
+            if e["term_norm"] in hits and e["parent_norm"]:
+                p = e["parent_norm"]
+                if p in kb_terms and p not in hits and p not in extra:
+                    extra[p] = (0.5, e["parent"].lower())
+        hits = dict(hits)
+        hits.update(extra)
+        kb_hits.append(hits)
+        kb_evidences.append(hits)
+        # KB terms that are also real (non-promo) collection names -> KB collection votes
+        ch = {t: s for t, (s, _) in hits.items()
+              if t in good_coll_set}
+        kb_coll_hits.append(ch)
+
+    # ---- method 2: neighbour vote (TF-IDF 1-2 grams, english stops) ----
+    vec = TfidfVectorizer(ngram_range=(1, 2), stop_words="english")
+    X = vec.fit_transform(prod["cleaned"])
+    sim = cosine_similarity(X)
+    np.fill_diagonal(sim, -1.0)
+    order = np.argsort(-sim, axis=1)[:, :N_NEIGHBOURS]
+
+    tags_list = [split_list(t) for t in prod["existing_tags_raw"]]
+    tags_norm = [[norm(t) for t in tl] for tl in tags_list]
+    colls_list = [split_list(c) for c in prod["existing_colls_raw"]]
+    colls_norm = [[norm(c) for c in cl] for cl in colls_list]
+    # display form for neighbour tags: most common raw form corpus-wide
+    tag_display = {}
+    for tl in tags_list:
+        for t in tl:
+            if norm(t) not in tag_display:
+                tag_display[norm(t)] = t
+
+    nb_tag_scores, nb_coll_scores = [], []
+    for i in range(len(prod)):
+        idx = order[i]
+        have_tags = set(tags_norm[i])
+        have_colls = set(colls_norm[i])
+        t_counts, c_counts = {}, {}
+        for j in idx:
+            for t in set(tags_norm[j]):
+                # only approved/new KB terms may be suggested as tags
+                if t and t in kb_terms and t not in have_tags:
+                    t_counts[t] = t_counts.get(t, 0) + 1
+            for c in set(colls_norm[j]):
+                if c and c in good_coll_set and c not in have_colls:
+                    c_counts[c] = c_counts.get(c, 0) + 1
+        t_scores = {t: n / N_NEIGHBOURS for t, n in t_counts.items()
+                    if n / N_NEIGHBOURS >= MIN_SHARE}
+        c_scores = {c: n / N_NEIGHBOURS for c, n in c_counts.items()
+                    if n / N_NEIGHBOURS >= MIN_SHARE}
+        nb_tag_scores.append(t_scores)
+        nb_coll_scores.append(c_scores)
+
+    # ---- combine ----
+    rows = []
+    for i, r in prod.iterrows():
+        have_tags = set(tags_norm[i])
+        have_colls = set(colls_norm[i])
+        kb = {t: s for t, (s, _) in kb_hits[i].items()
+              if t in kb_terms and t not in have_tags}
+        nb_t = nb_tag_scores[i]
+        final_tags = {}
+        for t in set(kb) | set(nb_t):
+            s = max(kb.get(t, 0), nb_t.get(t, 0))
+            if t in kb and t in nb_t:
+                s = min(1.0, s + 0.2)
+            final_tags[t] = s
+        kb_c = {c: s for c, s in kb_coll_hits[i].items() if c not in have_colls}
+        nb_c = nb_coll_scores[i]
+        final_colls = {}
+        for c in set(kb_c) | set(nb_c):
+            s = max(kb_c.get(c, 0), nb_c.get(c, 0))
+            if c in kb_c and c in nb_c:
+                s = min(1.0, s + 0.2)
+            final_colls[c] = s
+
+        top_tags = sorted(final_tags.items(), key=lambda kv: (-kv[1], kv[0]))[:TOP_N]
+        top_colls = sorted(final_colls.items(), key=lambda kv: (-kv[1], kv[0]))[:TOP_N]
+        sug_tags = " | ".join(f"{kb_terms.get(t, t)} ({s:.2f})" for t, s in top_tags)
+        sug_colls = " | ".join(f"{coll_display.get(c, c)} ({s:.2f})" for c, s in top_colls)
+
+        best = 0.0
+        if top_tags:
+            best = max(best, top_tags[0][1])
+        if top_colls:
+            best = max(best, top_colls[0][1])
+        confidence = "high" if best >= 0.9 else ("medium" if best >= 0.6 else "low")
+
+        evid = [ev for _, (s, ev) in sorted(kb_hits[i].items()) if s >= 0.8][:3]
+        parts = []
+        if evid:
+            parts.append("description: " + ", ".join(f"'{e}'" for e in evid))
+        agree = 0
+        if top_tags:
+            t0 = top_tags[0][0]
+            agree = max(agree, int(round(nb_t.get(t0, 0) * N_NEIGHBOURS)))
+        if top_colls:
+            c0 = top_colls[0][0]
+            agree = max(agree, int(round(nb_c.get(c0, 0) * N_NEIGHBOURS)))
+        if agree:
+            parts.append(f"{agree}/{N_NEIGHBOURS} similar products")
+        reason = "; ".join(parts) if parts else "no KB match or neighbour consensus"
+
+        rows.append({
+            "handle": r["handle"],
+            "title": r["title"],
+            "current_tags": r["existing_tags_raw"] if str(r["existing_tags_raw"]) != "nan" else "",
+            "suggested_tags": sug_tags,
+            "suggested_collections": sug_colls,
+            "confidence": confidence,
+            "_best": round(float(best), 2),
+            "reason": reason,
+        })
+
+    out = pd.DataFrame(rows, columns=["handle", "title", "current_tags",
+                                      "suggested_tags", "suggested_collections",
+                                      "confidence", "reason"])
+    out.to_csv(OUT_CSV, index=False)
+
+    # ---- report ----
+    best_scores = pd.Series([rr["_best"] for rr in rows])
+    n_high = int(sum(1 for rr in rows if rr["confidence"] == "high"))
+    print(f"products processed: {len(rows)}")
+    print(f"products with at least one high-confidence suggestion: {n_high}")
+    no_tag = [rr for rr in rows if not str(rr["current_tags"]).strip()]
+    print(f"products with no design tags: {len(no_tag)}")
+    for rr in no_tag:
+        print(f"  - {rr['handle']} | {rr['title']}")
+        print(f"    tags: {rr['suggested_tags'] or '(none)'}")
+        print(f"    collections: {rr['suggested_collections'] or '(none)'} "
+              f"[{rr['confidence']}] {rr['reason']}")
+    print("5 sample rows:")
+    sample = out[out["suggested_tags"].ne("") | out["suggested_collections"].ne("")].head(5)
+    for _, s in sample.iterrows():
+        print(f"  - {s['handle']} | {s['title']} [{s['confidence']}]")
+        print(f"    tags: {s['suggested_tags'] or '(none)'}")
+        print(f"    collections: {s['suggested_collections'] or '(none)'}")
+        print(f"    reason: {s['reason']}")
+
+
+if __name__ == "__main__":
+    main()
