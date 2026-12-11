@@ -1,0 +1,183 @@
+{
+  "diagram_type": "workflow",
+  "edges": [
+    {
+      "from": "export",
+      "label": "clean",
+      "to": "clean",
+      "variant": "emphasis"
+    },
+    {
+      "from": "clean",
+      "label": "vectors",
+      "to": "engine",
+      "variant": "emphasis"
+    },
+    {
+      "from": "kb",
+      "label": "terms",
+      "to": "engine",
+      "variant": "default"
+    },
+    {
+      "from": "engine",
+      "label": "recs",
+      "to": "outputs",
+      "variant": "emphasis"
+    },
+    {
+      "from": "outputs",
+      "label": "flatten",
+      "to": "flatcsv",
+      "variant": "emphasis"
+    },
+    {
+      "from": "flatcsv",
+      "label": "query",
+      "to": "search",
+      "variant": "emphasis"
+    },
+    {
+      "from": "clean",
+      "label": "7 groups",
+      "to": "dupes",
+      "variant": "dashed"
+    }
+  ],
+  "lanes": [
+    {
+      "id": "sources",
+      "label": "Sources"
+    },
+    {
+      "id": "build",
+      "label": "Build Scripts"
+    },
+    {
+      "id": "outputs",
+      "label": "Engine Outputs"
+    },
+    {
+      "id": "serve",
+      "label": "Search + Serve"
+    }
+  ],
+  "mainPath": [
+    "export",
+    "clean",
+    "engine",
+    "outputs",
+    "flatcsv",
+    "search"
+  ],
+  "meta": {
+    "quality_profile": "showcase",
+    "title": "Tattoo Recommendation Workflow"
+  },
+  "nodes": [
+    {
+      "col": 0,
+      "id": "export",
+      "label": "Shopify Export",
+      "lane": "sources",
+      "sublabel": "862 rows",
+      "type": "database",
+      "width": 132
+    },
+    {
+      "col": 1,
+      "id": "kb",
+      "label": "Knowledge Base",
+      "lane": "sources",
+      "sublabel": "898 terms",
+      "type": "database",
+      "width": 132
+    },
+    {
+      "col": 1,
+      "id": "clean",
+      "label": "clean.py",
+      "lane": "build",
+      "sublabel": "824 products",
+      "type": "backend",
+      "width": 132
+    },
+    {
+      "col": 2,
+      "id": "engine",
+      "label": "Engine",
+      "lane": "build",
+      "sublabel": "TF-IDF cosine",
+      "type": "backend",
+      "width": 132
+    },
+    {
+      "col": 3,
+      "id": "outputs",
+      "label": "Similar Index",
+      "lane": "outputs",
+      "sublabel": "7440 + 9 bundles",
+      "type": "cloud",
+      "width": 132
+    },
+    {
+      "col": 2,
+      "id": "dupes",
+      "label": "Duplicates",
+      "lane": "outputs",
+      "sublabel": "7 groups",
+      "type": "messagebus",
+      "width": 132
+    },
+    {
+      "col": 1,
+      "id": "review",
+      "label": "KB Review",
+      "lane": "outputs",
+      "sublabel": "824 rows",
+      "type": "messagebus",
+      "width": 132
+    },
+    {
+      "col": 4,
+      "id": "flatcsv",
+      "label": "One CSV",
+      "lane": "outputs",
+      "sublabel": "824 rows one file",
+      "type": "database",
+      "width": 132
+    },
+    {
+      "col": 5,
+      "id": "search",
+      "label": "search.py",
+      "lane": "serve",
+      "sublabel": "4 queries",
+      "type": "frontend",
+      "width": 132
+    }
+  ],
+  "phases": [
+    {
+      "fromCol": 0,
+      "id": "intake",
+      "label": "Intake",
+      "toCol": 1
+    },
+    {
+      "fromCol": 2,
+      "id": "build",
+      "label": "Build",
+      "toCol": 3,
+      "variant": "emphasis"
+    },
+    {
+      "fromCol": 4,
+      "id": "serve",
+      "label": "Serve",
+      "toCol": 5,
+      "variant": "dashed"
+    }
+  ],
+  "schema_version": 2
+}
