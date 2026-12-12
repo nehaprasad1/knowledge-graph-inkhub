@@ -61,7 +61,7 @@ tattoo,subject,animal,,,,101,new,
 4 inch,size,,,,4inch,99,approved,merged: 4inch
 waist,placement,,,,,98,approved,
 motivation,subject,,,,,96,new,
-artistic,style,,,,,94,new,
+artistic,style,,,,,94,ignore,; user-marked marketing boilerplate -> ignore
 h2 200,subject,,,,,93,new,
 quotes,subject,words,,,quote,93,new,merged: quote; synonym-equals-term removed
 clipart,subject,,,,clip art,92,new,merged: clip art
@@ -72,7 +72,7 @@ wild,mood,animal,,,,83,new,
 medium 4 inch,size,,,,,80,approved,
 one word,subject,words,,,,80,new,
 single word,subject,words,,,,80,new,
-minimal,style,,,,,78,new,
+minimal,style,,,,,78,ignore,; user-marked marketing boilerplate -> ignore
 packs,junk,,,,pack,77,ignore,merged: pack; synonym-equals-term removed
 statement tattoo,subject,,,,,76,new,
 celestial,theme,celestial,,,,74,new,
@@ -106,7 +106,7 @@ travel,theme,travel,,,,54,new,
 tribute,subject,,,,,53,new,from descriptions
 black friday,subject,,,,,52,new,
 flower,theme,flower,,,flowers,52,new,merged: flowers; synonym-equals-term removed
-aesthetic,mood,words,,,,51,new,
+aesthetic,mood,words,,,,51,ignore,; user-marked marketing boilerplate -> ignore
 skateboard,subject,,,,,50,new,
 fierce,mood,,,,,49,new,from descriptions
 warrior,subject,fantasy,,,,48,new,
@@ -121,7 +121,7 @@ dark tattoos,subject,dark,,,dark tattoo,41,new,merged: dark tattoo; synonym-equa
 shiva,subject,spiritual,,shiv|शिव,,41,new,
 clip,subject,celestial,,,,40,new,
 relationship,subject,,,,,40,new,
-modern,subject,,,,,39,new,
+modern,subject,,,,,39,ignore,; user-marked marketing boilerplate -> ignore
 2.5inch,size,,,,2.5 inch,38,approved,merged: 2.5 inch
 character,subject,,,,,38,new,
 dark aesthetic,subject,dark,,,,38,new,
@@ -156,7 +156,7 @@ text tattoo,subject,words,,,,30,new,
 breakup,subject,,,,,29,new,
 spiritual symbol,subject,spiritual,,,,29,new,
 spiritual tattoo,subject,spiritual,,,,29,new,
-style,subject,pop culture,,,,29,new,
+style,subject,pop culture,,,,29,ignore,; user-marked marketing boilerplate -> ignore
 6inch,size,,,,,28,approved,
 glow,subject,,,,,28,new,
 japanese,style,,,,,28,new,
@@ -169,7 +169,7 @@ minimal design,subject,,,,,26,new,
 armband,subject,,,,,25,new,
 armband tattoo,subject,,,,,25,new,
 bike,subject,,,,,25,new,
-bold,mood,,,,,25,new,
+bold,mood,,,,,25,ignore,; user-marked marketing boilerplate -> ignore
 ear,placement,,,,,25,approved,
 full arm spiritual,subject,spiritual,,,,25,new,
 halloween,subject,,,,,25,new,
@@ -208,7 +208,7 @@ om 1,subject,spiritual,,,,20,new,
 wings,subject,animal,wing,,,20,new,
 angel,subject,spiritual,,,,19,new,
 attitude,mood,,,,,19,new,
-detailed,subject,,,,,19,new,
+detailed,subject,,,,,19,ignore,; user-marked marketing boilerplate -> ignore
 extra large,size,,,,,19,approved,
 glow in dark,subject,dark,,,,19,new,
 mandala,style,spiritual,,mandala|मंडल,,19,new,
@@ -397,7 +397,7 @@ passion,subject,,,,,5,new,
 philosophy,subject,,,,,5,new,
 positive energy,subject,spiritual,,,,5,new,
 potential,subject,,,,,5,new,from descriptions
-realistic,style,,,,,5,new,
+realistic,style,,,,,5,ignore,; user-marked marketing boilerplate -> ignore
 rudra,subject,spiritual,,,,5,new,
 samurai,subject,fantasy,,,,5,new,
 sarcasm,subject,,,,,5,new,
@@ -482,7 +482,7 @@ meditation tattoo,subject,spiritual,,,,3,new,
 mental health,subject,,,,,3,new,
 mental strength,subject,,,,,3,new,
 mental wellness,subject,,,,,3,new,
-minimalist,style,,,,,3,new,
+minimalist,style,,,,,3,ignore,; user-marked marketing boilerplate -> ignore
 mystical tattoo,subject,,,,,3,new,
 mythical creature,subject,fantasy,,,,3,new,
 one word tattoo,subject,words,,,,3,new,
@@ -544,7 +544,7 @@ devotional,subject,love,,,,2,new,unsure
 dripping,subject,,,,,2,new,unsure
 edgy style,subject,dark,,,,2,new,unsure
 electric,subject,,,,,2,new,unsure
-elegant,mood,animal,,,,2,new,unsure
+elegant,mood,animal,,,,2,ignore,unsure; user-marked marketing boilerplate -> ignore
 emotional tattoo,subject,dark,,,,2,new,unsure
 equilibrium,subject,,,,,2,new,unsure
 expression,subject,,,,,2,new,unsure
@@ -572,7 +572,7 @@ latin quote,subject,words,,,,2,new,unsure
 leadership,subject,,,,,2,new,unsure
 luck,subject,,,,,2,new,unsure
 lucknow,subject,,,,,2,new,unsure
-magic,subject,fantasy,,,,2,new,unsure
+magic,subject,fantasy,,,,2,ignore,unsure; user-marked marketing boilerplate -> ignore
 mahabali,subject,,,,,2,new,unsure
 marvel,subject,fantasy,,,,2,new,unsure
 medical,subject,,,,,2,new,unsure
@@ -638,7 +638,7 @@ alchemy,subject,,,,,1,new,unsure
 alien,subject,,,,,1,new,unsure
 alpha energy,subject,spiritual,,,,1,new,unsure
 alpha vibe,subject,,,,,1,new,unsure
-alternative,subject,,,,,1,new,unsure
+alternative,subject,,,,,1,ignore,unsure; user-marked marketing boilerplate -> ignore
 ancient,subject,,,,,1,new,unsure
 angel numbers,subject,words,,,,1,new,unsure
 anti smoking,subject,animal,,,,1,new,unsure
@@ -683,7 +683,7 @@ classic phrase,subject,,,,,1,new,unsure
 cobra,subject,,,,,1,new,unsure
 concert,subject,,,,,1,new,unsure
 confidence tattoo,subject,,,,,1,new,unsure
-connection,subject,,,,,1,new,unsure
+connection,subject,,,,,1,ignore,unsure; user-marked marketing boilerplate -> ignore
 core forces,subject,,,,,1,new,unsure
 cosmic design,subject,celestial,,,,1,new,unsure
 couple vibe,subject,love,,,,1,new,unsure
@@ -843,7 +843,7 @@ norse mythology,subject,fantasy,,,,1,new,unsure
 ocean,theme,ocean,,,,1,new,unsure
 oni mask,subject,,,,,1,new,unsure
 overthinking,subject,,,,,1,new,unsure
-pain,subject,,,,,1,new,unsure
+pain,subject,,,,,1,ignore,unsure; user-marked marketing boilerplate -> ignore
 path to horizon,subject,,,,,1,new,unsure
 paw walk,subject,animal,,,,1,new,unsure
 peace sign,subject,,,,,1,new,unsure
@@ -866,7 +866,7 @@ qr,subject,,,,,1,new,unsure
 quirky,subject,,,,,1,new,unsure
 rajasthan,subject,,,,,1,new,unsure
 rare status,subject,,,,,1,new,unsure
-real,subject,,,,,1,new,unsure
+real,subject,,,,,1,ignore,unsure; user-marked marketing boilerplate -> ignore
 realistic tattoo,subject,,,,,1,new,unsure
 rebellion,subject,animal,,,,1,new,unsure
 rebirth tattoo,subject,,,,,1,new,unsure
@@ -936,3 +936,4 @@ wildlife,subject,animal,,,,1,new,unsure
 yoga tattoo,subject,spiritual,,,,1,new,unsure
 youthful,subject,,,,,1,new,unsure
 words,theme,,,,,0,new,auto-added theme parent
+bird,collection,animal,birds,,feather|feathers,37,new,collection row for browsable BIRD collection

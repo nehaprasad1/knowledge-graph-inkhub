@@ -13,6 +13,7 @@ Methods:
 Only pandas, numpy and scikit-learn (plus the Python standard library).
 """
 
+import os
 import re
 from difflib import SequenceMatcher
 
@@ -21,10 +22,10 @@ import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-DESC_CSV = "data/allProductDescription.csv"
-CLEAN_CSV = "data/products_clean.csv"
-KB_CSV = "kb/knowledge_base.csv"
-OUT_CSV = "out/suggested_tags.csv"
+DESC_CSV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "allProductDescription.csv")
+CLEAN_CSV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "products_clean.csv")
+KB_CSV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kb", "knowledge_base.csv")
+OUT_CSV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out", "suggested_tags.csv")
 
 N_NEIGHBOURS = 10
 MIN_SHARE = 0.4
@@ -32,7 +33,47 @@ FUZZY_CUTOFF = 0.85
 TOP_N = 8
 TOP_NEW = 5
 
-# template/marketing/shop words that must never become generated tags
+# ---- KB EDITS (user-approved) ----
+# 1. junk marketing/design vocab -> ignore (they match sales copy, not designs)
+JUNK_ROWS = ["pain", "alternative", "real", "style", "connection", "magic",
+             "realistic", "aesthetic", "minimal", "minimalist", "detailed",
+             "bold", "modern", "elegant", "artistic"]
+# 2. bird: keep subject row, add a collection row so BIRD/FEATHER become
+#    browsable simplified collections alongside ANIMAL
+BIRD_COLLECTION = {"term": "bird", "group": "collection", "parent": "animal",
+                   "synonyms": "birds", "hindi": "", "variants": "feather|feathers",
+                   "count": 37, "status": "new", "note": "collection row for browsable BIRD collection"}
+# Marketing boilerplate: strip BEFORE any matching (duplicate safety net —
+# primary fix is the JUNK_KB_TERMS exclusion in load_kb).
+# ("real", "style", "alternative", "no pain...") never fire from the sales pitch.
+BOILERPLATE_PATTERNS = [
+    r"why choose inkhub.*",
+    r"hyper.?realistic design.*",
+    r"long.?lasting.?waterproof.*",
+    r"skin.?friendly.?organic.*",
+    r"made using safe.*",
+    r"no pain.?no needles?.*",
+    r"a painless tattoo alternative.*",
+    r"no pain.?no commitment.?just style.*",
+    r"celebrate your bond without permanence.*",
+    r"stays visible for up to.*",
+    r"looks like real ink.*",
+    r"zero commitment.*",
+]
+BOILERPLATE_RE = re.compile("|".join(f"(?:{p})" for p in BOILERPLATE_PATTERNS),
+                            re.IGNORECASE | re.DOTALL)
+
+
+def strip_boilerplate(s):
+    return BOILERPLATE_RE.sub(" ", str(s or "")).strip()
+JUNK_KB_TERMS = {
+    # pure marketing/design boilerplate that matches sales copy, never a design
+    "pain", "alternative", "real", "style", "connection", "magic", "realistic",
+    "aesthetic", "minimal", "minimalist", "detailed", "bold", "modern",
+    "elegant", "artistic", "realism", "minimalism", "realistic design",
+    "genuine", "premium", "authentic", "classic", "trendy", "stylish",
+    "creative", "unique", "special", "perfect", "beautiful", "awesome",
+}
 NOVEL_BLOCK = {
     "tattoo", "tattoos", "ink", "inkhub", "semi", "permanent", "design",
     "designs", "collection", "brand", "india", "price", "shipping",
@@ -116,7 +157,15 @@ def is_promo_collection(name):
 def load_kb(path):
     kb = pd.read_csv(path)
     kb["status"] = kb["status"].astype(str).str.strip().str.lower()
+    kb["group"] = kb["group"].astype(str).str.strip().str.lower()
     kb = kb[kb["status"].isin(["approved", "new"])].copy()
+    # hard-exclude generic marketing/design vocab even if KB still says "new":
+    # these describe the sales pitch, not the tattoo design
+    kb = kb[~kb["term"].astype(str).str.strip().str.lower().isin(JUNK_KB_TERMS)].copy()
+    # group junk: adjectives that only ever describe quality/style of the photo/copy
+    kb = kb[~((kb["group"] == "mood") & (kb["parent"] == "") &
+              kb["term"].astype(str).str.strip().str.lower().isin(
+                  {"bold", "modern", "elegant", "minimal", "minimalist", "detailed", "realistic", "aesthetic"}))].copy()
     entries = []
     for _, row in kb.iterrows():
         term = str(row["term"]).strip()
@@ -139,7 +188,7 @@ def load_kb(path):
     return entries
 
 
-def kb_match(cleaned, words_set, buckets, entries):
+def kb_match(cleaned, words_set, buckets, entries, negated):
     """Return {term_norm: (score, evidence_alias)} for one product."""
     out = {}
 
@@ -150,6 +199,8 @@ def kb_match(cleaned, words_set, buckets, entries):
 
     for e in entries:
         term_norm = e["term_norm"]
+        if term_norm in negated:
+            continue  # appears in a "no X" / "X-free" context: never suggest
         hit_exact, hit_fuzzy, fuzzy_ev = False, False, ""
         for alias in e["aliases"]:
             if not alias:
@@ -214,6 +265,14 @@ def main():
 
     prod["cleaned"] = (prod["title"].fillna("").astype(str) + " "
                        + prod[desc_col].fillna("").astype(str)).map(clean_text)
+    # strip sales boilerplate BEFORE matching (kills "real/style/no pain" false hits)
+    prod["cleaned"] = prod["cleaned"].map(strip_boilerplate)
+    # negated terms: "no pain", "pain-free", "without X", "zero commitment" ...
+    NEG_RE = re.compile(
+        r"\bno\s+([a-z]{3,})\b|\b([a-z]{3,})[\s-]*free\b|\bwithout\s+([a-z]{3,})\b|\bzero\s+([a-z]{3,})\b",
+        re.IGNORECASE)
+    prod["negated"] = prod["cleaned"].map(
+        lambda t: {g.lower() for m in NEG_RE.finditer(t or "") for g in m.groups() if g})
     # full set of collections that already exist (original casing kept)
     coll_display = {}
     for v in clean["collections"].fillna(""):
@@ -226,14 +285,14 @@ def main():
 
     # ---- method 1: KB match ----
     kb_hits, kb_evidences, kb_coll_hits = [], [], []
-    for txt in prod["cleaned"]:
+    for txt, neg in zip(prod["cleaned"], prod["negated"]):
         words = WORD_RE.findall(txt)
         wset = set(words)
         buckets = {}
         for w in wset:
             if len(w) > 4:
                 buckets.setdefault(w[0], []).append(w)
-        hits = kb_match(txt, wset, buckets, kb_entries)
+        hits = kb_match(txt, wset, buckets, kb_entries, neg)
         # add parent themes at 0.5
         extra = {}
         for e in kb_entries:
